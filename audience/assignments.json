@@ -2246,7 +2246,7 @@
         "Drilling": "Same procedure as TED 729019-2026 (TED procedure-identifier 9e93c537-170a-4a87-a6a3-d01fe0f9a81e); TED 763136-2026 (published 3 Nov 2026, requests to participate by 24 Nov 2026, 11:00 CET) re-publishes the call. TED Search API v3 on 17 Nov 2026: title-proc, description-proc, description-lot and CPV are identical to 729019. Drilling basis taken over from the reviewed row for 729019 (AUD-2b86d4c68c29): new thermal well drilled ('új termálkút fúrással'), same explicit well scope.",
         "Equipment": "Same procedure as TED 729019-2026 (TED procedure-identifier 9e93c537-170a-4a87-a6a3-d01fe0f9a81e); TED 763136-2026 (published 3 Nov 2026, requests to participate by 24 Nov 2026, 11:00 CET) re-publishes the call. TED Search API v3 on 17 Nov 2026: title-proc, description-proc, description-lot and CPV are identical to 729019. Equipment basis taken over from the reviewed row for 729019 (AUD-2b86d4c68c29): 300 kW thermal-heat block, pump house and well equipment for the heat centre, not drilling material."
       },
-      "basis": "Takes over the reviewed labels of TED 729019-2026 (AUD-2b86d4c68c29), same TED procedure 9e93c537-170a-4a87-a6a3-d01fe0f9a81e, identical scope text. Independently reviewed against TED 763136-2026 on 17 Nov 2026 (AUD-54da3302f5d0). Label decision transmitted by the Chief of Staff; not seen from Daniel Hirschl directly.",
+      "basis": "Takes over the reviewed labels of TED 729019-2026 (AUD-2b86d4c68c29), same TED procedure 9e93c537-170a-4a87-a6a3-d01fe0f9a81e, identical scope text. Independently reviewed against TED 763136-2026 on 17 Nov 2026 (AUD-54da3302f5d0). Label decision transmitted by the Chief of Staff; not seen from the publisher directly.",
       "library_summary": "",
       "provenance": [
         {
@@ -2272,7 +2272,7 @@
         },
         {
           "type": "label_decision",
-          "by": "Chief of Staff (transmitted; not seen from Daniel Hirschl directly)",
+          "by": "Chief of Staff (transmitted; not seen from the publisher directly)",
           "decision": "763136 takes over the labels [Drilling, Equipment] from 729019 because it is the same procedure; implement in the weekly data PR with Reviewer check.",
           "url": "https://ted.europa.eu/en/notice/-/detail/763136-2026"
         }
