@@ -35,7 +35,7 @@ td:nth-child(2)::before{content:"Stage"} td:nth-child(3)::before{content:"Region
 .pj .when{font-weight:bold;color:var(--navy,#0F2A3D);font-variant-numeric:tabular-nums}
 .pj .src{font-size:12.5px;color:#4a6072} .pj .src a{color:var(--navy,#0F2A3D)}
 .pj .read{display:inline-block;margin-left:6px;font-size:12px;font-weight:bold;padding:1px 6px;border-radius:3px;background:#0F2A3D;color:#fff;text-decoration:none}
-.pj .open{display:inline-block;margin-left:6px;font-size:11px;font-weight:bold;padding:1px 6px;border-radius:3px;background:#F2C230;color:#0F2A3D}
+.pj .open{display:inline-block;margin-left:6px;font-size:11px;font-weight:bold;padding:1px 6px;border-radius:3px;background:#F2C230;color:#0F2A3D}.pj .open[hidden]{display:none}
 .pj .cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0;padding:14px;border-radius:6px;background:#0F2A3D;color:#fff}
 .pj .cta p{margin:0;flex:1 1 260px} .pj .cta a{background:var(--orange,#E97828);color:#fff;font-weight:bold;padding:8px 14px;border-radius:5px;text-decoration:none}
 .pj .back{display:flex;flex-wrap:wrap;gap:14px;font-size:14px} .pj .back a{color:var(--navy,#0F2A3D);font-weight:bold}
@@ -73,5 +73,5 @@ footer.ss-foot .vtag2{min-height:0!important;height:auto!important;line-height:1
 <p class="back"><a href="/map/">View on the map</a><a href="/projects/">All projects</a></p>
 <p class="tnotice">Built from public sources. Spotted an error or a new milestone? <a href="mailto:hello@spudsignal.com?subject=Project%20page%3A%20stadtwerke-duisburg-exploration-well-duisburg">Tell us</a>, ideally with a public source link.</p>
 </article>
-<script>document.querySelectorAll('[data-until]').forEach(function(e){if(new Date(e.getAttribute('data-until'))<new Date())e.remove()})</script>
+<script>document.querySelectorAll('[data-until]').forEach(function(e){if(new Date(e.getAttribute('data-until'))<new Date())e.remove();else e.hidden=false})</script>
 <footer class="ss-foot" data-ss-footer data-hotfix="live-368155e"><p>SpudSignal is a neutral, independent briefing on European geothermal news. All documents are linked to their original publishers. Liability: entries are provided for information only, without guarantee of completeness or accuracy; the original document is authoritative.</p><p class="ss-links"><a href="https://impressum.spudsignal.com">Impressum &amp; disclaimer</a> &nbsp;·&nbsp; <a href="https://privacy.spudsignal.com">Privacy</a> &nbsp;·&nbsp; <a href="/tenders/#about-data">About &amp; Sources</a> &nbsp;·&nbsp; <a href="/whats-new/">What’s new</a><a class="vtag2" href="/whats-new/" aria-label="Update 2.0: what’s new">Update 2.0</a> &nbsp;·&nbsp; <a href="https://spudsignal.beehiiv.com/subscribe">Subscribe free</a></p></footer></main></body></html>
