@@ -215,7 +215,7 @@ class Check:
             return f'<a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(n, quote=False)}</a>'
         rows = {}
         for m in PROJECT_ROW.finditer(page):
-            name = html.unescape(m.group(1))
+            name = html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))  # name may link to its project page
             if name in rows:
                 line = page.count("\n", 0, m.start()) + 1
                 self.err(f"projects/index.html: duplicate row '{name}' (line {line}); each map pin needs exactly one row")
@@ -369,7 +369,7 @@ def selftest():
         map_edit(root, fn)
         old, new = box["p"], box["n"]
         def fix(s):
-            m = next(m for m in PROJECT_ROW.finditer(s) if html.unescape(m.group(1)) == new["name"])
+            m = next(m for m in PROJECT_ROW.finditer(s) if html.unescape(re.sub(r"<[^>]+>", "", m.group(1))) == new["name"])
             cell = m.group(5)
             if old["sources"]:
                 cell = cell.replace(f"More sources ({len(old['sources'])})", f"More sources ({len(new['sources'])})")
