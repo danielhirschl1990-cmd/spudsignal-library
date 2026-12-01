@@ -43,7 +43,7 @@ body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5}
 /* 7 footer – same full legal footer everywhere */
 footer.ss-foot{font-size:13px;color:#5B6B7A;text-align:center;line-height:1.6;padding-top:12px;padding-bottom:28px}
 footer.ss-foot p{margin:0 0 6px}footer.ss-foot a{color:var(--navy)}
-footer.ss-foot .vtag2{display:inline-block;border:1px solid var(--gb);border-radius:999px;padding:0 8px;margin-left:4px;font-size:12px;text-decoration:none;min-height:0;line-height:1.7;vertical-align:middle;text-align:center;position:relative}footer.ss-foot .vtag2::after{content:"";position:absolute;left:0;right:0;top:-12px;bottom:-12px}
+footer.ss-foot .vtag2{display:inline-flex;border:0;padding:0;margin:0;font-size:inherit;text-decoration:underline;min-height:44px;line-height:inherit}
 #panel footer.ss-foot{padding:12px 0 8px;text-align:left;font-size:12px}
 /* 8 tab bar (moved here from the per-page appnav v3 blocks) */
 .appnav{position:fixed;z-index:1200;left:0;right:0;background:var(--navy);box-sizing:border-box}
@@ -104,3 +104,9 @@ details.intro>summary{min-height:44px!important;box-sizing:border-box;padding-to
 .leaflet-touch .leaflet-bar a,.leaflet-bar a{width:44px!important;height:44px!important;line-height:44px!important}
 footer.ss-foot .ss-links a{min-width:44px;justify-content:center}
 .listcta .ctab{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
+
+/* design review 2026-12-01 */
+:where(main,article,.ss-wrap) a{color:var(--navy)}
+.crumb a{min-width:0;padding:0 8px;margin-left:-8px}
+.ss-answers{background:#fff;border:1px solid var(--gb);border-left:4px solid var(--orange);border-radius:0 8px 8px 0;padding:9px 13px;margin:0 0 12px;font-size:14px;line-height:1.5}
+.ss-answers a{font-weight:700}
