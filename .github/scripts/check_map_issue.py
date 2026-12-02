@@ -42,7 +42,7 @@ import tempfile
 import urllib.request
 
 ISSUE_RE = re.compile(r"https://spudsignal\.beehiiv\.com/p/spudsignal-(\d+)-[a-z0-9-]+")
-LIBRARY_PAGES = ["index.html", "tenders/index.html", "whats-new/index.html"]
+LIBRARY_PAGES = ["index.html", "library/index.html", "issues/index.html", "answers/index.html", "tenders/index.html", "whats-new/index.html"]
 SUPERSEDED = "map/superseded-tenders.json"
 SITEMAP = "https://spudsignal.beehiiv.com/sitemap.xml"
 NUM_RE = re.compile(r"(?<!\d)\d{5,6}-20\d\d(?!\d)|(?<!\d)\d{2}-\d{5,6}(?!\d)")  # TED 725171-2026, BOAMP 26-103155
