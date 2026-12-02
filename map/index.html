@@ -231,4 +231,12 @@ paintLegend();
 draw();window.SSMAP=m;if(m.attributionControl)m.attributionControl.addAttribution("<a href=\"#about-sources\" onclick=\"var p=document.getElementById('panel');if(p)p.classList.add('open');var d=document.getElementById('about-sources');if(d)d.open=true\">Sources &amp; credits</a>");
 fetch("/audience/assignments.json").then(r=>r.json()).then(doc=>{(doc.assignments||[]).forEach(a=>{byUrl.set(normUrl(a.url),a);byUrl.set(a.url,a);});draw();}).catch(()=>draw());
 if(layer.getLayers().length)m.fitBounds(layer.getBounds(),{padding:[24,24],maxZoom:5});
+/* deep link from a project page: /map/#project=<slug> centres the pin and opens its popup */
+let focusT=0;function focusProject(){const h=/[#&]project=([a-z0-9-]+)/.exec(location.hash);if(!h)return;const p=TL.active.find(x=>String(x.page||'').replace(/\/$/,'').split('/').pop()===h[1]);if(!p)return;const mk=SSTEST_MARKERS[p.id];if(!mk||!mk.getPopup())return;
+ /* a popup of its own at the pin's position: works the same whether the pin is clustered or not */
+ const ll=[p.lat,p.lon],small=innerWidth<=760;m.setView(ll,11,{animate:false});const pu=window.L.popup({maxWidth:300,offset:[0,-10],autoPanPaddingTopLeft:[10,small?76:10]}).setLatLng(ll).setContent(mk.getPopup().getContent()).openOn(m);
+ const el=pu.getElement();if(el)el.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>pu.update()));}
+/* redraws (audience data, carried filters) replace the markers, so wait until they have settled */
+function focusSoon(){clearTimeout(focusT);focusT=setTimeout(focusProject,450)}
+{const until=Date.now()+4000,d0=draw;draw=function(){d0();if(Date.now()<until)focusSoon()};focusSoon();addEventListener('load',focusSoon);addEventListener('hashchange',focusSoon);}
 </script></body></html>
