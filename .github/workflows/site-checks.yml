@@ -1,4 +1,4 @@
-# Automatic checks for library.spudsignal.com.
+# Automatic checks for spudsignal.com.
 # Runs on every pull request to main and after every push to main.
 # A red result means: do not merge, something would go live broken.
 name: Site checks
