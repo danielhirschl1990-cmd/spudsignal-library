@@ -1,0 +1,2550 @@
+{
+ "generated": "2026-12-03",
+ "note": "Candidates only, not on the map. Researched and independently verified in a cloud workflow; map rules check pending.",
+ "candidates": [
+  {
+   "name": "Geothermie Wilhelmsburg (IW3)",
+   "kind": "active",
+   "stage": "In execution",
+   "state": "Hamburg",
+   "municipality": "Hamburg (Wilhelmsburg)",
+   "operator": "Hamburg Energie Geothermie GmbH (Hamburger Energiewerke)",
+   "lat": 53.4998,
+   "lon": 10.0185,
+   "approx": false,
+   "depth_note": "Sandstone reservoir at about 1,300 m; production well about 1,400 m, injection well about 1,300 m; thermal water about 48 C",
+   "status_line": "Hydrothermal doublet producing about 48 C water from a sandstone layer at about 1,300 m, with about 6 MW geothermal output and an 8 MW heat pump plant for the Wilhelmsburg heat network. Commissioning of the plant technology was starting in August 2026 with first heat feed-in planned for 2026; the Bundesverband Geothermie entry edited in November 2026 still lists the plant as under construction.",
+   "source_name": "Hamburger Energiewerke: Geothermie",
+   "source_url": "https://www.hamburger-energiewerke.de/energiewende/energiewende-in-hamburg/ausbau-erneuerbare-energien/geothermie",
+   "sources": [
+    {
+     "name": "Hamburger Energiewerke: Geothermie",
+     "url": "https://www.hamburger-energiewerke.de/energiewende/energiewende-in-hamburg/ausbau-erneuerbare-energien/geothermie"
+    },
+    {
+     "name": "stadt+werk, 10.08.2026: Tiefengeothermie-Projekt steht kurz vor Inbetriebnahme",
+     "url": "https://www.stadt-und-werk.de/k21-meldungen/tiefengeothermie-projekt-steht-kurz-vor-inbetriebnahme/"
+    },
+    {
+     "name": "Solarserver, 19.10.2026: Wedels letzter Winter",
+     "url": "https://www.solarserver.de/2026/10/19/waermewende-in-hamburg-ersatz-fuer-kraftwerk-wedel"
+    },
+    {
+     "name": "Bundesverband Geothermie: Hamburg-Wilhelmsburg Geothermieanlage",
+     "url": "https://www.geothermie.de/bibliothek/lexikon-der-geothermie/h/hamburg-wilhelmsburg-geothermieanlage"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Project, place, figures and coordinates confirmed (coordinates match the Bundesverband Geothermie entry). Status line reworded: the Solarserver article of 19.10.2026 supports a start in the coming winter, and the Bundesverband Geothermie entry edited in November 2026 still lists the plant as under construction, so kind active / In execution stays. No source confirming heat delivery could be opened.",
+   "region_group": "hh-sh-hb",
+   "bucket": "execution"
+  },
+  {
+   "name": "Erlaubnisfelder Hamburg-Rahlstedt and Stapelfeld (HanseWerk Natur)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Hamburg",
+   "municipality": "Hamburg (Rahlstedt) and Stapelfeld, Schleswig-Holstein",
+   "operator": "HanseWerk Natur GmbH",
+   "lat": 53.602,
+   "lon": 10.156,
+   "approx": true,
+   "depth_note": "Licence covers geothermal energy from more than 400 m depth; no target depth stated",
+   "status_line": "Two contiguous geothermal exploration licences in eastern Hamburg (Rahlstedt, about 78.5 km2) and Schleswig-Holstein (Stapelfeld, just under 45 km2), announced by LBEG on 7 October 2025 and valid until 30 September 2028. Exploration work requires approved mining operating plans; no seismic or drilling has been announced.",
+   "source_name": "LBEG press release, 07.10.2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-im-osten-hamburgs-lbeg-teilt-erlaubnisfelder-rahlstedt-und-stapelfeld-zu-245447.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 07.10.2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-im-osten-hamburgs-lbeg-teilt-erlaubnisfelder-rahlstedt-und-stapelfeld-zu-245447.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 07.10.2025 confirms holder, both fields, areas, validity to 30 September 2028 and the operating plan requirement. The Tiefe Geothermie second source was not reopened and is dropped from sources.",
+   "region_group": "hh-sh-hb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Erlaubnisfelder Hamburg-Lurup and Schenefeld (HanseWerk Natur)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Hamburg",
+   "municipality": "Hamburg (Lurup) and Schenefeld, Schleswig-Holstein",
+   "operator": "HanseWerk Natur GmbH",
+   "lat": 53.593,
+   "lon": 9.883,
+   "approx": true,
+   "depth_note": "Licence covers geothermal energy from more than 400 m depth; no target depth stated",
+   "status_line": "Two contiguous geothermal exploration licences in western Hamburg (Lurup, just under 26 km2) and Schleswig-Holstein (Schenefeld, just over 23 km2), announced by LBEG on 29 October 2025 and valid until 14 October 2028. Exploration work requires approved mining operating plans; no seismic or drilling has been announced.",
+   "source_name": "LBEG press release, 29.10.2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-im-westen-hamburgs-lbeg-teilt-erlaubnisfelder-lurup-und-schenefeld-zu-246089.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 29.10.2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-im-westen-hamburgs-lbeg-teilt-erlaubnisfelder-lurup-und-schenefeld-zu-246089.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 29.10.2025 confirms holder, both fields, areas and validity to 14 October 2028. The Tiefe Geothermie second source was not reopened and is dropped from sources.",
+   "region_group": "hh-sh-hb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Geothermie Norderstedt",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Schleswig-Holstein",
+   "municipality": "Norderstedt",
+   "operator": "Stadtwerke Norderstedt",
+   "lat": 53.706,
+   "lon": 10.01,
+   "approx": true,
+   "depth_note": "Test wells up to 700 m (operator page: about 700 to 800 m, water just under 25 C)",
+   "status_line": "Geothermal doublet for district heating with two test wells of up to 700 m, one next to the ARRIBA pool and one at the junction Schleswig-Holstein-Strasse / Am Exerzierplatz; the first plant is designed for 2 MW. In February 2026 the start of test drilling was planned for the end of 2026, with the first plant to start operation in early 2028 if possible.",
+   "source_name": "Stadtwerke Norderstedt: Geothermie",
+   "source_url": "https://www.stadtwerke-norderstedt.de/privatkundinnen/waerme/kommunale-waermeplanung/geothermie",
+   "sources": [
+    {
+     "name": "Stadtwerke Norderstedt: Geothermie",
+     "url": "https://www.stadtwerke-norderstedt.de/privatkundinnen/waerme/kommunale-waermeplanung/geothermie"
+    },
+    {
+     "name": "Tiefe Geothermie, 18.02.2026: Erste Probebohrungen fuer Tiefengeothermie in Schleswig-Holstein",
+     "url": "https://www.tiefegeothermie.de/news/erste-probebohrungen-fuer-tiefengeothermie-schleswig-holstein"
+    },
+    {
+     "name": "Energie & Management, 17.02.2026",
+     "url": "https://www.energie-und-management.de/nachrichten/ueberblick/detail/geothermie-start-in-schleswig-holstein-anfang-2028-moeglich-352151"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Project and timeline confirmed. Status line reworded: sources give two drilling sites (ARRIBA pool; Schleswig-Holstein-Strasse / Am Exerzierplatz) and separately say the production well is at the pool and the injection well about one kilometre away, but do not explicitly assign the second site as the injection well. Sources not reopened (Bundesverband Geothermie news, ThinkGeoEnergy 2023) are dropped. No source from late 2026 on an actual drilling start could be opened.",
+   "region_group": "hh-sh-hb",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Tiefengeothermie Husum",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Schleswig-Holstein",
+   "municipality": "Husum",
+   "operator": "Stadtwerke Husum GmbH",
+   "lat": 54.4858,
+   "lon": 9.0524,
+   "approx": true,
+   "depth_note": "Preliminary study indicates 60 to 75 C water at 2,000 to 2,500 m (per ThinkGeoEnergy)",
+   "status_line": "Deep geothermal heat project under an exploration licence granted in February 2024 and extended at the start of 2026 to February 2028. On 24 March 2026 the utility received EUR 152,000 from the Schleswig-Holstein municipal heat fund for a feasibility study, with results expected in the fourth quarter of 2026; test drilling follows only if the study is positive.",
+   "source_name": "Stadtwerke Husum press release, 25.03.2026",
+   "source_url": "https://www.stadtwerke-husum.de/aktuelles/stadtwerke-erhalten-foerderung-fuer-tiefengeothermie-vom-land/",
+   "sources": [
+    {
+     "name": "Stadtwerke Husum press release, 25.03.2026",
+     "url": "https://www.stadtwerke-husum.de/aktuelles/stadtwerke-erhalten-foerderung-fuer-tiefengeothermie-vom-land/"
+    },
+    {
+     "name": "ThinkGeoEnergy, 06.07.2026",
+     "url": "https://www.thinkgeoenergy.com/husum-germany-to-undertake-feasibility-study-for-geothermal-heating-project/"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Operator release of 25.03.2026 confirms licence of February 2024, extension to February 2028, EUR 152,000 handed over on 24 March 2026 and study results in Q4 2026. ThinkGeoEnergy (06.07.2026) confirms the depth and temperature note. The Tiefe Geothermie source was not reopened and is dropped.",
+   "region_group": "hh-sh-hb",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Erlaubnisfeld Kiel und Umgebung (Innargi)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Schleswig-Holstein",
+   "municipality": "Kiel",
+   "operator": "Innargi Germany Project I GmbH",
+   "lat": 54.3233,
+   "lon": 10.1228,
+   "approx": true,
+   "depth_note": "Innargi project page mentions production wells at 2 to 3 km and water up to 76 C",
+   "status_line": "Geothermal exploration licence of just over 280 km2 covering Kiel and surroundings, granted effective 1 March 2025 and valid until 28 February 2030, for a possible geothermal district heating project with Stadtwerke Kiel. Exploration requires approved mining operating plans; no seismic or drilling date has been published.",
+   "source_name": "LBEG press release, 21.03.2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-rund-um-die-landeshauptstadt-lbeg-teilt-erlaubnisfeld-kiel-und-umgebung-zu-240490.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 21.03.2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-rund-um-die-landeshauptstadt-lbeg-teilt-erlaubnisfeld-kiel-und-umgebung-zu-240490.html"
+    },
+    {
+     "name": "Innargi: Projekt Kiel",
+     "url": "https://innargi.com/de/project/kiel-deutschland/"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 21.03.2025 confirms holder, area, effective date 1 March 2025 and validity to 28 February 2030. Innargi page confirms the cooperation with Stadtwerke Kiel and the depth note. ThinkGeoEnergy source not reopened and dropped.",
+   "region_group": "hh-sh-hb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Erlaubnisfeld Schleswig",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Schleswig-Holstein",
+   "municipality": "Schleswig",
+   "operator": "Schleswiger Stadtwerke GmbH",
+   "lat": 54.5153,
+   "lon": 9.5655,
+   "approx": true,
+   "depth_note": "Licence covers geothermal energy from more than 400 m depth; no target depth stated",
+   "status_line": "Geothermal exploration licence of just over 157 km2 around the town of Schleswig, granted effective 1 June 2025 and valid until 31 May 2027. Exploration requires approved mining operating plans; no further steps have been published.",
+   "source_name": "LBEG press release, 04.06.2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-teilt-erlaubnisfeld-schleswig-zu-tiefengeothermie-aufsuchung-von-erdwarme-rund-um-die-kreisstadt-242332.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 04.06.2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-teilt-erlaubnisfeld-schleswig-zu-tiefengeothermie-aufsuchung-von-erdwarme-rund-um-die-kreisstadt-242332.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 04.06.2025 confirms holder Schleswiger Stadtwerke GmbH, just over 157 km2, effective 1 June 2025, valid until 31 May 2027. Single source; licence expires in about six months.",
+   "region_group": "hh-sh-hb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Erlaubnisfeld Eckernfoerde",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Schleswig-Holstein",
+   "municipality": "Eckernfoerde",
+   "operator": "Stadtwerke Eckernfoerde GmbH",
+   "lat": 54.4726,
+   "lon": 9.8356,
+   "approx": true,
+   "depth_note": "Licence covers geothermal energy from more than 400 m depth; no target depth stated",
+   "status_line": "Geothermal exploration licence of slightly more than 95 km2 around Eckernfoerde, granted effective 1 May 2025 and valid until 30 April 2028. Exploration requires approved mining operating plans; no further steps have been published.",
+   "source_name": "LBEG press release, 28.05.2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-rund-um-die-hafenstadt-lbeg-teilt-erlaubnisfeld-eckernforde-zu-242193.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 28.05.2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-rund-um-die-hafenstadt-lbeg-teilt-erlaubnisfeld-eckernforde-zu-242193.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 28.05.2025 confirms holder, just over 95 km2, effective 1 May 2025, valid until 30 April 2028.",
+   "region_group": "hh-sh-hb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Erlaubnisfeld Schwansen",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Schleswig-Holstein",
+   "municipality": "Loose (Schwansen, Kreis Rendsburg-Eckernfoerde)",
+   "operator": "Moin Moin! Innovativcluster Erdwaerme GmbH",
+   "lat": 54.5167,
+   "lon": 9.8833,
+   "approx": true,
+   "depth_note": "Licence covers geothermal energy from more than 400 m depth; no target depth stated",
+   "status_line": "Geothermal exploration licence of just under 66 km2 along the Eckernfoerder Bucht from Loose to near Damp, effective 1 January 2026 and valid until 31 December 2028. Exploration requires approved mining operating plans; no further steps have been published.",
+   "source_name": "LBEG press release, 05.01.2026",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-an-der-eckernforder-bucht-lbeg-teilt-erlaubnisfeld-schwansen-zu-247663.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 05.01.2026",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-an-der-eckernforder-bucht-lbeg-teilt-erlaubnisfeld-schwansen-zu-247663.html"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Area wording changed from 'about 66 km2' to 'just under 66 km2' as in the LBEG release ('knapp 66 Quadratkilometer'). Everything else confirmed. Tiefe Geothermie source not reopened and dropped.",
+   "region_group": "hh-sh-hb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Tiefengeothermie Bremen (Erlaubnisfelder Bremen-West and Bremen-Ost)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Bremen",
+   "municipality": "Bremen",
+   "operator": "OMV Green Energy GmbH (project partner swb AG)",
+   "lat": 53.0793,
+   "lon": 8.8017,
+   "approx": true,
+   "depth_note": "Licence covers geothermal energy from more than 400 m depth; no target depth stated",
+   "status_line": "Two geothermal exploration licences covering just over 166.5 km2 of the city of Bremen, announced on 30 October 2025 with a term until 14 October 2026; OMV is running feasibility studies and would supply heat to swb for district heating if results are positive. An extension of the licences beyond 14 October 2026 could not be confirmed, and seismic surveys or drilling need separate approvals.",
+   "source_name": "swb press release, 30.10.2025",
+   "source_url": "https://www.swb.de/ueber-swb/presse/presseinformationen/2025-10-29-aufsuchungserlaubnisse-fuer-tiefengeothermie-projekt-vergeben-swb-und-omv-wollen-klimaneutrale-waerme-in-bremen-ermoeglichen",
+   "sources": [
+    {
+     "name": "swb press release, 30.10.2025",
+     "url": "https://www.swb.de/ueber-swb/presse/presseinformationen/2025-10-29-aufsuchungserlaubnisse-fuer-tiefengeothermie-projekt-vergeben-swb-und-omv-wollen-klimaneutrale-waerme-in-bremen-ermoeglichen"
+    },
+    {
+     "name": "LBEG press release, 30.10.2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-links-und-rechts-der-weser-lbeg-teilt-erlaubnisfelder-in-bremen-und-delmenhorst-zu-246133.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG and swb releases of 30.10.2025 confirm holder, combined area of just over 166.5 km2, one-year term to 14 October 2026 and the roles of OMV and swb. Caveat: the licence term has passed and I could not confirm an extension either; the entry already states this. If no extension turns up, the entry should be removed. Energie & Management source not reopened and dropped.",
+   "region_group": "hh-sh-hb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Erlaubnisfeld Hemelingen (Gemeinde Weyhe)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Bremen",
+   "municipality": "Bremen (Hemelingen, Obervieland)",
+   "operator": "Gemeinde Weyhe",
+   "lat": 53.057,
+   "lon": 8.892,
+   "approx": true,
+   "depth_note": "No target depth stated",
+   "status_line": "Geothermal exploration licence of just over 14.5 km2 along Bremen's southern border, held together with the adjoining Weyhe field in Lower Saxony (just over 66 km2) and valid from 1 July 2024 to 30 June 2029. It was the first such licence in Bremen; no further steps have been published.",
+   "source_name": "LBEG press release, 17.06.2024",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/erste-erlaubnis-zur-aufsuchung-von-erdwarme-in-bremen-das-lbeg-teilt-die-felder-hemelingen-und-weyhe-zu-233006.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 17.06.2024",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/erste-erlaubnis-zur-aufsuchung-von-erdwarme-in-bremen-das-lbeg-teilt-die-felder-hemelingen-und-weyhe-zu-233006.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 17.06.2024 confirms holder Gemeinde Weyhe, Hemelingen just over 14.5 km2, Weyhe just over 66 km2, term 1 July 2024 to 30 June 2029, location along Bremen's southern border. Gemeinde Weyhe page not reopened and dropped.",
+   "region_group": "hh-sh-hb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Erlaubnisfeld Bremerhaven I (with Blexen I)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Bremen",
+   "municipality": "Bremerhaven",
+   "operator": "BEAN Bremerhavener Entwicklungsgesellschaft",
+   "lat": 53.52,
+   "lon": 8.58,
+   "approx": true,
+   "depth_note": "Licence covers geothermal energy from more than 400 m depth; no target depth stated",
+   "status_line": "Geothermal exploration licence of just over 60 km2 over the southern part of Bremerhaven, granted effective 1 June 2025 together with the adjoining Blexen I field (just over 26.5 km2, Lower Saxony) and valid until 31 May 2028. Exploration requires approved mining operating plans; no further steps have been published.",
+   "source_name": "LBEG press release, 13.06.2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-an-der-wesermundung-lbeg-teilt-erlaubnisfelder-blexen-i-und-bremerhaven-i-zu-242522.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 13.06.2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-an-der-wesermundung-lbeg-teilt-erlaubnisfelder-blexen-i-und-bremerhaven-i-zu-242522.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 13.06.2025 confirms holder, Bremerhaven I just over 60 km2 over southern Bremerhaven, Blexen I just over 26.5 km2, effective 1 June 2025, valid until 31 May 2028.",
+   "region_group": "hh-sh-hb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Werftquartier Bremerhaven deep geothermal probe",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Bremen",
+   "municipality": "Bremerhaven",
+   "operator": "Stadt Bremerhaven (BIS Bremerhavener Gesellschaft fuer Investitionsfoerderung und Stadtentwicklung)",
+   "lat": 53.527,
+   "lon": 8.585,
+   "approx": true,
+   "depth_note": "Deep geothermal probe to 4.5 km in the Dedesdorf salt dome, about 650 kW",
+   "status_line": "Planned deep geothermal probe to 4.5 km in the Dedesdorf salt dome with about 650 kW of heat for the Werftquartier district. Bremen's climate action plan (updated 28 October 2026) lists the measure as delayed, with federal funds promised, the funding application in preparation (milestone 12/2026) and project start planned for 2027 with completion in 2029.",
+   "source_name": "Aktionsplan Klimaschutz Bremen, measure S-BHV-EA-125",
+   "source_url": "https://aktionsplanklima.bremen.de/actions/S-BHV-EA-125",
+   "sources": [
+    {
+     "name": "Aktionsplan Klimaschutz Bremen, measure S-BHV-EA-125",
+     "url": "https://aktionsplanklima.bremen.de/actions/S-BHV-EA-125"
+    },
+    {
+     "name": "Werftquartier Bremerhaven: 15 Millionen Euro fuer Erdwaerme",
+     "url": "https://www.werftquartier-bremerhaven.de/aktuelles/15-Millionen-Euro-fur-Erdwarme-im-Werftquartier~n83"
+    },
+    {
+     "name": "DEMO, 18.12.2023",
+     "url": "https://demo-online.de/aktuelles/nutzung-von-geothermie-im-werftquartier-bremerhaven"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Bremen climate action plan page (last updated 28.10.2026) confirms 4.5 km probe in the Dedesdorf salt dome, about 650 kW, status delayed, federal funds promised, funding application in preparation, milestone 12/2026, start 2027, completion 2029. Werftquartier and DEMO (18.12.2023) pages confirm EUR 15 million federal funding. Borderline as 'active' because evidence is a funding promise and a pending application rather than a permit; kept because the site and measure are named and updated in 2026.",
+   "region_group": "hh-sh-hb",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Munster deep geothermal project (Heide-Geo)",
+   "kind": "active",
+   "stage": "In execution",
+   "state": "Lower Saxony",
+   "municipality": "Munster",
+   "operator": "Heide-Geo GmbH (Stadtwerke Munster-Bispingen GmbH)",
+   "lat": 52.986,
+   "lon": 10.087,
+   "approx": true,
+   "depth_note": "Depth not stated in the sources opened; water of up to 154 C at final depth of a re-used gas well",
+   "status_line": "Geothermal doublet for district heating based on two former ExxonMobil gas wells near the B71 outside Munster, supported by a EUR 7.1 million state grant approved in 2023. In August 2026 the operator reported water of up to 154 C at final depth after workover of the first well and rated first results as fundamentally positive; a detailed report and a decision on next steps are to follow.",
+   "source_name": "stadt+werk, 28 August 2026",
+   "source_url": "https://www.stadt-und-werk.de/k21-meldungen/heisses-wasser-mit-bis-zu-154-grad-entdeck/",
+   "sources": [
+    {
+     "name": "stadt+werk, 28 August 2026",
+     "url": "https://www.stadt-und-werk.de/k21-meldungen/heisses-wasser-mit-bis-zu-154-grad-entdeck/"
+    },
+    {
+     "name": "ThinkGeoEnergy, 2 September 2026",
+     "url": "https://www.thinkgeoenergy.com/initial-results-positive-for-geothermal-heating-project-in-munster-germany/"
+    },
+    {
+     "name": "ThinkGeoEnergy, 31 July 2025",
+     "url": "https://www.thinkgeoenergy.com/geothermal-project-in-munster-germany-to-benefit-from-re-use-of-two-exxonmobil-gas-wells/"
+    },
+    {
+     "name": "Tiefe Geothermie, 11 September 2025",
+     "url": "https://www.tiefegeothermie.de/news/doppelter-jackpot-fuer-tiefengeothermie-projekt-der-stadtwerke-munster-bispingen"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "All three sources opened. stadt+werk (28 Aug 2026) confirms up to 154 C at final depth of the first re-worked well, site at the B71, positive first assessment, detailed report and decision on next steps to follow. ThinkGeoEnergy (31 Jul 2025) confirms two former ExxonMobil wells and the EUR 7.1 million state grant approved in 2023. Workover of the well has started, so In execution is right. No newer status could be searched (search budget exhausted).",
+   "region_group": "ni",
+   "bucket": "execution"
+  },
+  {
+   "name": "Ahnsbeck geothermal well (DemoCELL)",
+   "kind": "active",
+   "stage": "In execution",
+   "state": "Lower Saxony",
+   "municipality": "Ahnsbeck",
+   "operator": "Baker Hughes INTEQ GmbH with University of Göttingen; SVO examining heat supply",
+   "lat": 52.617,
+   "lon": 10.283,
+   "approx": true,
+   "depth_note": "About 2,500 m, Rhaetian sandstone; 113 C reservoir temperature reported",
+   "status_line": "Federally funded exploration well (DemoCELL, funding period 1 December 2024 to 30 November 2026) drilled by Baker Hughes to about 2,500 m into Rhaetian sandstone; hydraulic tests in 2025 produced more than 1,000 m3 of thermal water at over 100 C at surface. As of September 2025, SVO planned a heat supply for Ahnsbeck, Lachendorf and Celle and was waiting for a federal funding notice to start a feasibility study.",
+   "source_name": "energieforschung.de, 10 June 2025",
+   "source_url": "https://www.energieforschung.de/de/aktuelles/news/2025/erfolg-bei-geothermiebohrung-in-niedersachsen",
+   "sources": [
+    {
+     "name": "energieforschung.de, 10 June 2025",
+     "url": "https://www.energieforschung.de/de/aktuelles/news/2025/erfolg-bei-geothermiebohrung-in-niedersachsen"
+    },
+    {
+     "name": "University of Göttingen press release, 4 June 2025",
+     "url": "https://uni-goettingen.de/en/3240.html?id=7823"
+    },
+    {
+     "name": "SVO news, 22 August 2025",
+     "url": "https://www.svo.de/news/svo-gruppe-prueft-zukunftsweisende-waermeversorgung-mit-erdwaerme-in-celle-lachendorf-und-ahnsbeck"
+    },
+    {
+     "name": "Tiefe Geothermie, 14 September 2025",
+     "url": "https://www.tiefegeothermie.de/news/ahnsbeck-kann-ein-vorzeigeprojekt-werden-erstes-tiefengeothermie-vorhaben-niedersachsen-vor"
+    },
+    {
+     "name": "LBEG press release, 29 September 2023 (field Ahnsbeck)",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/baker-hughes-inteq-gmbh-bekommt-feld-ahnsbeck-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-225901.html"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Facts confirmed in energieforschung.de, University of Göttingen, SVO and LBEG pages. Changed: the DemoCELL funding period ended on 30 November 2026, so the wording 'runs until' is outdated as of today; added the September 2025 status (113 C at about 2,500 m, SVO waiting for the federal funding notice before starting a feasibility study) from Tiefe Geothermie, which is newer than the August 2025 SVO news. No source after September 2025 could be searched.",
+   "region_group": "ni",
+   "bucket": "execution"
+  },
+  {
+   "name": "Bad Bevensen geothermal heating project",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Bad Bevensen",
+   "operator": "NULLCOZWEI GmbH",
+   "lat": 53.079,
+   "lon": 10.582,
+   "approx": true,
+   "depth_note": "Two wells planned; target about 3,300 m (February 2026 source) or 3,400 m (September 2026 source), up to 128 C expected",
+   "status_line": "Hydrothermal district heating project with two planned wells to about 3,400 m, continued by the private developer NULLCOZWEI after the city council voted in January 2025 against the municipal version. As reported on 8 September 2026, EUR 200,000 of federal funding was committed for the exploration phase and seismic surveys were to begin soon; heat supply is targeted by 2029.",
+   "source_name": "ThinkGeoEnergy, 8 September 2026",
+   "source_url": "https://www.thinkgeoenergy.com/geothermal-heating-project-in-bad-bevensen-germany-secures-federal-funding/",
+   "sources": [
+    {
+     "name": "ThinkGeoEnergy, 8 September 2026",
+     "url": "https://www.thinkgeoenergy.com/geothermal-heating-project-in-bad-bevensen-germany-secures-federal-funding/"
+    },
+    {
+     "name": "ThinkGeoEnergy, 24 February 2026",
+     "url": "https://www.thinkgeoenergy.com/geothermal-heating-project-in-bad-bevensen-germany-to-move-forward-with-exploration/"
+    },
+    {
+     "name": "Tiefe Geothermie, 16 February 2026",
+     "url": "https://www.tiefegeothermie.de/news/dank-neuem-partner-und-neuem-foerderprogramm-bad-bevensen-macht-tempo-auf-dem-weg-zur"
+    },
+    {
+     "name": "ThinkGeoEnergy, 31 January 2025 (council vote)",
+     "url": "https://www.thinkgeoenergy.com/city-council-strikes-down-geothermal-heating-project-in-bad-bevensen-germany/"
+    },
+    {
+     "name": "LBEG press release, 3 February 2023 (field Ilmenau I, granted to the city until 31 January 2025)",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-landkreis-uelzen-stadt-bad-bevensen-bekommt-feld-ilmenau-i-zugeteilt-219331.html"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "ThinkGeoEnergy 8 Sep 2026 confirms NULLCOZWEI, EUR 200,000 federal funding commitment for the exploration phase, two wells, 3,400 m target, seismic soon, heat supply by 2029. Council vote confirmed by ThinkGeoEnergy of 31 January 2025 (13 to 12), added as a source. Changed: the LBEG Ilmenau I release shows the licence was held by the city and initially valid only until 31 January 2025; no source opened shows a current licence, so the LBEG link is relabelled accordingly, and the depth wording is aligned (3,300 m in the February 2026 source, 3,400 m in the September 2026 source). No seismic survey has been confirmed as carried out.",
+   "region_group": "ni",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Burgwedel geothermal heating project (field Burgwedel)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Burgwedel",
+   "operator": "Norddeutsche Erdwärme Gewinnungsgesellschaft GmbH (NDEWG); heat network by enercity contracting GmbH",
+   "lat": 52.493,
+   "lon": 9.853,
+   "approx": true,
+   "depth_note": "Target depth not stated",
+   "status_line": "Planned deep geothermal heat supply for Grossburgwedel, announced in April 2024 by enercity contracting, NDEWG and the City of Burgwedel. The LBEG re-granted the Burgwedel exploration licence (just under 66 km2) to NDEWG effective 1 March 2025 for three years, until 28 February 2028.",
+   "source_name": "LBEG press release, 21 February 2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-vergibt-erlaubnis-zur-aufsuchung-von-erdwarme-ndewg-bekommt-feld-burgwedel-neu-zugeteilt-239744.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 21 February 2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-vergibt-erlaubnis-zur-aufsuchung-von-erdwarme-ndewg-bekommt-feld-burgwedel-neu-zugeteilt-239744.html"
+    },
+    {
+     "name": "Hannover.de, 23 April 2024",
+     "url": "https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Wirtschaft-Wissenschaft-2024/Geothermie-Nah­wärme­projekt-in-Burg­wedel"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 21 February 2025 confirms NDEWG, just under 66 km2, effective 1 March, three years until 28 February 2028. Hannover.de of 23 April 2024 confirms the planned deep geothermal heat network for Grossburgwedel with enercity contracting, NDEWG and the city. No drilling reported, so In preparation.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Celle geothermal exploration (field Altencelle)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Celle",
+   "operator": "Baker Hughes INTEQ GmbH",
+   "lat": 52.625,
+   "lon": 10.081,
+   "approx": true,
+   "depth_note": "Not stated",
+   "status_line": "Exploration licence for geothermal energy covering just over 133 km2 around the town of Celle, announced by the LBEG on 26 April 2023 and valid until 14 April 2028. Field work requires separately approved operating plans.",
+   "source_name": "LBEG press release, 26 April 2023",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/landkreis-celle-baker-hughes-inteq-gmbh-bekommt-feld-altencelle-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-221713.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 26 April 2023",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/landkreis-celle-baker-hughes-inteq-gmbh-bekommt-feld-altencelle-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-221713.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 26 April 2023 confirms holder, just over 133 km2 around Celle and validity until 14 April 2028. Licence only; no field work found. Note that the same holder's Ahnsbeck field is where the actual well was drilled.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Hannover Kronsberg geothermal exploration (field Kronsberg)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Hannover",
+   "operator": "Avacon Natur GmbH",
+   "lat": 52.34,
+   "lon": 9.83,
+   "approx": true,
+   "depth_note": "Not stated",
+   "status_line": "Exploration licence for geothermal energy covering about 70 km2 southeast of Hannover between Laatzen, Bemerode, Anderten and Sehnde, valid from 1 September 2024 to 31 August 2028. Avacon sees potential for deep geothermal projects for heat supply in Hannover.",
+   "source_name": "LBEG press release, 29 August 2024",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-avacon-bekommt-feld-kronsberg-bei-hannover-zugeteilt-235067.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 29 August 2024",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-avacon-bekommt-feld-kronsberg-bei-hannover-zugeteilt-235067.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 29 August 2024 confirms Avacon Natur GmbH, about 70 km2, location, and term 1 September 2024 to 31 August 2028.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Wolfsburg geothermal exploration (field Wolfsburger Revier)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Wolfsburg",
+   "operator": "Stadtwerke Wolfsburg AG",
+   "lat": 52.423,
+   "lon": 10.787,
+   "approx": true,
+   "depth_note": "Not stated",
+   "status_line": "Exploration licence for deep geothermal energy covering just over 123.5 km2 across much of Wolfsburg and surrounding municipalities, valid from 1 February 2025 to 31 January 2030. Field work requires separately approved operating plans.",
+   "source_name": "LBEG press release, 8 January 2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/stadtwerke-wolfsburg-ag-bekommt-wolfsburger-revier-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-238493.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 8 January 2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/stadtwerke-wolfsburg-ag-bekommt-wolfsburger-revier-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-238493.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 8 January 2025 confirms Stadtwerke Wolfsburg AG, just over 123.5 km2, term 1 February 2025 to 31 January 2030.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Braunschweig geothermal exploration (fields Braunschweig V, VI, VII and Gifhorn II)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Braunschweig",
+   "operator": "BS|ENERGY (Braunschweiger Versorgungs-AG & Co. KG)",
+   "lat": 52.269,
+   "lon": 10.521,
+   "approx": true,
+   "depth_note": "Deeper than 400 m; no project depth stated",
+   "status_line": "Four exploration licences for geothermal energy: Braunschweig V (just under 270 km2, 1 January 2025 to 31 December 2027) and Braunschweig VI, Braunschweig VII and Gifhorn II (together just over 692 km2, until 31 October 2028). BS|ENERGY states it is compiling existing well and seismic data into a subsurface model; no technical measures have started.",
+   "source_name": "LBEG press release, 3 November 2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnisse-zur-aufsuchung-von-erdwarme-braunschweiger-versorgungs-ag-bekommt-drei-felder-zugeteilt-246198.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 3 November 2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnisse-zur-aufsuchung-von-erdwarme-braunschweiger-versorgungs-ag-bekommt-drei-felder-zugeteilt-246198.html"
+    },
+    {
+     "name": "LBEG press release, 12 December 2024 (Braunschweig V)",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/bs-energy-bekommt-feld-braunschweig-v-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-237994.html"
+    },
+    {
+     "name": "BS|ENERGY, Wärmewende page",
+     "url": "https://www.bs-energy.de/engagement/umwelt/waermewende"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Both LBEG releases and the BS|ENERGY page opened. Braunschweig V: just under 270 km2, 1 January 2025 to 31 December 2027. Braunschweig VI, VII and Gifhorn II: together just over 692 km2, until 31 October 2028. BS|ENERGY confirms data compilation for a subsurface model and that no technical measures have started.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Oldenburg geothermal exploration (field Mühlenhofsweg)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Oldenburg",
+   "operator": "Stadt Oldenburg",
+   "lat": 53.165,
+   "lon": 8.235,
+   "approx": true,
+   "depth_note": "Not stated",
+   "status_line": "Exploration licence for geothermal energy covering just under 9 km2 in northeast Oldenburg (Nadorst, Ohmstede, Donnerschwee), valid from 1 February 2024 to 31 January 2027. The city sees potential for deep geothermal projects to heat public buildings.",
+   "source_name": "LBEG press release, 23 January 2024",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/stadt-oldenburg-bekommt-feld-muhlenhofsweg-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-228894.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 23 January 2024",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/stadt-oldenburg-bekommt-feld-muhlenhofsweg-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-228894.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 23 January 2024 confirms Stadt Oldenburg, just under 9 km2, districts Nadorst, Ohmstede and Donnerschwee, term 1 February 2024 to 31 January 2027, purpose heating public buildings. Licence is still valid today but expires in two months. See note on the Flötenteich bath well, which lies in this area but could not be verified from a primary source.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Oldenburg area geothermal exploration (field Kreyenbrück)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Oldenburg",
+   "operator": "EWE Vertrieb GmbH",
+   "lat": 53.115,
+   "lon": 8.215,
+   "approx": true,
+   "depth_note": "Deeper than 400 m",
+   "status_line": "Exploration licence for geothermal energy from depths greater than 400 m covering about 231 km2, partly within the city of Oldenburg, granted effective 1 August 2025 and valid until 31 July 2028. The holder sees potential for commercial deep geothermal heat projects.",
+   "source_name": "LBEG press release, 7 August 2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-243920.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 7 August 2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-243920.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 7 August 2025 confirms EWE Vertrieb GmbH, about 231 km2, partly over the city of Oldenburg, effective 1 August, three years until 31 July 2028, depth over 400 m.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Nienburg geothermal exploration (field Nienburg-Weser)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Nienburg (Weser)",
+   "operator": "Avacon Natur GmbH",
+   "lat": 52.641,
+   "lon": 9.208,
+   "approx": true,
+   "depth_note": "Not stated",
+   "status_line": "Exploration licence for geothermal energy covering just under 97 km2 around the city of Nienburg (Weser), granted effective 1 May 2025 and valid until 30 April 2027. Avacon Natur sees potential for commercial deep geothermal heat projects.",
+   "source_name": "LBEG press release, 29 April 2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-in-der-mittelweserregion-lbeg-teilt-erlaubnisfeld-nienburg-weser-zu-241472.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 29 April 2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-in-der-mittelweserregion-lbeg-teilt-erlaubnisfeld-nienburg-weser-zu-241472.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 29 April 2025 confirms Avacon Natur GmbH, just under 97 km2, effective 1 May, two years until 30 April 2027.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Bad Rehburg geothermal exploration (field Bad Rehburg)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Rehburg-Loccum",
+   "operator": "Umwelt & Energie GmbH & Co. KG",
+   "lat": 52.44,
+   "lon": 9.22,
+   "approx": true,
+   "depth_note": "Deeper than 400 m",
+   "status_line": "Exploration licence for geothermal energy from depths greater than 400 m covering just under 31.5 km2 between Loccum and the Steinhuder Meer, granted effective 1 January 2026 and valid until 31 December 2028. The holder sees potential for commercial deep geothermal heat projects.",
+   "source_name": "LBEG press release, 7 January 2026",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-am-steinhuder-meer-lbeg-teilt-erlaubnisfeld-bad-rehburg-zu-247700.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 7 January 2026",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-am-steinhuder-meer-lbeg-teilt-erlaubnisfeld-bad-rehburg-zu-247700.html"
+    },
+    {
+     "name": "Tiefe Geothermie, 9 January 2026",
+     "url": "https://www.tiefegeothermie.de/news/neues-erlaubnisfeld-zur-aufsuchung-von-erdwaerme-niedersachsen"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 7 January 2026 and Tiefe Geothermie of 9 January 2026 confirm holder, just under 31.5 km2, between Loccum and the Steinhuder Meer, effective 1 January 2026 until 31 December 2028, depth over 400 m. Coordinates moved slightly to the locality of Bad Rehburg.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Wunstorf geothermal exploration (field Meerwärme I)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Wunstorf",
+   "operator": "Stadtwerke Wunstorf GmbH & Co. KG",
+   "lat": 52.424,
+   "lon": 9.436,
+   "approx": true,
+   "depth_note": "Deeper than 400 m",
+   "status_line": "Exploration licence for geothermal energy from depths greater than 400 m covering just over 83.5 km2 around Wunstorf, granted effective 1 December 2025 and valid until 30 November 2028. The holder sees potential for commercial deep geothermal heat projects.",
+   "source_name": "LBEG press release, 25 November 2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/stadtwerke-wunstorf-bekommen-das-feld-meerwarme-i-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-246780.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 25 November 2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/stadtwerke-wunstorf-bekommen-das-feld-meerwarme-i-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-246780.html"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "LBEG release of 25 November 2025 confirms holder, term (1 December 2025 to 30 November 2028) and depth. Wording only: the source says 'gut 83,5 Quadratkilometer', so 'about' changed to 'just over'.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Delmenhorst geothermal exploration (field Delmenhorst)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Delmenhorst",
+   "operator": "OMV Green Energy GmbH",
+   "lat": 53.05,
+   "lon": 8.63,
+   "approx": true,
+   "depth_note": "Deeper than 400 m",
+   "status_line": "Exploration licence for geothermal energy from depths greater than 400 m covering just over 25 km2 from the eastern edge of Delmenhorst to Brinkum, adjoining the holder's two Bremen fields, announced by the LBEG on 30 October 2025 and valid until 14 October 2027. The holder sees potential for commercial deep geothermal heat projects.",
+   "source_name": "LBEG press release, 30 October 2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-links-und-rechts-der-weser-lbeg-teilt-erlaubnisfelder-in-bremen-und-delmenhorst-zu-246133.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 30 October 2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-links-und-rechts-der-weser-lbeg-teilt-erlaubnisfelder-in-bremen-und-delmenhorst-zu-246133.html"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "LBEG release of 30 October 2025 confirms OMV Green Energy GmbH, Delmenhorst field valid two years until 14 October 2027, depth over 400 m. Wording only: source says 'gut 25 Quadratkilometer' (just over 25 km2). The two Bremen fields were limited to 14 October 2026 per the same release; this does not affect the Delmenhorst field.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Nordenham geothermal exploration (field Blexen I)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Nordenham",
+   "operator": "BEAN Bremerhavener Entwicklungsgesellschaft",
+   "lat": 53.53,
+   "lon": 8.53,
+   "approx": true,
+   "depth_note": "Deeper than 400 m",
+   "status_line": "Exploration licence for geothermal energy from depths greater than 400 m covering just over 26.5 km2 over the northern part of Nordenham on the Weser estuary, granted effective 1 June 2025 together with the Bremerhaven I field and valid until 31 May 2028. The holder sees potential for commercial deep geothermal heat projects.",
+   "source_name": "LBEG press release, 13 June 2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-an-der-wesermundung-lbeg-teilt-erlaubnisfelder-blexen-i-und-bremerhaven-i-zu-242522.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 13 June 2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-an-der-wesermundung-lbeg-teilt-erlaubnisfelder-blexen-i-und-bremerhaven-i-zu-242522.html"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "LBEG release confirms BEAN Bremerhavener Entwicklungsgesellschaft, Blexen I over the northern part of Nordenham, effective 1 June, until 31 May 2028, depth over 400 m. Changed: source name now carries the release date (13 June 2025) and area wording follows the source ('gut 26,5', just over 26.5 km2).",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Hemslingen II geothermal exploration",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Hemslingen",
+   "operator": "ESSO Deutschland GmbH (ExxonMobil)",
+   "lat": 53.08,
+   "lon": 9.6,
+   "approx": true,
+   "depth_note": "Deeper than 400 m",
+   "status_line": "Exploration licence for geothermal energy from depths greater than 400 m covering just under 284 km2 between Soltau, Schneverdingen, Visselhövede and Rotenburg (Wümme), effective 1 March 2026 and valid until 31 December 2029. The holder states the heat could be used in a later lithium operation in its largely overlapping Hemslingen lithium field.",
+   "source_name": "LBEG press release, 27 February 2026",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-am-westrand-der-heide-lbeg-teilt-erlaubnisfeld-hemslingen-ii-zu-249073.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 27 February 2026",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-am-westrand-der-heide-lbeg-teilt-erlaubnisfeld-hemslingen-ii-zu-249073.html"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "LBEG release of 27 February 2026 confirms ESSO Deutschland GmbH, effective 1 March 2026 until 31 December 2029, depth over 400 m, and the stated link to a later lithium operation. Wording only: source says 'knapp 284 Quadratkilometer' (just under 284 km2). Borderline case for the map: a geothermal licence without a named heat project, driven by lithium plans.",
+   "region_group": "ni",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Lingen geothermal exploration (field Lingen II)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Lingen (Ems)",
+   "operator": "Norddeutsche Erdwärme Gewinnungsgesellschaft GmbH (NDEWG)",
+   "lat": 52.523,
+   "lon": 7.323,
+   "approx": true,
+   "depth_note": "Not stated",
+   "status_line": "Exploration licence for geothermal energy covering just over 75 km2 over the city of Lingen and parts of Lengerich and Wietmarschen, granted effective 1 March 2025 and valid until 28 February 2030. The holder sees potential for commercial deep geothermal heat projects.",
+   "source_name": "LBEG press release, 21 February 2025",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-vergibt-erlaubnis-zur-aufsuchung-von-erdwarme-ndewg-bekommt-feld-lingen-ii-zugeteilt-239741.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 21 February 2025",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-vergibt-erlaubnis-zur-aufsuchung-von-erdwarme-ndewg-bekommt-feld-lingen-ii-zugeteilt-239741.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 21 February 2025 confirms NDEWG, just over 75 km2, Lingen plus parts of Lengerich and Wietmarschen, effective 1 March 2025, five years until 28 February 2030.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Nordhorn geothermal exploration (field Nordhorn)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Nordhorn",
+   "operator": "Norddeutsche Erdwärmegewinnungsgesellschaft mbH (NDEWG)",
+   "lat": 52.432,
+   "lon": 7.068,
+   "approx": true,
+   "depth_note": "Not stated",
+   "status_line": "Exploration licence for geothermal energy covering just over 71.6 km2 around the city of Nordhorn, effective 1 February 2023 and valid until 31 January 2028. The holder sees potential for deep geothermal heat projects; field work requires approved operating plans.",
+   "source_name": "LBEG press release, 30 January 2023",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-grafschaft-bentheim-ndewg-bekommt-feld-nordhorn-zugeteilt-219158.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 30 January 2023",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-grafschaft-bentheim-ndewg-bekommt-feld-nordhorn-zugeteilt-219158.html"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "LBEG release of 30 January 2023 confirms NDEWG, effective 1 February 2023, five years until 31 January 2028. Wording only: source says 'gut 71,6 Quadratkilometer' (just over 71.6 km2). The only evidence is the licence grant of early 2023; no later field work found.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Bad Bentheim geothermal exploration (field Bentheimer Wald)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Bad Bentheim",
+   "operator": "Norddeutsche Erdwärmegewinnungsgesellschaft mbH (NDEWG)",
+   "lat": 52.303,
+   "lon": 7.158,
+   "approx": true,
+   "depth_note": "Deeper than 400 m",
+   "status_line": "Exploration licence for geothermal energy from depths greater than 400 m, held since 15 June 2022 and valid until 14 June 2027. On 21 August 2026 the LBEG announced the reduction of the field from just over 215 km2 to a little more than 116 km2, a strip from the Dutch border through Bad Bentheim and Schüttorf.",
+   "source_name": "LBEG press release, 21 August 2026",
+   "source_url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-bei-bad-bentheim-erlaubnisfeld-wird-deutlich-kleiner-253243.html",
+   "sources": [
+    {
+     "name": "LBEG press release, 21 August 2026",
+     "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-bei-bad-bentheim-erlaubnisfeld-wird-deutlich-kleiner-253243.html"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LBEG release of 21 August 2026 confirms NDEWG, licence held since 15 June 2022, valid until 14 June 2027, reduction from just over 215 km2 to a little more than 116 km2, strip from the Dutch border through Bad Bentheim and Schüttorf, depth over 400 m.",
+   "region_group": "ni",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Bad Fallingbostel geothermal exploration (Mondelez plant)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Lower Saxony",
+   "municipality": "Bad Fallingbostel",
+   "operator": "Mondelez Deutschland Snacks Production GmbH & Co. KG",
+   "lat": 52.867,
+   "lon": 9.697,
+   "approx": true,
+   "depth_note": "Not stated",
+   "status_line": "Exploration licence for geothermal energy covering around 100 km2 around Bad Fallingbostel, reported on 14 March 2024; an industry list as of December 2024 gives the term end as 29 February 2028. Mondelez sees potential for deep geothermal projects to generate heat.",
+   "source_name": "ThinkGeoEnergy, 14 March 2024",
+   "source_url": "https://www.thinkgeoenergy.com/mondelez-granted-geothermal-exploration-permit-in-bad-fallingbostel-germany/",
+   "sources": [
+    {
+     "name": "ThinkGeoEnergy, 14 March 2024",
+     "url": "https://www.thinkgeoenergy.com/mondelez-granted-geothermal-exploration-permit-in-bad-fallingbostel-germany/"
+    },
+    {
+     "name": "BVEG, Tiefe Geothermie und Lithium in Deutschland 2025 (status December 2024)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "ThinkGeoEnergy of 14 March 2024 confirms Mondelez, around 100 km2 around Bad Fallingbostel and the deep geothermal heat purpose. The BVEG list (status December 2024) confirms the term end 29 February 2028 and 100 km2. No primary LBEG release could be located without search; only trade press and the industry list support this entry, and no progress after March 2024 was found.",
+   "region_group": "ni",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Schwerin-Lankow geothermal heating plant (Lankow I)",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Mecklenburg-Vorpommern",
+   "municipality": "Schwerin",
+   "operator": "Stadtwerke Schwerin GmbH",
+   "lat": 53.655,
+   "lon": 11.375,
+   "approx": true,
+   "depth_note": "About 1,300 m, 56 C brine, sandstone reservoir (Upper Keuper/Rhaetian per Bundesverband Geothermie)",
+   "status_line": "Hydrothermal doublet at about 1,300 m depth producing 56 C brine from a sandstone reservoir, raised by four heat pumps with a combined 7.35 MW for district heating; in operation since October 2024. As of October 2025 the operator planned to raise production at Lankow to up to 500 m3/h and to cover 60% of district heating demand by 2035.",
+   "source_name": "Energie & Management, 28 October 2025",
+   "source_url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/schwerin-heizt-mit-waerme-aus-1.300-metern-tiefe-338837",
+   "sources": [
+    {
+     "name": "Energie & Management, 28 October 2025",
+     "url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/schwerin-heizt-mit-waerme-aus-1.300-metern-tiefe-338837"
+    },
+    {
+     "name": "energieforschung.de, 13 February 2025",
+     "url": "https://www.energieforschung.de/de/aktuelles/news/2025/geothermie-anlage-sorgt-fuer-klimafreundliche-waerme-in-schwerin"
+    },
+    {
+     "name": "Stadtwerke Schwerin, Regionale Energieerzeugung",
+     "url": "https://www.stadtwerke-schwerin.de/wir-fuer-schwerin/regionale-energieerzeugung"
+    },
+    {
+     "name": "Bundesverband Geothermie, Lexikon: Schwerin Geothermieanlage",
+     "url": "https://www.geothermie.de/bibliothek/lexikon-der-geothermie/s/schwerin-geothermieanlage"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "All facts in status_line found in Energie & Management (28 Oct 2025): 1,300 m, 56 C, four heat pumps totalling 7.35 MW, operation since October 2024, planned up to 500 m3/h and 60% by 2035. energieforschung.de and Bundesverband Geothermie confirm start on 22 October 2024 and Upper Keuper (Rhaetian). Coordinates plausible for the Lankow energy site (the BVG lexicon gives 53.6116, 11.3781, which lies south of the Lankow district, so the approximate Lankow coordinates were kept).",
+   "region_group": "mv",
+   "bucket": "operating"
+  },
+  {
+   "name": "Neustadt-Glewe geothermal heating plant",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Mecklenburg-Vorpommern",
+   "municipality": "Neustadt-Glewe",
+   "operator": "Erdwärme Neustadt-Glewe GmbH",
+   "lat": 53.379,
+   "lon": 11.588,
+   "approx": true,
+   "depth_note": "Production well 2,450 m, injection well 2,335 m; brine about 97 C; Upper Keuper",
+   "status_line": "Hydrothermal doublet supplying district heating since 1994, with a 2,450 m production well and a 2,335 m injection well and brine at about 97 C. A sidetrack from the existing production well was drilled from mid-July 2023 to raise output to 120 m3/h, equivalent to 5,000 kW thermal, at a cost of about 3 million euros with federal funding.",
+   "source_name": "WEMAG press release, 3 August 2023",
+   "source_url": "https://www.wemag.com/aktuelles-presse/geothermie-anlage-neustadt-glewe-erhaelt-erweiterung",
+   "sources": [
+    {
+     "name": "WEMAG press release, 3 August 2023",
+     "url": "https://www.wemag.com/aktuelles-presse/geothermie-anlage-neustadt-glewe-erhaelt-erweiterung"
+    },
+    {
+     "name": "Tiefe Geothermie project page Neustadt-Glewe",
+     "url": "https://www.tiefegeothermie.de/projekte/neustadt-glewe"
+    },
+    {
+     "name": "Bundesverband Geothermie poster, February 2026",
+     "url": "https://www.geothermie.de/fileadmin/user_upload/Aktuelles/Geothermie_in_Zahlen/BVG-TG-Poster-A1-cmyk-2026-02-10-digital.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "WEMAG press release of 3 August 2023 supports every figure: operating since 1994, 2,450 m and 2,335 m wells, 97 C, sidetrack drilling from mid-July 2023, target 120 m3/h and 5,000 kW, about 3 million euros, federal ministry funding. Tiefe Geothermie page lists the plant as in operation. No newer source could be searched (search budget exhausted).",
+   "region_group": "mv",
+   "bucket": "operating"
+  },
+  {
+   "name": "Waren (Müritz) geothermal heating plant (Papenberg)",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Mecklenburg-Vorpommern",
+   "municipality": "Waren (Müritz)",
+   "operator": "Stadtwerke Waren GmbH",
+   "lat": 53.513,
+   "lon": 12.7,
+   "approx": true,
+   "depth_note": "Wells between 1,200 m and 1,655 m; Rhaetian Keuper; about 60 C",
+   "status_line": "Hydrothermal plant in the Rhaetian Keuper with wells of 1,200 m to 1,655 m and a reservoir temperature of about 60 C, supplying district heating on the Papenberg since 1984. One of the roughly 40 year old wells was overhauled in 2025 at a cost of about one million euros, and a large heat pump is planned in the long term.",
+   "source_name": "Tiefe Geothermie project page Waren (Müritz)",
+   "source_url": "https://www.tiefegeothermie.de/projekte/waren-mueritz",
+   "sources": [
+    {
+     "name": "Tiefe Geothermie project page Waren (Müritz)",
+     "url": "https://www.tiefegeothermie.de/projekte/waren-mueritz"
+    },
+    {
+     "name": "Nordkurier, 5 August 2024",
+     "url": "https://www.nordkurier.de/regional/mueritz/zwei-unternehmen-planen-ausbau-der-geothermie-in-der-mueritzregion-2767617"
+    },
+    {
+     "name": "ThinkGeoEnergy, 10 July 2023",
+     "url": "https://www.thinkgeoenergy.com/waren-germany-contemplates-expansion-of-geothermal-heating/?noamp=mobile"
+    },
+    {
+     "name": "Bundesverband Geothermie poster, February 2026",
+     "url": "https://www.geothermie.de/fileadmin/user_upload/Aktuelles/Geothermie_in_Zahlen/BVG-TG-Poster-A1-cmyk-2026-02-10-digital.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Tiefe Geothermie project page confirms Stadtwerke Waren GmbH, wells of 1,200 m to 1,655 m, Rhaetian Keuper, 60 C, heat supply since 1984, the 2025 overhaul of one well for about one million euros and the long-term large heat pump plan. Papenberg site confirmed by Nordkurier (5 Aug 2024) and ThinkGeoEnergy.",
+   "region_group": "mv",
+   "bucket": "operating"
+  },
+  {
+   "name": "Neubrandenburg geothermal conversion (former aquifer heat storage, Bachstraße)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Mecklenburg-Vorpommern",
+   "municipality": "Neubrandenburg",
+   "operator": "Neubrandenburger Stadtwerke GmbH (neu.sw)",
+   "lat": 53.5591,
+   "lon": 13.2476,
+   "approx": false,
+   "depth_note": "Existing wells of about 1,250 to 1,300 m; about 55 C; Upper Keuper (Rhaetian)",
+   "status_line": "Planned conversion of the deep aquifer heat storage at Bachstraße, with two existing wells of about 1,300 m and roughly 55 C water, into a geothermal plant feeding district heating via heat pumps; dismantling of the storage had begun by April 2023. The transformation plan presented in June 2025 foresees medium-deep geothermal plants (at least 4 x 5 MW per the operator) covering about 50% of district heating demand; the municipal heat plan was adopted in mid-June 2026 and no construction date is published.",
+   "source_name": "Neubrandenburger Stadtwerke, Wärmewende",
+   "source_url": "https://www.neu-sw.de/waermewende",
+   "sources": [
+    {
+     "name": "Neubrandenburger Stadtwerke, Wärmewende",
+     "url": "https://www.neu-sw.de/waermewende"
+    },
+    {
+     "name": "City of Neubrandenburg press release, 12 June 2025",
+     "url": "https://www.neubrandenburg.de/index.php?ModID=7&FID=3330.6594.1&object=tx%7C3330.6594.1"
+    },
+    {
+     "name": "Nordkurier, 6 April 2023",
+     "url": "https://www.nordkurier.de/regional/neubrandenburg/erdwaerme-soll-neubrandenburgern-wieder-staerker-einheizen-1522133"
+    },
+    {
+     "name": "Bundesverband Geothermie, Lexikon: Neubrandenburg Geothermieanlage",
+     "url": "https://www.geothermie.de/bibliothek/lexikon-der-geothermie/n/neubrandenburg-geothermieanlage"
+    },
+    {
+     "name": "Wikipedia: Geothermische Heizzentrale Neubrandenburg (coordinates)",
+     "url": "https://de.wikipedia.org/wiki/Geothermische_Heizzentrale_Neubrandenburg"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Facts check out (Nordkurier 6 Apr 2023: conversion of Bachstraße storage, two existing wells about 1,300 m, about 55 C, dismantling begun; city press release 12 Jun 2025: about 50% of district heating from medium-deep geothermal). Updated status_line with the operator's current page: planned capacity of at least 4 x 5 MW at about 16 million euros per plant, and municipal heat plan adopted in mid-June 2026. Note the operator page itself does not name Bachstraße; the site link rests on the 2023 Nordkurier report and the BVG lexicon. Evidence of progress is planning-level only. Coordinates match Wikipedia.",
+   "region_group": "mv",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Geothermie Karlshagen (Usedom)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Mecklenburg-Vorpommern",
+   "municipality": "Karlshagen / Peenemünde",
+   "operator": "Usedomer Geothermie GmbH & Co. KG (Immobilienwert Sachsen AG)",
+   "lat": 54.11,
+   "lon": 13.83,
+   "approx": true,
+   "depth_note": "Two existing wells from 1986 to 1988, reservoir at about 1,850 m, about 57 C",
+   "status_line": "District heating project reusing two deep wells drilled in 1986 to 1988 into a reservoir at about 1,850 m with about 57 C brine, within the mining concession 'Karlshagen' for brine and geothermal heat; the operator reports a funding commitment in May 2023 and listed the project as in planning and permitting as of June 2024. On 27 August 2025 the operator and GETEC presented a newly developed CO2-neutral heat supply project to Karlshagen councillors, and the Peenemünde land use plan amendment for the Gesundheitspark Peenemünde-Karlshagen, whose environmental report addresses the geothermal project, was on public display from 25 September to 27 October 2025.",
+   "source_name": "Geothermie Karlshagen, Das Projekt",
+   "source_url": "https://geothermie-karlshagen.de/das-projekt/",
+   "sources": [
+    {
+     "name": "Geothermie Karlshagen, Das Projekt",
+     "url": "https://geothermie-karlshagen.de/das-projekt/"
+    },
+    {
+     "name": "Amt Usedom-Nord official gazette, 17 September 2025",
+     "url": "https://amtusedomnord.de/wp-content/uploads/2026/02/3429_UsedomNord_38_25_oW.pdf"
+    },
+    {
+     "name": "Immobilienwert Sachsen AG, Geothermie",
+     "url": "https://www.iws-ag.de/geothermie"
+    },
+    {
+     "name": "BVEG, Tiefe Geothermie und Lithium in Deutschland 2025 (licence table)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Project, wells, depth, temperature, May 2023 funding commitment and June 2024 status confirmed on the operator page; the 'Karlshagen' Bewilligung for brine and geothermal heat, the 27 Aug 2025 presentation and the 25 Sep to 27 Oct 2025 display confirmed in the Amt Usedom-Nord gazette. Reworded two points to match the gazette exactly: the displayed plan is the 4th amendment for the Gesundheitspark Peenemünde-Karlshagen (its environmental report addresses the geothermal project), and the presentation was of a newly developed CO2-neutral heat supply project together with GETEC. The operator's own schedule (construction 2025, heat from 2027) is not confirmed as met.",
+   "region_group": "mv",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Geothermie Fleesensee (Göhren-Lebbin)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Mecklenburg-Vorpommern",
+   "municipality": "Göhren-Lebbin",
+   "operator": "Fleesensee Green Energy GmbH",
+   "lat": 53.483,
+   "lon": 12.513,
+   "approx": true,
+   "depth_note": "More than 1,000 m, up to about 1,700 m per press reports; planner states 49 C production temperature at 80 m3/h",
+   "status_line": "Planned hydrothermal doublet to supply the Fleesensee hotel and spa resort, with drilling to more than 1,000 m and an investment of about 21 million euros; presented at a public information event on 21 August 2024 with drilling then scheduled from August 2025 and phased commissioning by mid-2027. The exploration licence 'Göhren-Lebbin' was listed with a term to 31 December 2025 and the planner BLS Energieplan lists the project with period 2026; no public confirmation of a drilling start was found.",
+   "source_name": "BEECH Resorts press release, 22 August 2024",
+   "source_url": "https://beechresorts.com/pressemitteilungen/informationsveranstaltung-zur-geplanten-tiefengeothermie-anlage-in-goehren-lebbin/",
+   "sources": [
+    {
+     "name": "BEECH Resorts press release, 22 August 2024",
+     "url": "https://beechresorts.com/pressemitteilungen/informationsveranstaltung-zur-geplanten-tiefengeothermie-anlage-in-goehren-lebbin/"
+    },
+    {
+     "name": "Nordkurier, 25 August 2024",
+     "url": "https://www.nordkurier.de/regional/mueritz/betreiber-der-fleesensee-hotels-legen-zeitplan-fuer-geothermie-projekt-vor-2825343"
+    },
+    {
+     "name": "BLS Energieplan project page",
+     "url": "https://www.bls-energieplan.de/projekte/geothermie-fleesensee"
+    },
+    {
+     "name": "BVEG, Tiefe Geothermie und Lithium in Deutschland 2025 (licence table)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "BEECH press release (22 Aug 2024) and Nordkurier (25 Aug 2024) confirm operator, more than 1,000 m, about 21 million euros, event on 21 August 2024, drilling planned from August 2025, phased commissioning to mid-2027. BVEG table (status December 2024) lists 'Göhren-Lebbin' to 31.12.2025. Added that the planner BLS Energieplan lists the project with period 2026 and a 49 C production temperature at 80 m3/h. I could not search for a 2026 drilling confirmation (search budget exhausted), so stage stays In preparation; this should be rechecked.",
+   "region_group": "mv",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Tiefengeothermie für Parchim",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Mecklenburg-Vorpommern",
+   "municipality": "Parchim",
+   "operator": "Stadtwerke Parchim GmbH",
+   "lat": 53.426,
+   "lon": 11.849,
+   "approx": true,
+   "depth_note": "Planned production well to about 2,000 m in sandstone layers",
+   "status_line": "Planned hydrothermal plant with a production well to about 2,000 m in sandstone layers, in the exploration field 'Parchim-Stadt' (licence listed to 29 February 2028). A 2D reflection seismic survey approved by Bergamt Stralsund was carried out in August 2024; the operator's last update of 22 August 2024 said the evaluation was pending before the project continues.",
+   "source_name": "Stadtwerke Parchim, seismic survey news",
+   "source_url": "https://www.stadtwerke-parchim.de/neuigkeiten/GEOTHERMIE-SEISMISCHE-MESSUNGEN.html",
+   "sources": [
+    {
+     "name": "Stadtwerke Parchim, seismic survey news",
+     "url": "https://www.stadtwerke-parchim.de/neuigkeiten/GEOTHERMIE-SEISMISCHE-MESSUNGEN.html"
+    },
+    {
+     "name": "Bergamt Stralsund public notice, 29 April 2024 (City of Parchim)",
+     "url": "https://www.parchim.de/de/bekanntmachungen/2024/20240423-bekanntmachung-parchim-stadt.pdf?cid=t9y"
+    },
+    {
+     "name": "Nordkurier, 23 July 2024",
+     "url": "https://www.nordkurier.de/regional/parchim/stadtwerke-parchim-starten-mit-bodenuntersuchung-fuer-geothermie-2725129"
+    },
+    {
+     "name": "BVEG, Tiefe Geothermie und Lithium in Deutschland 2025 (licence table)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Nordkurier (23 Jul 2024) confirms production well to about 2,000 m in sandstone layers and Bergamt Stralsund approval; Bergamt notice of 29 April 2024 confirms 2D reflection seismic in field 'Parchim-Stadt' by Stadtwerke Parchim; operator page confirms survey in August 2024 and the 22 August 2024 update that evaluation is pending; BVEG table lists licence to 29.02.2028. The operator page has no later geothermal update (a 9 April 2025 item titled 'Ausbau von Tiefen- und Fernwärme' does not mention geothermal in its text).",
+   "region_group": "mv",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Neustrelitz deep geothermal project",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Mecklenburg-Vorpommern",
+   "municipality": "Neustrelitz",
+   "operator": "Stadtwerke Neustrelitz GmbH",
+   "lat": 53.365,
+   "lon": 13.063,
+   "approx": true,
+   "depth_note": "Hot water at about 1.5 km depth",
+   "status_line": "Planned hydrothermal doublet for district heating targeting hot water at about 1.5 km depth, with a test well near the biomass heat and power plant. According to a report of 27 September 2026, Bergamt Stralsund has granted the mining law permit for the test well, funding still has to be secured, and drilling is planned to start in 2028.",
+   "source_name": "Nordkurier, 27 September 2026",
+   "source_url": "https://www.nordkurier.de/regional/neustrelitz/suche-nach-heissem-wasser-neustrelitz-will-1-5-kilometer-in-die-tiefe-bohren-4893602",
+   "sources": [
+    {
+     "name": "Nordkurier, 27 September 2026",
+     "url": "https://www.nordkurier.de/regional/neustrelitz/suche-nach-heissem-wasser-neustrelitz-will-1-5-kilometer-in-die-tiefe-bohren-4893602"
+    },
+    {
+     "name": "Nordkurier, 23 November 2024",
+     "url": "https://www.nordkurier.de/regional/neustrelitz/neustrelitzer-stadtwerke-wollen-bei-waermewende-auf-geothermie-setzen-3094296"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Nordkurier of 27 September 2026 confirms about 1.5 km depth, two wells (production and reinjection), site near the biomass heat and power plant, mining law permit for test drilling granted by Bergamt Stralsund, funding still to be raised, drilling start 2028. Only trade/regional press was available; no primary operator page was opened.",
+   "region_group": "mv",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Potsdam Heinrich-Mann-Allee geothermal heating plant",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Brandenburg",
+   "municipality": "Potsdam",
+   "operator": "Energie und Wasser Potsdam GmbH (EWP)",
+   "lat": 52.376,
+   "lon": 13.083,
+   "approx": true,
+   "depth_note": "Two wells, 2,157 m measured depth; Aalen sandstone; 47 C, 35 l/s",
+   "status_line": "Hydrothermal doublet with heat pumps in the Aalen sandstone (wells TH 1 and TH 2, 2,157 m measured depth, 4.3 MW thermal). The plant has run since 2024 and the Heinrich-Mann-Allee / Kolonie Daheim quarter has been fully heated with geothermal energy since 1 October 2025.",
+   "source_name": "Informationsportal Tiefe Geothermie, project page Potsdam",
+   "source_url": "https://www.tiefegeothermie.de/projekte/potsdam",
+   "sources": [
+    {
+     "name": "Informationsportal Tiefe Geothermie, project page Potsdam",
+     "url": "https://www.tiefegeothermie.de/projekte/potsdam"
+    },
+    {
+     "name": "ZfK, 21 July 2023: Potsdamer Geothermie-Bohrung erbringt doppelte Leistung",
+     "url": "https://www.zfk.de/energie/waerme/potsdamer-geothermie-bohrung-erbringt-doppelte-leistung"
+    },
+    {
+     "name": "Bundesverband Geothermie, map of deep geothermal projects (March 2026)",
+     "url": "https://www.geothermie.de/fileadmin/user_upload/Aktuelles/Geothermie_in_Zahlen/BVG-TG-Poster-A1-cmyk-2026-03-05-digital-neu.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Opened the tiefegeothermie.de project page, ZfK (21 July 2023), the BVG map and the Brandenburg brochure. The project page supports TH 1 and TH 2, 2,157 m MD, Aalen sandstone, 47 C, 35 l/s, 4.3 MW, operation since 2024 and full geothermal heating of the quarter since 1 October 2025. Note: ZfK gives 2,165 m and the BVG map lists commissioning 2025; the entry follows the project page. Coordinates plausible for Heinrich-Mann-Allee.",
+   "region_group": "b-bb",
+   "bucket": "operating"
+  },
+  {
+   "name": "Potsdam HKW Sued geothermal project",
+   "kind": "active",
+   "stage": "In execution",
+   "state": "Brandenburg",
+   "municipality": "Potsdam",
+   "operator": "Energie und Wasser Potsdam GmbH (EWP)",
+   "lat": 52.366,
+   "lon": 13.118,
+   "approx": true,
+   "depth_note": "Vertical depth about 1,300 m per LBGR notice; press reports wells up to 2,000 m; primary target Aalen sandstone",
+   "status_line": "Second deep geothermal project of EWP at the Heizkraftwerk Sued (Zum Heizwerk 20), with several deep wells grouped into doublets and the Aalen sandstone as primary target. Drilling started in July 2026 (official start 13 July 2026) and was initially scheduled to last until the end of 2026; GFZ states drilling is to be completed by 2027.",
+   "source_name": "GFZ press release, drilling start for second geothermal plant in Potsdam",
+   "source_url": "https://www.gfz.de/en/press/news/details/bohrbeginn-fuer-zweite-geothermieanlage-in-potsdam",
+   "sources": [
+    {
+     "name": "GFZ press release, drilling start for second geothermal plant in Potsdam",
+     "url": "https://www.gfz.de/en/press/news/details/bohrbeginn-fuer-zweite-geothermieanlage-in-potsdam"
+    },
+    {
+     "name": "stadt+werk, 17 July 2026: Bohrstart fuer Tiefengeothermie",
+     "url": "https://www.stadt-und-werk.de/k21-meldungen/bohrstart-fuer-tiefengeothermie/"
+    },
+    {
+     "name": "LBGR notice of 19 May 2025, UVP preliminary examination Geothermie HKW Potsdam-Sued",
+     "url": "https://www.uvp-verbund.de/documents-ige-ng/igc_bb/80586f1e-c464-4a1d-aab0-c0665eae23b9/p%2063-1.1-1_Ver%C3%B6ffentlichung%20standortbezogene%20Vorpr%C3%BCfung.pdf"
+    },
+    {
+     "name": "TED notice 405392-2026, EWP Tiefengeothermie Los 9 Drilling Tools and Services",
+     "url": "https://ted.europa.eu/en/notice/405392-2026/pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Opened all four sources. GFZ release (13 July 2026) confirms official drilling start that day, several deep wells and drilling to be done by 2027; stadt+werk (17 July 2026) confirms drilling since July, up to 2,000 m, initially planned until end of 2026; LBGR notice of 19 May 2025 confirms Zum Heizwerk 20, doublets, about 1,300 m vertical depth, Aalen sandstone; TED notice confirms EWP lot 9 (project of eight deep boreholes). No source newer than July 2026 could be checked, so the drilling outcome as of December 2026 is not verified.",
+   "region_group": "b-bb",
+   "bucket": "execution"
+  },
+  {
+   "name": "Neuruppin geothermal heating plant (hotel and leisure complex, 2007)",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Brandenburg",
+   "municipality": "Neuruppin",
+   "operator": "Seetorinvest GmbH (private operator of the hotel and leisure complex)",
+   "lat": 52.921,
+   "lon": 12.806,
+   "approx": true,
+   "depth_note": "Wells 1,620 m and 1,675 m measured depth; Aalen sandstone; 63 C; 4.2 l/s",
+   "status_line": "Hydrothermal doublet in the Aalen sandstone (1,620 m and 1,675 m, 63 C, 1.4 MW thermal) that heats a hotel and leisure complex and feeds part of the flow into local district heating. In operation since 2007.",
+   "source_name": "Informationsportal Tiefe Geothermie, project page Neuruppin",
+   "source_url": "https://www.tiefegeothermie.de/projekte/neuruppin",
+   "sources": [
+    {
+     "name": "Informationsportal Tiefe Geothermie, project page Neuruppin",
+     "url": "https://www.tiefegeothermie.de/projekte/neuruppin"
+    },
+    {
+     "name": "Brandenburg Ministry of Economics brochure Tiefengeothermie (7 Dec 2023)",
+     "url": "https://mweke.brandenburg.de/media/bb1.a.3814.de/Tiefengeothermie_MWAE_Bbg_2023-12-07.pdf"
+    },
+    {
+     "name": "Bundesverband Geothermie, map of deep geothermal projects (March 2026)",
+     "url": "https://www.geothermie.de/fileadmin/user_upload/Aktuelles/Geothermie_in_Zahlen/BVG-TG-Poster-A1-cmyk-2026-03-05-digital-neu.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Project page confirms hydrothermal doublet, 1,620 m and 1,675 m MD, Aalen sandstone, 63 C, 4.2 l/s, 1.4 MW, in operation, heat for the hotel and leisure complex and part of local district heating. The Brandenburg brochure names Seetorinvest GmbH and commissioning 2007. Coordinates plausible.",
+   "region_group": "b-bb",
+   "bucket": "operating"
+  },
+  {
+   "name": "Neuruppin district heating geothermal project (Stadtwerke Neuruppin)",
+   "kind": "active",
+   "stage": "In execution",
+   "state": "Brandenburg",
+   "municipality": "Neuruppin",
+   "operator": "Stadtwerke Neuruppin GmbH",
+   "lat": 52.936,
+   "lon": 12.79,
+   "approx": true,
+   "depth_note": "Doublet, wells around 2,000 m (project page: about 1,700 m); about 70 C",
+   "status_line": "Hydrothermal doublet for district heating with six large heat pumps; drilling started in June 2024 and was completed by December 2024, with wells of around 2,000 m. As of June 2026 the heating plant was about half built, with test operation expected in spring 2027 and supply to about 9,000 households targeted for March or April 2027.",
+   "source_name": "ThinkGeoEnergy, 16 June 2026",
+   "source_url": "https://www.thinkgeoenergy.com/geothermal-heating-project-in-neuruppin-germany-on-track-to-start-operations-by-2027/",
+   "sources": [
+    {
+     "name": "ThinkGeoEnergy, 16 June 2026",
+     "url": "https://www.thinkgeoenergy.com/geothermal-heating-project-in-neuruppin-germany-on-track-to-start-operations-by-2027/"
+    },
+    {
+     "name": "ThinkGeoEnergy, 9 December 2024: drilling completed in Neuruppin",
+     "url": "https://www.thinkgeoenergy.com/drilling-for-geothermal-heating-completed-in-neuruppin-germany/"
+    },
+    {
+     "name": "Solarserver, 26 July 2026",
+     "url": "https://www.solarserver.de/2026/07/26/tiefengeothermie-ist-in-kommunen-auf-gutem-weg/"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "ThinkGeoEnergy 16 June 2026 confirms doublet drilling from June 2024, finished before end of 2024, about 2,000 m, six large heat pumps, plant about half built, test operation spring 2027, supply in March or April 2027 to about 9,000 households. The 9 December 2024 article confirms completion of drilling; Solarserver confirms start in spring 2027. No source newer than July 2026 could be checked.",
+   "region_group": "b-bb",
+   "bucket": "execution"
+  },
+  {
+   "name": "Prenzlau deep borehole heat exchanger",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Brandenburg",
+   "municipality": "Prenzlau",
+   "operator": "Stadtwerke Prenzlau GmbH",
+   "lat": 53.316,
+   "lon": 13.863,
+   "approx": true,
+   "depth_note": "Closed-loop deep borehole heat exchanger, 2,786 m, 108 C",
+   "status_line": "Deep closed-loop borehole heat exchanger of 2,786 m depth (108 C, 0.15 MW thermal), listed as operating since 1994 in the Brandenburg Ministry of Economics brochure of 7 December 2023. No newer source on its operating status was found.",
+   "source_name": "Brandenburg Ministry of Economics brochure Tiefengeothermie (7 Dec 2023)",
+   "source_url": "https://mweke.brandenburg.de/media/bb1.a.3814.de/Tiefengeothermie_MWAE_Bbg_2023-12-07.pdf",
+   "sources": [
+    {
+     "name": "Brandenburg Ministry of Economics brochure Tiefengeothermie (7 Dec 2023)",
+     "url": "https://mweke.brandenburg.de/media/bb1.a.3814.de/Tiefengeothermie_MWAE_Bbg_2023-12-07.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "The Brandenburg brochure of 7 December 2023 lists the Prenzlau deep borehole heat exchanger (2,786 m, 108 C, 0.15 MWth, 1994, Stadtwerke Prenzlau) as operating. Weak point: the only source is three years old and current operation in 2026 is not independently confirmed; the status_line already says so.",
+   "region_group": "b-bb",
+   "bucket": "operating"
+  },
+  {
+   "name": "Prenzlau geothermal doublet (Gt Pr 3/89 and Gt Pr 4)",
+   "kind": "active",
+   "stage": "In execution",
+   "state": "Brandenburg",
+   "municipality": "Prenzlau",
+   "operator": "Stadtwerke Prenzlau GmbH",
+   "lat": 53.316,
+   "lon": 13.863,
+   "approx": true,
+   "depth_note": "New production well Gt Pr 4 to 983 m; sandstone reservoir about 50 m thick; 42.6 C; 136 m3/h; reinjection via old well Gt Pr 3/89",
+   "status_line": "Hydrothermal doublet for district heating with a new production well (983 m, 42.6 C, 136 m3/h) and reuse of the old well Gt Pr 3/89 for injection; drilling was completed in December 2025. Construction of the heating plant was expected to begin in the second half of 2026 and operation is scheduled for 2027.",
+   "source_name": "ThinkGeoEnergy, 28 January 2026",
+   "source_url": "https://www.thinkgeoenergy.com/construction-of-geothermal-heating-plant-in-prenzlau-germany-to-start-in-2026/",
+   "sources": [
+    {
+     "name": "ThinkGeoEnergy, 28 January 2026",
+     "url": "https://www.thinkgeoenergy.com/construction-of-geothermal-heating-plant-in-prenzlau-germany-to-start-in-2026/"
+    },
+    {
+     "name": "ZfK, 25 November 2025",
+     "url": "https://www.zfk.de/energie/waerme/geothermie-brandenburg-bew-fernwaerme"
+    },
+    {
+     "name": "LBGR notice of 27 January 2025, UVP preliminary examination Geothermie Prenzlau",
+     "url": "https://uvp-verbund.de/documents-ige-ng/igc_bb/a67e4298-401f-48d6-896b-56c21bc1e090/p30-1.1-5-1_UVP-VP_Bekanntmachungstext.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "ThinkGeoEnergy 28 January 2026 confirms 983 m, 42.6 C, 136 m3/h, 50 m sandstone, drilling completed December 2025, plant construction expected later in 2026. ZfK 25 November 2025 confirms operation planned for 2027 and reinjection via an old well. LBGR notice of 27 January 2025 confirms well names Gt Pr 3/89 (injection) and Gt Pr 4 (new production well). Whether plant construction actually started in 2026 could not be checked.",
+   "region_group": "b-bb",
+   "bucket": "execution"
+  },
+  {
+   "name": "Gross Schoenebeck geothermal research platform (closed-loop test)",
+   "kind": "active",
+   "stage": "In execution",
+   "state": "Brandenburg",
+   "municipality": "Schorfheide (Gross Schoenebeck)",
+   "operator": "GFZ Helmholtz Centre for Geosciences; closed-loop test by Green Therma",
+   "lat": 52.905,
+   "lon": 13.602,
+   "approx": true,
+   "depth_note": "Existing deep research wells in Rotliegend sandstone; closed-loop system with vacuum insulation to 3,200 m; rock temperature about 130 C",
+   "status_line": "GFZ research site with a well doublet in the Rotliegend sandstone; no heat supply to users is reported. A closed-loop coaxial system by Green Therma was installed in an existing deep borehole in summer 2026 (vacuum insulation to 3,200 m) and a one-year test is under way; GFZ is working on a concept for future geothermal heat supply at the site.",
+   "source_name": "GFZ, 16 July 2026: 25 years geothermal research site Gross Schoenebeck",
+   "source_url": "https://www.gfz.de/en/press/news/details/25-jahre-geothermie-forschungsstandort-gross-schoenebeck",
+   "sources": [
+    {
+     "name": "GFZ, 16 July 2026: 25 years geothermal research site Gross Schoenebeck",
+     "url": "https://www.gfz.de/en/press/news/details/25-jahre-geothermie-forschungsstandort-gross-schoenebeck"
+    },
+    {
+     "name": "stadt+werk, 20 November 2026: Thermoskanne im Untergrund",
+     "url": "https://www.stadt-und-werk.de/k21-meldungen/thermoskanne-im-untergrund/"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "GFZ page (16 July 2026) confirms the research doublet in Rotliegend sandstones, the Green Therma coaxial closed-loop experiments and work on a concept for future heat supply. stadt+werk (20 November 2026) confirms installation in an existing deep borehole in summer 2026, vacuum to 3,200 m, rock temperature around 130 C and a one-year test. It is a research test with no heat customers, kept as active because a deep closed-loop system was physically installed in 2026.",
+   "region_group": "b-bb",
+   "bucket": "execution"
+  },
+  {
+   "name": "Premnitz geothermal project",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Brandenburg",
+   "municipality": "Premnitz",
+   "operator": "Stadtwerke Premnitz GmbH (planning by Geothermie Neubrandenburg GmbH)",
+   "lat": 52.531,
+   "lon": 12.337,
+   "approx": true,
+   "depth_note": "Target reservoir at about 1,400 m, about 60 C, roughly 20 m thick",
+   "status_line": "Planned hydrothermal plant of 6 MW heat at the industrial site Friedrich-Engels-Strasse / Fabrikenstrasse, targeting a reservoir at about 1,400 m (about 60 C). The utility's customer magazine (published 23 May 2024, last modified 22 January 2025) reports an exploration permit application filed with the LBGR in April (year not stated) and that drilling had not started; no newer status was found.",
+   "source_name": "Stadtwerke Zeitung, Premnitz ist auf dem Weg zur geothermischen Stadt",
+   "source_url": "https://stadtwerkezeitung.info/e-paper/premnitz-ist-auf-dem-weg-zur-geothermischen-stadt/",
+   "sources": [
+    {
+     "name": "Stadtwerke Zeitung, Premnitz ist auf dem Weg zur geothermischen Stadt",
+     "url": "https://stadtwerkezeitung.info/e-paper/premnitz-ist-auf-dem-weg-zur-geothermischen-stadt/"
+    },
+    {
+     "name": "Bundesverband Geothermie, map of deep geothermal projects (March 2026)",
+     "url": "https://www.geothermie.de/fileadmin/user_upload/Aktuelles/Geothermie_in_Zahlen/BVG-TG-Poster-A1-cmyk-2026-03-05-digital-neu.pdf"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Facts confirmed in the Stadtwerke Zeitung article (published 23 May 2024, last modified 22 January 2025): 6 MW, site Friedrich-Engels-Strasse / Fabrikenstrasse, target at about 1,400 m and about 60 C, about 20 m thick, planner GTN, drilling not started. Changed: the article says the exploration application was filed 'in April' without a year, so the wording now says that explicitly. Evidence is thin (application only, no grant confirmed, nothing newer than January 2025 apart from being named on the March 2026 BVG map); keep only if an application counts as progress.",
+   "region_group": "b-bb",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Templin geothermal district heating project",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Brandenburg",
+   "municipality": "Templin",
+   "operator": "Naturtherme Templin / Fernwaerme GmbH Templin (municipal)",
+   "lat": 53.106,
+   "lon": 13.488,
+   "approx": true,
+   "depth_note": "Existing Naturtherme production well draws brine from about 1,650 m at 57.7 C",
+   "status_line": "Planned use of deep thermal brine for district heating, building on the Naturtherme well (about 1,650 m, 57.7 C); a feasibility study available since September 2025 estimates an investment of 20 to 22 million euros. The city council passed a basic resolution to proceed (reported 5 June 2026); next steps are talks with the mining authority on an exploration permit and funding applications, with drilling in 2029 at the earliest.",
+   "source_name": "Nordkurier, 5 June 2026",
+   "source_url": "https://www.nordkurier.de/regional/uckermark/templin-liegt-auf-heissem-fluss-sichert-geothermie-bezahlbare-fernwaerme-4619950",
+   "sources": [
+    {
+     "name": "Nordkurier, 5 June 2026",
+     "url": "https://www.nordkurier.de/regional/uckermark/templin-liegt-auf-heissem-fluss-sichert-geothermie-bezahlbare-fernwaerme-4619950"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Nordkurier 5 June 2026 confirms the existing well (about 1,650 m, 57.7 C), feasibility study available since September 2025, investment of 20 to 22 million euros, basic council resolution, next steps with the mining authority and funding, drilling 2029 at the earliest. Single source and early stage (study plus council resolution, no licence yet); acceptable as in preparation with a named site.",
+   "region_group": "b-bb",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Berlin-Marzahn exploration well (HKW Marzahn)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Berlin",
+   "municipality": "Berlin (Marzahn-Hellersdorf)",
+   "operator": "BEW Berliner Energie und Waerme GmbH",
+   "lat": 52.524,
+   "lon": 13.521,
+   "approx": true,
+   "depth_note": "Exploration well of about 1,950 m targeting four thermal-water-bearing layers",
+   "status_line": "First deep geothermal exploration well in Berlin, about 1,950 m deep, planned at the Marzahn heat and power plant site; the Senate awarded BEW the first sub-area of the state licence field Erdwaerme Berlin in October 2026. Drilling is scheduled for the first quarter of 2028 and BEW aims to feed geothermal heat into its district heating network in the early 2030s.",
+   "source_name": "Land Berlin, Tiefe Geothermie, Aktuelles",
+   "source_url": "https://www.berlin.de/tiefe-geothermie/aktuelles/",
+   "sources": [
+    {
+     "name": "Land Berlin, Tiefe Geothermie, Aktuelles",
+     "url": "https://www.berlin.de/tiefe-geothermie/aktuelles/"
+    },
+    {
+     "name": "ZfK, 20 October 2026",
+     "url": "https://www.zfk.de/energie/waermewende/geothermie-berlin-exploration-bohrung-marzahn-bew"
+    },
+    {
+     "name": "Informationsportal Tiefe Geothermie, 28 October 2026",
+     "url": "https://www.tiefegeothermie.de/news/erster-zuschlag-fuer-erdwaerme-erschliessung-berlin-erteilt"
+    },
+    {
+     "name": "ThinkGeoEnergy, 30 October 2026",
+     "url": "https://www.thinkgeoenergy.com/deep-geothermal-exploration-campaign-in-berlin-germany-officially-launched/"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Core facts confirmed: about 1,950 m, four thermal-water-bearing layers, Marzahn power plant site, first award of a sub-area of the Erdwaerme Berlin field to BEW in October 2026 (ZfK 20 October 2026, tiefegeothermie.de 28 October 2026), drilling in the first quarter of 2028 and feed-in in the early 2030s (ThinkGeoEnergy 30 October 2026; berlin.de says 'Anfang 2028'). Changed: removed 'on Rhinstrasse', which is in none of the opened sources.",
+   "region_group": "b-bb",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Berlin-Kladow exploration licence (Federal Ministry of Defence)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Berlin",
+   "municipality": "Berlin (Spandau, Kladow)",
+   "operator": "Federal Republic of Germany (Federal Ministry of Defence)",
+   "lat": 52.455,
+   "lon": 13.14,
+   "approx": true,
+   "depth_note": "No depth published",
+   "status_line": "Commercial exploration licence Berlin-Kladow (field 11-8038) for geothermal energy, brine and lithium, granted on 4 June 2025 to the Federal Republic of Germany (Federal Ministry of Defence) and valid until 4 June 2030. No depth, well plan or schedule has been published in the sources found.",
+   "source_name": "Abgeordnetenhaus Berlin, Drucksache 19/26199 (answer of 16 June 2026)",
+   "source_url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26199.pdf",
+   "sources": [
+    {
+     "name": "Abgeordnetenhaus Berlin, Drucksache 19/26199 (answer of 16 June 2026)",
+     "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26199.pdf"
+    },
+    {
+     "name": "Abgeordnetenhaus Berlin, Drucksache 19/25739 (answer of 24 April 2026)",
+     "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25739.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Drucksache 19/26199 (answer of 16 June 2026) confirms field Berlin-Kladow 11-8038, granted 04.06.2025 to the Federal Republic of Germany represented by the Federal Ministry of Defence. Drucksache 19/25739 confirms commercial purpose, resources Erdwaerme, Sole und Lithium and expiry 04.06.2030. Weak point: it is a licence only, with no published depth, well plan or schedule; it qualifies solely as an exploration licence for a named field granted since 2023.",
+   "region_group": "b-bb",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Staufer-Kaserne Pfullendorf geothermal heat supply",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Baden-Württemberg",
+   "municipality": "Pfullendorf",
+   "operator": "Bundeswehr (licence holder BAIUDBw Kompetenzzentrum Baumanagement Stuttgart)",
+   "lat": 47.931,
+   "lon": 9.262,
+   "approx": true,
+   "depth_note": "Production well about 1,400 m; thermal water 78 °C, 75 m³/h",
+   "status_line": "Hydrothermal doublet in the Molasse basin supplying the barracks heating network; wells were drilled in 2012 and 2013, the production well reaches 1,400 m and delivers thermal water at 78 °C. Trial operation started in November 2020 and the Bundeswehr described the plant as in operation in an article of 13 April 2023.",
+   "source_name": "GTN Geothermie Neubrandenburg, news 18 Jan 2021",
+   "source_url": "https://www.gtn-online.de/en/news_eng/the-german-bundeswehr-heats-with-geothermal-energy-in-pfullendorf",
+   "sources": [
+    {
+     "name": "GTN Geothermie Neubrandenburg, news 18 Jan 2021",
+     "url": "https://www.gtn-online.de/en/news_eng/the-german-bundeswehr-heats-with-geothermal-energy-in-pfullendorf"
+    },
+    {
+     "name": "GTN project page Staufer-Kaserne Pfullendorf",
+     "url": "https://www.gtn-online.de/en/projects/heat-supply-of-the-staufer-kaserne-pfullendorf"
+    },
+    {
+     "name": "Bundeswehr, 13 Apr 2023",
+     "url": "https://www.bundeswehr.de/de/organisation/infrastruktur-umweltschutz-und-dienstleistungen/aktuelles/liegenschaft-mit-vorbildcharakter-5612506"
+    },
+    {
+     "name": "BVEG licence list (Staufer-Kaserne Pfullendorf)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "All sources opened. GTN news (18 Jan 2021): trial operation since November 2020, production well 1,400 m, 78 °C, 75 m³/h. GTN project page: wells drilled 2012 and 2013. Bundeswehr (13 Apr 2023): plant in operation since 2020. BVEG list: licence Staufer-Kaserne Pfullendorf to 31.12.2051. Coordinates plausible for Pfullendorf.",
+   "region_group": "he-sl-bw-rp-rest",
+   "bucket": "operating"
+  },
+  {
+   "name": "Jordanbad Biberach thermal well (bathing and heating)",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Baden-Württemberg",
+   "municipality": "Biberach an der Riß",
+   "operator": "St. Elisabeth-Stiftung, Bad Waldsee",
+   "lat": 48.078,
+   "lon": 9.803,
+   "approx": true,
+   "depth_note": "Thermal well 1,036 m, Molasse basin aquifer",
+   "status_line": "Thermal water well of 1,036 m depth in the South German Molasse basin, used for bathing and for heating the baths at the Jordanbad. On 5 Oct 2023 the Regierungspräsidium Freiburg published its EIA screening for a renewed water permit (14 l/s, until 31 Dec 2050) because the previous permit had expired.",
+   "source_name": "Regierungspräsidium Freiburg, EIA screening result 5 Oct 2023 (UVP-Verbund)",
+   "source_url": "https://www.uvp-verbund.de/documents-ige-ng/igc_bw/a847f9fd-4848-4d59-8b4a-9f74097a125a/Ergebnis%20UVP-Vorpr%C3%BCfung.pdf",
+   "sources": [
+    {
+     "name": "Regierungspräsidium Freiburg, EIA screening result 5 Oct 2023 (UVP-Verbund)",
+     "url": "https://www.uvp-verbund.de/documents-ige-ng/igc_bw/a847f9fd-4848-4d59-8b4a-9f74097a125a/Ergebnis%20UVP-Vorpr%C3%BCfung.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "EIA screening notice opened: applicant St. Elisabeth Stiftung Bad Waldsee, thermal well 1,036 m, Molasse basin, use for bathing and heating the baths, 14 l/s, permit until 31.12.2050, notice dated 05.10.2023. Borderline under the spa exclusion but the notice states heating use, so it is kept. Only one source; wording tightened to 'heating the baths'.",
+   "region_group": "he-sl-bw-rp-rest",
+   "bucket": "operating"
+  },
+  {
+   "name": "Heubach medium-deep borehole heat exchanger (Groß-Umstadt)",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Hessen",
+   "municipality": "Groß-Umstadt (Heubach)",
+   "operator": "HEAG Südhessische Energie AG (HSE) as project lead per HLNUG; heat user is a manufacturing company",
+   "lat": 49.845,
+   "lon": 8.975,
+   "approx": true,
+   "depth_note": "Closed-loop coaxial probe, 772.5 m, about 38 °C at total depth",
+   "status_line": "Deep closed-loop borehole heat exchanger of 772.5 m that heats a manufacturing site (140 kW heating); recorded operating data start on 1 Jan 2013. Hessenschau described the plant on 26 Feb 2025 as operating since 2012.",
+   "source_name": "HLNUG poster on the Heubach deep borehole heat exchanger (2014)",
+   "source_url": "https://www.hlnug.de/fileadmin/dokumente/geologie/erdwaerme/heubach/Poster_Heubach_FH_DGG_2014_gross.pdf",
+   "sources": [
+    {
+     "name": "HLNUG poster on the Heubach deep borehole heat exchanger (2014)",
+     "url": "https://www.hlnug.de/fileadmin/dokumente/geologie/erdwaerme/heubach/Poster_Heubach_FH_DGG_2014_gross.pdf"
+    },
+    {
+     "name": "hessenschau, 26 Feb 2025",
+     "url": "https://www.hessenschau.de/wirtschaft/energie-studie-des-landes-darmstadt-ist-idealer-standort-fuer-geothermie-v1,geothermie-potenzial-darmstadt-100.html"
+    },
+    {
+     "name": "Bundesverband Geothermie poster, March 2026",
+     "url": "https://www.geothermie.de/fileadmin/user_upload/Aktuelles/Geothermie_in_Zahlen/BVG-TG-Poster-A1-cmyk-2026-03-05-digital-neu.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "HLNUG poster opened: 772.5 m, about 38 °C, 140 kW heating, project lead HSE, records from 1 Jan 2013. Hessenschau (26 Feb 2025) describes the Groß-Umstadt plant as operating since 2012. BVG poster lists Groß-Umstadt-Heubach, 773 m, commissioning 2012. Coordinates plausible for Heubach.",
+   "region_group": "he-sl-bw-rp-rest",
+   "bucket": "operating"
+  },
+  {
+   "name": "SKEWS medium-deep borehole heat storage, TU Darmstadt Campus Lichtwiese",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Hessen",
+   "municipality": "Darmstadt",
+   "operator": "Technische Universität Darmstadt",
+   "lat": 49.862,
+   "lon": 8.682,
+   "approx": true,
+   "depth_note": "Three coaxial borehole heat exchangers, each 750 m",
+   "status_line": "Seasonal borehole heat storage demonstrator with three 750 m coaxial probes, operated by TU Darmstadt since 2023 and connected to the Lichtwiese campus heating network; heat currently comes from the campus CHP plant. Per TU Darmstadt (22 Jan 2026) the university is considering an expansion to commercial size; 37 boreholes are named as the ideal layout.",
+   "source_name": "TU Darmstadt news, 22 Jan 2026",
+   "source_url": "https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/einzelansicht_542464.de.jsp",
+   "sources": [
+    {
+     "name": "TU Darmstadt news, 22 Jan 2026",
+     "url": "https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/einzelansicht_542464.de.jsp"
+    },
+    {
+     "name": "TU Darmstadt SKEWS project page",
+     "url": "https://www.geo.tu-darmstadt.de/geothermie/forschungsprojekte_ag/laufende_projekte_ag/skews.en.jsp"
+    },
+    {
+     "name": "Bundesverband Geothermie poster, March 2026",
+     "url": "https://www.geothermie.de/fileadmin/user_upload/Aktuelles/Geothermie_in_Zahlen/BVG-TG-Poster-A1-cmyk-2026-03-05-digital-neu.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "TU Darmstadt news of 22 Jan 2026 opened: three 750 m boreholes, operated since 2023, connected to the Lichtwiese heating network, heat currently from the campus CHP, ideal layout 37 boreholes, expansion to commercial size being considered. Project page confirms three 750 m coaxial probes. It is heat storage in deep closed-loop boreholes rather than heat production; kept as deep closed loop, but the map owner may want to flag it as storage.",
+   "region_group": "he-sl-bw-rp-rest",
+   "bucket": "operating"
+  },
+  {
+   "name": "Tiefengeothermie Schussental (licence Raum Ravensburg)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Baden-Württemberg",
+   "municipality": "Ravensburg / Weingarten",
+   "operator": "Erdwärmegesellschaft Schussental mbH (subsidiary of Technische Werke Schussental, TWS)",
+   "lat": 47.782,
+   "lon": 9.611,
+   "approx": true,
+   "depth_note": "Target about 2,500 m, Molasse basin",
+   "status_line": "Hydrothermal project for the heating networks in Ravensburg and Weingarten targeting thermal water at about 2,500 m; the LGRB granted a five-year exploration licence running to the end of 2029 (TWS release of 13 Jan 2025), with first drilling stated as 2027 at the earliest. Schwäbische Zeitung reported on 4 May 2025 that the TWS supervisory board did not release funds for the seismic survey on 1 April, making the original timeline very unlikely.",
+   "source_name": "Stadt Ravensburg, 14 Jan 2025",
+   "source_url": "https://www.ravensburg.de/rv/aktuelles/2025/potenziale-der-tiefengeothermie-in-der-region.php",
+   "sources": [
+    {
+     "name": "Stadt Ravensburg, 14 Jan 2025",
+     "url": "https://www.ravensburg.de/rv/aktuelles/2025/potenziale-der-tiefengeothermie-in-der-region.php"
+    },
+    {
+     "name": "Schwäbische Zeitung, 4 May 2025",
+     "url": "https://www.schwaebische.de/regional/oberschwaben/ravensburg/tws-arbeiten-an-grossem-geothermie-projekt-im-schussental-3399823"
+    },
+    {
+     "name": "Tiefe Geothermie (Enerchange), 23 May 2024",
+     "url": "https://www.tiefegeothermie.de/news/technische-werke-schussental-planen-vorerkundungen"
+    },
+    {
+     "name": "BVEG licence list",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "City of Ravensburg page (14 Jan 2025, TWS release 13 Jan 2025) confirms five-year licence to end of 2029, holder Erdwärmegesellschaft Schussental, about 2,500 m, first drilling 2027 at the earliest. Schwäbische Zeitung (4 May 2025) confirms the supervisory board did not release seismic funds on 1 April. BVEG list: Raum Ravensburg to 31.12.2029. No newer status could be searched in this run (search budget exhausted), so status after May 2025 is unverified.",
+   "region_group": "he-sl-bw-rp-rest",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Tiefengeothermie Biberach an der Riß",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Baden-Württemberg",
+   "municipality": "Biberach an der Riß",
+   "operator": "Stadt Biberach / Stadtwerke Biberach GmbH (licence holder)",
+   "lat": 48.098,
+   "lon": 9.79,
+   "approx": true,
+   "depth_note": "Malm aquifer about 1,000 m (about 45 °C) recommended; Muschelkalk about 1,600 m (about 70 °C) as alternative",
+   "status_line": "Planned hydrothermal doublet for district heating in Biberach; the feasibility study recommends the Malm aquifer at about 1,000 m with water at about 45 °C, and the council's building committee approved a 2D seismic survey (reported 16 Jun 2025), with earliest heat feed-in given as 2031. A separate state 2D seismic campaign by the LGRB in the districts of Biberach and Ravensburg started on 19 Oct 2026 and was reported complete on 5 Nov 2026.",
+   "source_name": "Schwäbische Zeitung, 16 Jun 2025",
+   "source_url": "https://www.schwaebische.de/regional/biberach/biberach/biberach-will-waerme-aus-der-tiefe-gewinnen-3668893",
+   "sources": [
+    {
+     "name": "Schwäbische Zeitung, 16 Jun 2025",
+     "url": "https://www.schwaebische.de/regional/biberach/biberach/biberach-will-waerme-aus-der-tiefe-gewinnen-3668893"
+    },
+    {
+     "name": "Stadt Biberach, 17 Oct 2026",
+     "url": "https://www.biberach-riss.de/Rathaus-und-Service/Mitteilungen/Tiefe-Geothermie-Seismische-Messungen-stehen-an.php?ModID=255&FID=4010.2040.1"
+    },
+    {
+     "name": "LGRB project site 2D-Seismik Oberschwaben",
+     "url": "https://www.seismik-oberschwaben.de/"
+    },
+    {
+     "name": "Tiefe Geothermie (Enerchange), 28 Oct 2026",
+     "url": "https://www.tiefegeothermie.de/news/seismik-messungen-oberschwaben-gestartet"
+    },
+    {
+     "name": "BVEG licence list (Geothermie Hallen- und Freibad Biberach, to 30 Sep 2028)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Core facts confirmed in Schwäbische Zeitung (16 Jun 2025): Malm about 1,000 m and 45 °C recommended, building committee approved 2D seismic, earliest feed-in 2031. Changed the seismic sentence: sources give a start on 19 Oct 2026 and a completion report dated 5 Nov 2026 (not an explicit end date), and the LGRB campaign is a state survey in the districts of Biberach and Ravensburg, not the city's own project seismic.",
+   "region_group": "he-sl-bw-rp-rest",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Pfälzer Wärme, Kaiserslautern (licences Lutrina and Kasimir)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Rheinland-Pfalz",
+   "municipality": "Kaiserslautern",
+   "operator": "SWK Stadtwerke Kaiserslautern",
+   "lat": 49.444,
+   "lon": 7.769,
+   "approx": true,
+   "depth_note": "Rotliegend sandstone at roughly 2,300 to 3,300 m, about 100 °C expected",
+   "status_line": "Deep geothermal district heating project targeting Rotliegend sandstone at roughly 2,300 to 3,300 m with water at about 100 °C, in the 143 km² Lutrina exploration area. Seismic measurements ran from 13 Nov to 9 Dec 2025; results are expected in 2027, after which a decision on feasibility will be made.",
+   "source_name": "SWK Stadtwerke Kaiserslautern blog: seismic measurements completed",
+   "source_url": "https://blog.swk-kl.de/en/?p=2904",
+   "sources": [
+    {
+     "name": "SWK Stadtwerke Kaiserslautern blog: seismic measurements completed",
+     "url": "https://blog.swk-kl.de/en/?p=2904"
+    },
+    {
+     "name": "ThinkGeoEnergy, 19 Mar 2025",
+     "url": "https://www.thinkgeoenergy.com/kaiserslautern-germany-utility-officially-announces-geothermal-heat-project/?amp=1"
+    },
+    {
+     "name": "BVEG licence list (Lutrina to 1 Sep 2027, Kasimir to 18 May 2028)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "SWK blog confirms seismic from 13 Nov 2025 to 9 Dec 2025 and results expected in 2027, followed by a feasibility decision. ThinkGeoEnergy (19 Mar 2025) confirms project name, Lutrina 143 km², Rotliegend sandstone at about 2,300 to 3,300 m, about 100 °C. BVEG list confirms Lutrina to 01.09.2027 and Kasimir to 18.05.2028. Coordinates plausible.",
+   "region_group": "he-sl-bw-rp-rest",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Luftbrücke exploration licence, Frankfurt am Main",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Hessen",
+   "municipality": "Frankfurt am Main",
+   "operator": "Vulcan Energy Resources",
+   "lat": 50.09,
+   "lon": 8.535,
+   "approx": true,
+   "depth_note": "Rotliegend brine reservoir under assessment; no depth stated",
+   "status_line": "Exploration licence of 207 km² for geothermal energy and lithium brine covering part of Frankfurt am Main, including the Höchst chemical park and Frankfurt Airport, reported as granted on 25 Sep 2023. Vulcan stated it was assessing whether high lithium concentrations extend into the Rotliegend brine reservoir under the licence area; no later milestone was found.",
+   "source_name": "ThinkGeoEnergy, 25 Sep 2023",
+   "source_url": "https://www.thinkgeoenergy.com/vulcan-energy-granted-new-exploration-license-in-frankfurt-region-germany/",
+   "sources": [
+    {
+     "name": "ThinkGeoEnergy, 25 Sep 2023",
+     "url": "https://www.thinkgeoenergy.com/vulcan-energy-granted-new-exploration-license-in-frankfurt-region-germany/"
+    },
+    {
+     "name": "Bundesverband Geothermie poster, March 2026 (lists Frankfurt/M. Luftbrücke)",
+     "url": "https://www.geothermie.de/fileadmin/user_upload/Aktuelles/Geothermie_in_Zahlen/BVG-TG-Poster-A1-cmyk-2026-03-05-digital-neu.pdf"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "ThinkGeoEnergy (25 Sep 2023) confirms the Luftbrücke licence, 207 km², geothermal energy and lithium brine, including Höchst chemical park and Frankfurt Airport. Removed the reference to the Rebstock research well, which the source does not name (it only mentions a joint research well), and reworded the Rotliegend statement to match the source. Weak entry: the only dated evidence is the 2023 grant from trade press; the licence is not in the BVEG 2025 list and its current validity could not be checked (search budget exhausted). It is still named on the BVG poster of March 2026.",
+   "region_group": "he-sl-bw-rp-rest",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Erfurt deep geothermal (SWE, SeismikEFfizienz)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Thuringia",
+   "municipality": "Erfurt",
+   "operator": "Stadtwerke Erfurt (SWE Energie GmbH)",
+   "lat": 50.978,
+   "lon": 11.029,
+   "approx": true,
+   "depth_note": "3D seismic images the subsurface to about 7,000 m; crystalline rocks (Central German Crystalline) as target",
+   "status_line": "Deep geothermal project for Erfurt in crystalline rock, explored with a 3D seismic survey over about 136 km2 that images the subsurface to about 7,000 m. The survey started on 23 March 2026 and about 7,700 of roughly 14,000 points were recorded by 6 May 2026; first results are expected within one year of the measurements and an exploration well could follow from 2028.",
+   "source_name": "Tiefe Geothermie: 3D-Seismik der Stadtwerke Erfurt schreitet voran (06.05.2026)",
+   "source_url": "https://www.tiefegeothermie.de/news/3d-seismik-der-stadtwerke-erfurt-schreitet-voran",
+   "sources": [
+    {
+     "name": "Tiefe Geothermie: 3D-Seismik der Stadtwerke Erfurt schreitet voran (06.05.2026)",
+     "url": "https://www.tiefegeothermie.de/news/3d-seismik-der-stadtwerke-erfurt-schreitet-voran"
+    },
+    {
+     "name": "Stadtwerke Erfurt press release: Stadtwerke Erfurt blicken in die Tiefe (10.12.2025)",
+     "url": "https://www.stadtwerke-erfurt.de/pb/die_swe/die+swe/presse/stadtwerke+erfurt+blicken+in+die+tiefe+2025"
+    },
+    {
+     "name": "Energie & Management: Stadtwerke Erfurt starten seismische Messungen (13.03.2026)",
+     "url": "https://www.energie-und-management.de/nachrichten/energieerzeugung/detail/stadtwerke-erfurt-starten-seismische-messungen-355562"
+    },
+    {
+     "name": "TU Bergakademie Freiberg news (22.12.2025)",
+     "url": "https://tu-freiberg.de/en/news/3d-images-unexplored-underground-tubaf-supports-geothermal-project-erfurt"
+    },
+    {
+     "name": "BVEG: Tiefe Geothermie und Lithium in Deutschland 2025 (licence Erfurt, SWE Energie GmbH, 32.30 km2, to 07.05.2029)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Project, place, kind and stage confirmed. Changed: 'crystalline basement' is not in any opened source (TU Freiberg speaks of the Central German Crystalline with granite and gneiss), so the wording now follows that source. The timeline now follows the most recent source (06.05.2026): field work until end of May, first results within one year of the measurements, exploration well possible from 2028; the older 'evaluation by end of 2026' and 'earliest 2028' wording came from the December 2025 and March 2026 sources. Figures 136 km2, 7,700 of about 14,000 points, 7,000 m and start on 23 March 2026 verified.",
+   "region_group": "sn-st-th",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Erdwärme Weimar exploration licence",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Thuringia",
+   "municipality": "Weimar",
+   "operator": "Stadtwerke Weimar GmbH",
+   "lat": 50.979,
+   "lon": 11.33,
+   "approx": true,
+   "depth_note": "Licence covers geothermal energy from 400 m depth; no target depth stated",
+   "status_line": "Exploration licence 'Erdwärme Weimar' (about 495 km2, valid until June 2031) granted by the Thuringian state office TLUBN to Stadtwerke Weimar, reported on 3 September 2026. Seismic surveys need further permits; first results on suitability and economics are expected in 2028 and the utility states this is not yet a decision for geothermal.",
+   "source_name": "Stadtwerke Weimar: Geothermie",
+   "source_url": "https://sw-weimar.de/waerme/geothermie/",
+   "sources": [
+    {
+     "name": "Stadtwerke Weimar: Geothermie",
+     "url": "https://sw-weimar.de/waerme/geothermie/"
+    },
+    {
+     "name": "Tiefe Geothermie: Stadtwerke Weimar erhalten Aufsuchungserlaubnis (03.09.2026)",
+     "url": "https://www.tiefegeothermie.de/news/stadtwerke-weimar-erhalten-aufsuchungserlaubnis"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Both sources opened. Licence field name, about 495 km2, validity until June 2031, TLUBN, article date 03.09.2026, further permits needed, first results 2028 and the 'not yet a decision' statement are all on the Stadtwerke Weimar page or in the trade article. Coordinates fit Weimar.",
+   "region_group": "sn-st-th",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Geothermie Jena exploration licence",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Thuringia",
+   "municipality": "Jena",
+   "operator": "Stadtwerke Energie Jena-Pößneck GmbH",
+   "lat": 50.927,
+   "lon": 11.586,
+   "approx": true,
+   "depth_note": "No target depth stated",
+   "status_line": "Exploration licence 'Geothermie Jena' (about 264 km2, valid until April 2031) granted by the Thuringian state office TLUBN, reported on 27 May 2026. Work starts with analysis of existing data and preparation of geophysical surveys; seismic surveys and test drilling each need further approvals.",
+   "source_name": "Tiefe Geothermie: Stadtwerke Energie Jena-Pößneck GmbH darf nach Erdwärme im Boden suchen (27.05.2026)",
+   "source_url": "https://www.tiefegeothermie.de/news/stadtwerke-energie-jena-poessneck-gmbh-darf-nach-erdwaerme-im-boden-suchen",
+   "sources": [
+    {
+     "name": "Tiefe Geothermie: Stadtwerke Energie Jena-Pößneck GmbH darf nach Erdwärme im Boden suchen (27.05.2026)",
+     "url": "https://www.tiefegeothermie.de/news/stadtwerke-energie-jena-poessneck-gmbh-darf-nach-erdwaerme-im-boden-suchen"
+    },
+    {
+     "name": "Jena lokal: Stadtwerke Jena erhalten Erlaubnis (24.05.2026)",
+     "url": "https://jena-lokal.de/geothermie-plaene-stadtwerke-jena-erhalten-erlaubnis/"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Both sources opened. Field name, about 264 km2, validity until April 2031, TLUBN and the need for further approvals are in the trade article of 27.05.2026; the analysis of existing data and preparation of geophysical surveys is in the Jena lokal article of 24.05.2026. Coordinates fit Jena.",
+   "region_group": "sn-st-th",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Halle Geothermie exploration licence",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Saxony-Anhalt",
+   "municipality": "Halle (Saale)",
+   "operator": "EVH GmbH (Stadtwerke Halle)",
+   "lat": 51.483,
+   "lon": 11.97,
+   "approx": true,
+   "depth_note": "Two variants: hydrothermal doublet at about 700 m, or deep borehole heat exchangers at about 2,000 m",
+   "status_line": "Exploration licence 'Halle Geothermie' (about 360 km2, city of Halle and Saalekreis) granted to EVH GmbH by the state mining authority LAGB on 6 March 2026 for five years. The work programme examines a hydrothermal doublet at about 700 m and deep borehole heat exchangers at about 2,000 m, with seismic acquisition in year 2 and a first well in year 4.",
+   "source_name": "LAGB Sachsen-Anhalt: Erlaubnis Nr. I-B-i-139/25 Halle Geothermie (06.03.2026)",
+   "source_url": "https://lagb.sachsen-anhalt.de/fileadmin/Bibliothek/LaGB/_Bergbau/Bekanntmachungen_und_Auslegungen/Bekanntmachungen_nach_Landkreisen/Halle/202603_ErlaubnisHalleErdw%C3%A4rme.pdf",
+   "sources": [
+    {
+     "name": "LAGB Sachsen-Anhalt: Erlaubnis Nr. I-B-i-139/25 Halle Geothermie (06.03.2026)",
+     "url": "https://lagb.sachsen-anhalt.de/fileadmin/Bibliothek/LaGB/_Bergbau/Bekanntmachungen_und_Auslegungen/Bekanntmachungen_nach_Landkreisen/Halle/202603_ErlaubnisHalleErdw%C3%A4rme.pdf"
+    },
+    {
+     "name": "LAGB: Bekanntmachungen nach Landkreisen",
+     "url": "https://lagb.sachsen-anhalt.de/bergbau/bekanntmachungen-und-auslegungen/bekanntmachungen-nach-landkreisen"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "LAGB decision opened: holder EVH GmbH, dated 06.03.2026, 359,889,700 m2, valid until 06.03.2031, field in the city of Halle and Saalekreis, variant 1 doublet at 700 m, variant 2 probes at 2,000 m, seismic in year 2, first well in year 4. The 700 m doublet meets the 400 m rule. Coordinates fit Halle.",
+   "region_group": "sn-st-th",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Sangerhausen geothermal exploration licence",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Saxony-Anhalt",
+   "municipality": "Sangerhausen",
+   "operator": "Stadtwerke Sangerhausen GmbH",
+   "lat": 51.473,
+   "lon": 11.298,
+   "approx": true,
+   "depth_note": "No depth or technology stated in the sources that could be read",
+   "status_line": "Exploration licence No. I-B-i-138/24 'Sangerhausen' for geothermal energy (44.59 km2) issued by the state mining authority LAGB on 12 March 2024 and valid until 31 March 2029; holder is Stadtwerke Sangerhausen GmbH.",
+   "source_name": "LAGB: Bekanntmachungen nach Landkreisen (Mansfeld-Südharz)",
+   "source_url": "https://lagb.sachsen-anhalt.de/bergbau/bekanntmachungen-und-auslegungen/bekanntmachungen-nach-landkreisen",
+   "sources": [
+    {
+     "name": "LAGB: Bekanntmachungen nach Landkreisen (Mansfeld-Südharz)",
+     "url": "https://lagb.sachsen-anhalt.de/bergbau/bekanntmachungen-und-auslegungen/bekanntmachungen-nach-landkreisen"
+    },
+    {
+     "name": "BVEG: Tiefe Geothermie und Lithium in Deutschland 2025",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Facts confirmed: the LAGB notice page gives number I-B-i-138/24, geothermal energy, date 12.03.2024 and validity to 31.03.2029; the BVEG report gives 44.59 km2 and the holder Stadtwerke Sangerhausen GmbH (spelled 'Sangershausen' there). The decision PDF itself is a scan without readable text, so depth and work programme stay unknown. Only change: removed the sentence about what could not be read from the status line, since it is not a fact about the project. Weakest entry on the list: a licence only, with no depth or later milestone on record.",
+   "region_group": "sn-st-th",
+   "bucket": "licence_only"
+  },
+  {
+   "name": "Jeetze-E geothermal and lithium project (Altmark)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Saxony-Anhalt",
+   "municipality": "Altmarkkreis Salzwedel and Landkreis Stendal",
+   "operator": "Neptune Energy Innovations GmbH",
+   "lat": 52.852,
+   "lon": 11.153,
+   "approx": true,
+   "depth_note": "New wells up to about 4,000 m into the Rotliegend; 130 to 160 C in the main target horizon",
+   "status_line": "Mining authorisation 'Jeetze-E' for geothermal energy (about 1,845 km2) granted by LAGB on 7 March 2024, valid until 31 March 2054; the programme foresees 26 new wells up to about 4,000 m into the Rotliegend, with heat extraction combined with lithium extraction from the brine and surplus heat sold locally where possible. The transfer to Neptune Energy Innovations GmbH was approved on 27 August 2025.",
+   "source_name": "LAGB Sachsen-Anhalt: Bewilligung Nr. II-B-i-336/24 Jeetze-E (07.03.2024)",
+   "source_url": "https://lagb.sachsen-anhalt.de/fileadmin/Bibliothek/LaGB/bekanntmachung/20240410_BescheidJeetze_E.docx.pdf",
+   "sources": [
+    {
+     "name": "LAGB Sachsen-Anhalt: Bewilligung Nr. II-B-i-336/24 Jeetze-E (07.03.2024)",
+     "url": "https://lagb.sachsen-anhalt.de/fileadmin/Bibliothek/LaGB/bekanntmachung/20240410_BescheidJeetze_E.docx.pdf"
+    },
+    {
+     "name": "LAGB: Übertragung der Bewilligung Jeetze-E (27.08.2025)",
+     "url": "https://lagb.sachsen-anhalt.de/fileadmin/Bibliothek/LaGB/_Bergbau/Bekanntmachungen_und_Auslegungen/Bekanntmachungen_nach_Landkreisen/Altmarkkreis/20250827_%C3%9CbertragungJeetzeE.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "Both LAGB documents opened. Decision of 07.03.2024: 1,844,976,100 m2, valid to 31.03.2054, 26 new wells up to about 4,000 m, Rotliegend, 130 to 160 C, lithium extraction before reinjection, surplus heat to local customers. Transfer from Neptune Energy Deutschland GmbH to Neptune Energy Innovations GmbH approved 27.08.2025. Coordinates are the centre of Salzwedel, plausible as an approximate point for a field of this size.",
+   "region_group": "sn-st-th",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Vogtland deep geothermal research (E4Geo, Schönbrunn)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Saxony",
+   "municipality": "Schönbrunn area, Vogtlandkreis",
+   "operator": "Sächsisches Landesamt für Umwelt, Landwirtschaft und Geologie (LfULG) with Vogtlandkreis",
+   "lat": 50.39,
+   "lon": 12.11,
+   "approx": true,
+   "depth_note": "Fault-bound thermal water reservoir in the Eichigt-Schönbrunn granite at about 2 to 4 km (LfULG); press release of 23.08.2024 states two to three kilometres",
+   "status_line": "State research project on a fault-bound thermal water reservoir in the Eichigt-Schönbrunn granite at about 2 to 4 km depth, which the Vogtlandkreis wants to use for district heating. Gravimetric and seismic surveys ran in April and May 2024; the state reported on 23 August 2024 that a subsurface model was due by mid 2025 and a research borehole could start about two years after that.",
+   "source_name": "Medienservice Sachsen press release (23.08.2024)",
+   "source_url": "https://www.medienservice.sachsen.de/medien/news/1078877/download_pdf",
+   "sources": [
+    {
+     "name": "Medienservice Sachsen press release (23.08.2024)",
+     "url": "https://www.medienservice.sachsen.de/medien/news/1078877/download_pdf"
+    },
+    {
+     "name": "LfULG: E4Geo, Störungsgebundene Tiefengeothermie",
+     "url": "https://www.geologie.sachsen.de/geothermie-e4geo-28675.html"
+    },
+    {
+     "name": "Vogtlandkreis press release (29.06.2023)",
+     "url": "https://www.vogtlandkreis.de/index.php?object=tx,3434.6&ModID=7&FID=3434.3824.1"
+    },
+    {
+     "name": "GFZ: E4Geo-3 project page",
+     "url": "https://www.gfz.de/en/section/geodynamic-modeling/projects/e4geo-3-prospecting-for-hydrothermal-reservoirs-in-southwest-saxony"
+    }
+   ],
+   "verdict": "corrected",
+   "verdict_reason": "Project and surveys confirmed, but two details did not match the sources. The press release of 23.08.2024 says the research borehole could start about two years after the subsurface model (due mid 2025), not two years from the release; wording fixed. The same release puts the fracture zone at two to three kilometres, while the LfULG page says about 2 to 4 km; the status line now cites the LfULG figure explicitly. The district heating aim is from the Vogtlandkreis release of 29.06.2023 (about 80,000 residents). No source newer than August 2024 was found, so the status may be out of date; the GFZ page gives a project duration of 2022 to 2026.",
+   "region_group": "sn-st-th",
+   "bucket": "preparation"
+  },
+  {
+   "name": "Zwickau mine water geothermal plant (Westsächsische Hochschule)",
+   "kind": "operating",
+   "stage": "Operating",
+   "state": "Saxony",
+   "municipality": "Zwickau",
+   "operator": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement (SIB)",
+   "lat": 50.718,
+   "lon": 12.496,
+   "approx": true,
+   "depth_note": "628 m borehole into a blind shaft of a flooded coal mine; mine water up to 26 C",
+   "status_line": "Mine water geothermal plant that heats and cools an institute building of the Westsächsische Hochschule Zwickau through a 628 m borehole into a flooded former coal mine, with mine water of up to 26 C. Commissioning was reported on 24 April 2018 and a dpa report of 11 August 2023 describes it as operating since 2018.",
+   "source_name": "Projektträger Jülich: Wärme aus Grubenwässern (24.04.2018)",
+   "source_url": "https://www.ptj.de/ueber-uns/aktuelles/news_waerme_aus_grubenwaessern",
+   "sources": [
+    {
+     "name": "Projektträger Jülich: Wärme aus Grubenwässern (24.04.2018)",
+     "url": "https://www.ptj.de/ueber-uns/aktuelles/news_waerme_aus_grubenwaessern"
+    },
+    {
+     "name": "ZfK: Wärme aus großer Tiefe (11.08.2023)",
+     "url": "https://www.zfk.de/energie/waerme/waerme-aus-grosser-tiefe-kommunen-suchen-klimaschonende-loesung"
+    },
+    {
+     "name": "BVEG: Tiefe Geothermie und Lithium in Deutschland 2025 (licence Geothermische Energie, Stadtgebiet Zwickau)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    }
+   ],
+   "verdict": "confirmed",
+   "verdict_reason": "PtJ article of 24.04.2018 confirms the 628 m borehole into the blind shaft, water up to 26 C, the WHZ institute building, SIB as the party running the pilot and the commissioning ceremony. ZfK/dpa of 11.08.2023 says it has been in operation since 2018. BVEG lists the Zwickau geothermal right for SIB until 31.12.2045. A 628 m well meets the mine water rule. No source after 2023 confirms operation today. Coordinates fit Zwickau.",
+   "region_group": "sn-st-th",
+   "bucket": "operating"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Geothermieprojekt Kaiserbäder (Heringsdorf, Usedom)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Mecklenburg-Vorpommern",
+   "municipality": "Heringsdorf",
+   "operator": "Ökovision Kaiserbäder GmbH & Co. KG (Immobilienwert Sachsen AG)",
+   "lat": 53.955,
+   "lon": 14.168,
+   "approx": true,
+   "depth_note": "Project website cites an aquifer at just under 2,000 m with about 65 to 68 C and brine from about 1,850 m",
+   "status_line": "Proposed deep geothermal district heating for Bansin, Heringsdorf and Ahlbeck; the licence table (status December 2024) lists the field 'Usedom Ost' (90 km2, term to 31 December 2038) for Immobilienwert Sachsen AG. The developer describes it as a possible project; no drilling permit, schedule or dated milestone was found.",
+   "source_name": "Immobilienwert Sachsen AG, Geothermie",
+   "source_url": "https://www.iws-ag.de/geothermie",
+   "sources": [
+    {
+     "name": "Immobilienwert Sachsen AG, Geothermie",
+     "url": "https://www.iws-ag.de/geothermie"
+    },
+    {
+     "name": "BVEG, Tiefe Geothermie und Lithium in Deutschland 2025 (licence table)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    },
+    {
+     "name": "Ökovision Kaiserbäder project website",
+     "url": "https://oekovision-kaiserbaeder.de/warum-geothermie/"
+    }
+   ],
+   "verdict": "rejected",
+   "verdict_reason": "The project and licence exist (IWS AG page; BVEG table lists 'Usedom Ost', 90 km2, to 31.12.2038, status December 2024; the project website cites a mining law Bewilligung over about 90 km2 and brine from about 1,850 m), but none of the opened sources shows a dated milestone since 2023: no licence grant date, permit, seismic, tender, funding or schedule. The developer says a plant 'could' be built and will only be pursued if there is local interest. This is the same evidence level as the Greifswald, Zinnowitz and Wolgast licences that were excluded. It can be reinstated if a dated step since 2023 is found. Entry text adjusted to what the sources say in case it is kept.",
+   "region_group": "mv"
+  },
+  {
+   "name": "Reallabor GeoSpeicher Berlin (Adlershof aquifer heat storage)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Berlin",
+   "municipality": "Berlin (Treptow-Koepenick, Adlershof)",
+   "operator": "BTB Blockheizkraftwerks-Traeger- und Betreibergesellschaft mbH Berlin",
+   "lat": 52.433,
+   "lon": 13.527,
+   "approx": true,
+   "depth_note": "High-temperature aquifer storage in Hettangian sandstone at about 350 to 400 m; research well on site",
+   "status_line": "High-temperature aquifer heat storage (over 30 GWh, injection at about 95 C) in the Hettangian sandstone at about 350 to 400 m, to be connected to district heating; BTB holds the exploration licence Berlin Adlershof granted on 6 May 2024. GFZ completed hot-water injection tests in the research well from July to early November 2025; the main storage wells were announced for the following months, and no report of their start was found.",
+   "source_name": "GFZ press release, 14 November 2025",
+   "source_url": "https://www.gfz.de/en/press/news/details/erfolgreiche-tests-zur-unterirdischen-waermespeicherung-in-berlin-adlershof",
+   "sources": [
+    {
+     "name": "GFZ press release, 14 November 2025",
+     "url": "https://www.gfz.de/en/press/news/details/erfolgreiche-tests-zur-unterirdischen-waermespeicherung-in-berlin-adlershof"
+    },
+    {
+     "name": "Informationsportal Tiefe Geothermie, 1 December 2025",
+     "url": "https://www.tiefegeothermie.de/news/deutschlands-groesstes-geothermisches-speicherprojekt-erfolgreiche-tests-zur-unterirdischen"
+    },
+    {
+     "name": "Abgeordnetenhaus Berlin, Drucksache 19/26199 (answer of 16 June 2026), list of licences",
+     "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26199.pdf"
+    },
+    {
+     "name": "BTB press release, project start GeoSpeicher Berlin",
+     "url": "https://www.btb-berlin.de/unternehmen/news-presse/detail/projektstart-fuer-riesigen-waermespeicher-in-berlin-adlershof/"
+    }
+   ],
+   "verdict": "rejected",
+   "verdict_reason": "The facts are supported (GFZ 14 November 2025, tiefegeothermie.de 1 December 2025, BTB, licence list), but the project breaks the scope rules: it is an aquifer heat store at about 350 to 400 m (below or at the edge of the 400 m threshold) charged with surplus heat from a wood-fired CHP plant, not tied to a geothermal production well. This is consistent with the researcher's own exclusion of the Reichstag aquifer store. Judgement call: if the map owner wants to include large aquifer storage at about 400 m, the entry below is factually usable as it stands; the start of the main storage wells could not be verified.",
+   "region_group": "b-bb"
+  },
+  {
+   "name": "Jägersburg exploration licence (Einhausen)",
+   "kind": "active",
+   "stage": "In preparation",
+   "state": "Hessen",
+   "municipality": "Einhausen",
+   "operator": "Eavor GmbH",
+   "lat": 49.676,
+   "lon": 8.548,
+   "approx": true,
+   "depth_note": "Not stated",
+   "status_line": "Exploration licence for geothermal energy named Jägersburg held by Eavor GmbH, listed in the BVEG licence overviews for 2023 and 2025 without area or term.",
+   "source_name": "BVEG, Tiefe Geothermie und Lithium in Deutschland 2025 (licence list)",
+   "source_url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf",
+   "sources": [
+    {
+     "name": "BVEG, Tiefe Geothermie und Lithium in Deutschland 2025 (licence list)",
+     "url": "https://www.bveg.de/wp-content/uploads/2026/02/BVEG-Tiefe-Geothermie-und-Lithium-in-Deutschland-2025.pdf"
+    },
+    {
+     "name": "BVEG Jahresbericht 2023, Geothermie",
+     "url": "https://jahresbericht.bveg.de/wp-content/uploads/sites/2/2024/12/BVEG-Jahresbericht-2023_Geothermie.pdf"
+    },
+    {
+     "name": "Bundesverband Geothermie poster, March 2026",
+     "url": "https://www.geothermie.de/fileadmin/user_upload/Aktuelles/Geothermie_in_Zahlen/BVG-TG-Poster-A1-cmyk-2026-03-05-digital-neu.pdf"
+    }
+   ],
+   "verdict": "rejected",
+   "verdict_reason": "The licence exists in the BVEG lists (2023 and 2025, holder Eavor GmbH) and on the BVG poster, but none of the opened sources gives a grant date, term, area, work programme, site or any dated milestone since 2023. A bare licence listing without a dated step does not meet the rule of concrete public evidence of progress since 2023.",
+   "region_group": "he-sl-bw-rp-rest"
+  }
+ ],
+ "excluded": {
+  "hh-sh-hb": [
+   {
+    "name": "Neumuenster I (SWN Stadtwerke Neumuenster)",
+    "reason": "Exploration licence ran 1 December 2023 to 30 November 2025 (LBEG); no evidence of an extension or of any project step found, and the city's heat planning results page does not mention geothermal."
+   },
+   {
+    "name": "Aquifer heat storage Hamburg-Tiefstack (Hamburger Energiewerke)",
+    "reason": "Abandoned: research project ended in August 2023 because the layer was not sufficiently permeable."
+   },
+   {
+    "name": "Flensburg (Stadtwerke Flensburg / Innargi)",
+    "reason": "Study concluded in October 2023 that the subsurface potential is insufficient; not pursued."
+   },
+   {
+    "name": "Bremen Humboldtstrasse heat network (Erdwaerme dich eG)",
+    "reason": "Too shallow: borehole probes of up to 300 m."
+   },
+   {
+    "name": "Hamburg Neue Mitte Stellingen (Hamburger Energiewerke)",
+    "reason": "Too shallow: borehole heat exchangers of about 35 m."
+   },
+   {
+    "name": "Hohwacht",
+    "reason": "Only a 2018 trade press item found; no evidence of progress since 2023, source not opened."
+   },
+   {
+    "name": "Delmenhorst, Weyhe and Blexen I licence fields",
+    "reason": "Located in Lower Saxony; only mentioned as adjoining parts of the Bremen and Bremerhaven fields."
+   },
+   {
+    "name": "Uni Bremen BreVerNe (geothermal and AI for district heating)",
+    "reason": "Research project without a named deep geothermal site; source not opened."
+   },
+   {
+    "name": "Hamburg-Allermoehe well",
+    "reason": "Older well without evidence of current energy use or progress since 2023; no source opened in this run."
+   }
+  ],
+  "ni": [
+   {
+    "name": "Hannover-Lahe Eavor-Loop project (enercity / Eavor)",
+    "reason": "Cancelled: enercity announced in October 2026 that the project will not be implemented after Eavor withdrew as investor and developer (ThinkGeoEnergy, 23 October 2026). Eavor still holds the Kleefeld II licence (granted August 2026, valid to 30 June 2029) but no project is announced for it."
+   },
+   {
+    "name": "Eavor field Bissendorf",
+    "reason": "Term ended 31 October 2026 per BVEG list; no extension verified and Eavor has withdrawn from project development in Hannover. LBEG press release could not be opened (URL too long for the fetch tool)."
+   },
+   {
+    "name": "Göttingen I (Stadtwerke Göttingen AG)",
+    "reason": "Licence term ran to 30 September 2026; no extension or field work verified. University page describes success prospects of a deep well as negligible and only a medium-deep well under examination."
+   },
+   {
+    "name": "Lüneburg I (Avacon Natur GmbH)",
+    "reason": "Licence term ran to 31 October 2026 (LBEG, 25 October 2024); extension or further progress could not be verified."
+   },
+   {
+    "name": "Garbsen (Wärmeversorgung Garbsen GmbH)",
+    "reason": "Licence term ran to 31 December 2025 (LBEG, 14 December 2023); extension or further progress could not be verified."
+   },
+   {
+    "name": "Soltau (Stadtwerke Soltau) and Uelzen I (Stadtwerke Uelzen)",
+    "reason": "Licences granted December 2022, term to 31 May 2025 per BVEG list; no extension or progress since 2023 found. Soltau TED notices of 2026 concern 150 m probes for a cold heating network (shallow)."
+   },
+   {
+    "name": "Borkum I (Nordseeheilbad Borkum GmbH)",
+    "reason": "Licence granted October 2023 with term to 14 October 2025; extension could not be verified."
+   },
+   {
+    "name": "Altwarmbüchener Moor (NDEWG)",
+    "reason": "Licence granted November 2022 with term to 14 November 2025; extension could not be verified."
+   },
+   {
+    "name": "Poggenpohl (NDEWG)",
+    "reason": "Licence returned on 31 January 2025 per LBEG."
+   },
+   {
+    "name": "Weyhe (Gemeinde Weyhe)",
+    "reason": "Listed in BVEG overview (term to 30 June 2029) but no primary source on the licence or project could be opened."
+   },
+   {
+    "name": "Barnstorf (Wintershall Dea) and Nordharz (BohrKonzept Drilling & Service)",
+    "reason": "Only found in BVEG list with terms ending 31 May 2026 and 31 October 2025; no primary source or evidence of progress opened."
+   },
+   {
+    "name": "Horstberg and Hannover-Buchholz I (BGR research sites, GeneSys)",
+    "reason": "Research licences of the federal geological survey; no evidence of project progress since 2023 found, and no plant delivers heat."
+   },
+   {
+    "name": "Esso fields Greetsiel IV/V, Wolterdingen, Hemslingen, Hengstlage and EveChem fields Clenze, Ehra",
+    "reason": "Primarily lithium or brine licences with geothermal as a secondary resource in the BVEG list; no geothermal project evidence opened (Hemslingen II geothermal licence is included separately)."
+   },
+   {
+    "name": "Göttingen university campus geothermal",
+    "reason": "Study stage only; university assesses mainly shallow and medium-deep options without a drilling decision."
+   }
+  ],
+  "mv": [
+   {
+    "name": "Stralsund (licence 'Geothermielagerstätte Stralsund', SWS Stadtwerke Stralsund)",
+    "reason": "Only a licence table entry (term to 30.09.2026, status December 2024); no project details, site or milestone found on utility or city pages."
+   },
+   {
+    "name": "Pasewalk (licence 'Geothermie Pasewalk', Stadtwerke Pasewalk)",
+    "reason": "Only a licence table entry (term to 31.05.2027); no public project information found."
+   },
+   {
+    "name": "Rostock (Stadtwerke Rostock deep geothermal)",
+    "reason": "Only 2018 reports of a licence application; no evidence of progress since 2023 found."
+   },
+   {
+    "name": "Wismar (Stadtwerke Wismar / Green Therma closed loop)",
+    "reason": "Letter of Intent of 12 May 2026 for a pre-feasibility study only; no site, licence or drilling plan."
+   },
+   {
+    "name": "Greifswald (licence 'Gryps', Immobilienwert Sachsen AG)",
+    "reason": "Licence table entry only; February 2026 press says potential studies pending and no deep drilling before end of 2027; no named site."
+   },
+   {
+    "name": "Zinnowitz (licence 'Vineta', Immobilienwert Sachsen AG)",
+    "reason": "Licence table entry and map label only; no project details found."
+   },
+   {
+    "name": "Wolgast (licence 'Jarovit', Immobilienwert Sachsen AG)",
+    "reason": "Licence table entry (term to 30.06.2026) only; no project details found."
+   },
+   {
+    "name": "Eavor GmbH fields 'Wasserturm' / 'Tiefenstrom 2021'",
+    "reason": "Licence table entries only; location and project could not be identified from public sources."
+   },
+   {
+    "name": "Neubrandenburg-Nord (NEUWOBA exploration licence)",
+    "reason": "Licence listed with term to 31.03.2025; no project information or progress found."
+   },
+   {
+    "name": "Schwerin further sites (exploration field 'GeoEnergie Schwerin', DeCarbSN)",
+    "reason": "Research and exploration only; no named second plant site found. Exploration licence partially revoked on the holder's application (Bergamt notice of 19 June 2026). Lankow expansion is noted under the operating plant."
+   },
+   {
+    "name": "Klinikum Waren (Müritz) concession (MediClin)",
+    "reason": "Licence table entry only; no information on energy use found."
+   },
+   {
+    "name": "Binz, Dwasieden (Sassnitz), Prerow, Badehaus Goor (Lauterbach) brine concessions",
+    "reason": "Hotel and spa brine concessions; no evidence of geothermal energy projects."
+   },
+   {
+    "name": "Friedland and Anklam",
+    "reason": "Mentioned as planned in a 2022 press report; no evidence since 2023 found."
+   },
+   {
+    "name": "Güstrow, Ludwigslust, Boizenburg, Lübz, Plau, Stavenhagen, Burg Stargard and other towns in state potential studies",
+    "reason": "Named only as having geothermal potential; no concrete projects."
+   },
+   {
+    "name": "Waren (Müritz) expansion / new plants",
+    "reason": "Only under consideration in municipal heat planning; no named site or permit. Existing plant listed as operating."
+   }
+  ],
+  "b-bb": [
+   {
+    "name": "Bernau bei Berlin, Schoenfelder Weg (Stadtwerke Bernau)",
+    "reason": "Paused: Stadtwerke Bernau stated in September 2026 that the planned deep drilling is not economically viable and will not go ahead for now (stadt+werk, 11 Sept 2026). LBGR UVP notice of 10 June 2025 existed (doublet, Schaumkalk about 1,390 m)."
+   },
+   {
+    "name": "Berlin Reichstag aquifer storage",
+    "reason": "Aquifer heat storage at about 300 m (BVG map), below the 400 m threshold and a storage system, not a geothermal production plant."
+   },
+   {
+    "name": "Erdwaerme Berlin licence field (State of Berlin) as a whole",
+    "reason": "Citywide licence (granted 20 June 2025) without a named site other than Marzahn, which is listed separately. 3D seismic planned for Q1/Q2 2027; six of seven sub-areas not yet awarded."
+   },
+   {
+    "name": "Berlin Neukoelln / Tempelhof-Schoeneberg (Fernheizwerk Neukoelln AG)",
+    "reason": "Only a pending licence application reported (Senate answer of 30 Dec 2025); no granted licence or site-specific milestone found."
+   },
+   {
+    "name": "Berlin southeast licence application (BEW)",
+    "reason": "Only a pending licence application reported; no named site."
+   },
+   {
+    "name": "Berlin Spandau-Maselake, Buchholz, Tierpark, Schoeneberg (GASAG)",
+    "reason": "Only bids or applications mentioned in a committee hearing of 9 March 2026; no award or licence confirmed."
+   },
+   {
+    "name": "Berlin-Buch (BEW / Campus Berlin-Buch)",
+    "reason": "Named on the BVG map and mentioned in a hearing as planned exploration site; no primary source with a concrete milestone could be opened."
+   },
+   {
+    "name": "GFZ research licence Berlin, Albert-Einstein-Strasse (field 12-8027)",
+    "reason": "Scientific licence valid until 28 Aug 2026; research well is covered under the Adlershof storage entry, no separate project."
+   },
+   {
+    "name": "Niederlausitz 2D seismic (LBGR / Brandenburg Ministry of Economics)",
+    "reason": "State geological survey campaign from July 2025 (Cottbus, Peitz, Guben area) without a named project site or operator."
+   },
+   {
+    "name": "Eavor-Loop potential southern Brandenburg (Guben, Jaenschwalde)",
+    "reason": "Potential study presented at LBGR colloquium May 2026; no licence, site or schedule."
+   },
+   {
+    "name": "Potsdam-Nord, Schwielowsee, Gransee, Oranienburg, Schoenefeld",
+    "reason": "Named on the BVG project map (March 2026) but no source with operator, depth or milestone could be found or opened."
+   },
+   {
+    "name": "Velten and Brand",
+    "reason": "Listed as planned in the 2023 state brochure without details; no evidence of progress since 2023 found."
+   },
+   {
+    "name": "Thermal spas Burg, Bad Belzig, Bad Wilsnack, Bad Saarow, Templin Naturtherme (existing use)",
+    "reason": "Balneological thermal water use; no source on energy use opened. Templin's planned district heating project is listed separately."
+   },
+   {
+    "name": "Prenzlau first geothermal plant (1987)",
+    "reason": "Shut down in 1989."
+   }
+  ],
+  "he-sl-bw-rp-rest": [
+   {
+    "name": "Forschungsbohrung Rebstock, Frankfurt am Main",
+    "reason": "Research well of the City of Frankfurt and HLNUG, final depth 1,060 m, drilled 24 Oct 2022 to 6 Jul 2023; yields were low (mostly 1 l/s or less). Well was kept open for possible geothermal reuse, but no energy project with an operator and plan was found (HLNUG final report, Nov 2025)."
+   },
+   {
+    "name": "Lampertheim I + II (Hessen)",
+    "reason": "Appears only as a name on the Bundesverband Geothermie poster of March 2026; no primary source with operator or milestone could be opened."
+   },
+   {
+    "name": "Riedstadt (Hessen)",
+    "reason": "Appears only as a name on the Bundesverband Geothermie poster of March 2026; no primary source opened. The RP Darmstadt notices found for Riedstadt (Lime Resources, Schwarzbach wells) concern hydrocarbons, not geothermal."
+   },
+   {
+    "name": "Kassel deep geothermal",
+    "reason": "No concrete project found; the city's geothermal FAQ page says deep geothermal is difficult in Kassel and names no project."
+   },
+   {
+    "name": "Darmstadt deep geothermal (LEA potential study)",
+    "reason": "Potential study only; the city stated on 26 Feb 2025 that no geothermal use is planned in the short term."
+   },
+   {
+    "name": "Wiesbaden deep geothermal",
+    "reason": "Only listed as a potential heat source in the municipal heat plan documentation of 20 Aug 2025; no named project found."
+   },
+   {
+    "name": "GeoLaB (Tromm, Odenwald) and state airborne surveys (Oberrheingraben Plus / GeoProH)",
+    "reason": "Research infrastructure and state-run geophysical surveys, not energy projects with a named plant site."
+   },
+   {
+    "name": "Vulcan Central Lithium Plant, Industriepark Höchst",
+    "reason": "Chemical processing plant (lithium hydroxide), not a geothermal well project."
+   },
+   {
+    "name": "Camphausen mine water district heating (Sulzbach/Quierschied, Saarland)",
+    "reason": "Operating since end of December 2024 (Iqony Energies, mine water about 36 °C with heat pump), but it uses water from RAG's mine dewatering, not a deep geothermal well; the sources opened do not state a depth."
+   },
+   {
+    "name": "Lauersdell licence (Stadtwerke Homburg, Saarland)",
+    "reason": "Listed as a geothermal Bewilligung until 25 Apr 2027 in the BVEG list, but no source describing the installation or its depth could be opened; the Homburg heat plan draft of 27 Feb 2026 only proposes a feasibility study."
+   },
+   {
+    "name": "Herdorf mine water (Bewilligung Margarete I, Rheinland-Pfalz)",
+    "reason": "Mine water use from a drainage adit at about 17 °C with heat pumps; no deep well involved."
+   },
+   {
+    "name": "Bad Ems (Bewilligung Ulrike I, Verbandsgemeinde Bad Ems-Nassau)",
+    "reason": "Only found in the BVEG licence list; no source on depth or energy use could be opened."
+   },
+   {
+    "name": "Bad Waldsee geothermal (Stadtwerke Bad Waldsee)",
+    "reason": "Existing thermal well of about 1,800 m (62.5 °C) supplies the thermal bath and spa facilities; the expansion with new wells and a heat network is described as in planning without any dated evidence since 2023."
+   },
+   {
+    "name": "Saulgauer Wärme, Bad Saulgau",
+    "reason": "District heating project based on wood chip boilers plus a heat pump on used thermal bath water; no new deep well, not a deep geothermal project."
+   },
+   {
+    "name": "SWU / Eavor deep geothermal project Neu-Ulm and Senden",
+    "reason": "Survey area and possible site are in Neu-Ulm and Senden (Bavaria), outside this region; belongs in the Bavaria list."
+   },
+   {
+    "name": "LGRB 2D-Seismik Oberschwaben (Oct to Nov 2026)",
+    "reason": "State geological survey campaign in the districts of Biberach and Ravensburg, not a project with a site; used as evidence for the Biberach entry."
+   },
+   {
+    "name": "Böblingen, Waldshut-Tiengen, Bad Säckingen (geothermal Bewilligungen in BVEG list)",
+    "reason": "Only found as licence entries; presumed thermal bath wells, depth and energy use not verified in an opened source."
+   },
+   {
+    "name": "Bad Urach, Konstanz, Friedrichshafen, Wangen, Leutkirch, Bad Schussenried",
+    "reason": "Named as interested cities or historic sites, but no primary source with a concrete project milestone since 2023 could be opened in this run."
+   },
+   {
+    "name": "Mainz / Ingelheim licences (EVI) and other Rheinland-Pfalz or Baden-Württemberg Upper Rhine Graben projects",
+    "reason": "Located in the Upper Rhine Graben part of Rheinland-Pfalz or Baden-Württemberg, outside the scope of this regional list."
+   }
+  ],
+  "sn-st-th": [
+   {
+    "name": "Schneeberg / Aue-Bad Schlema (Roter Kamm, research well Silberberg, GIGS)",
+    "reason": "Two wells up to 5,000 m planned; latest source opened is a dpa report of 11 August 2023 saying partners hoped for a permit in 2023. A right named 'Tiefengeothermie Silberberg' appears on the Oberbergamt map of 29 April 2025, but no holder, type or later milestone could be confirmed. Needs a follow-up check."
+   },
+   {
+    "name": "Dresden deep geothermal (SachsenEnergie, EGS)",
+    "reason": "SachsenEnergie position paper of 21 August 2026 reports a completed feasibility study for an EGS in the Dresden city area but no site, licence, seismic survey or drilling plan."
+   },
+   {
+    "name": "Leipzig medium-deep and deep geothermal",
+    "reason": "Only studies and concepts in the municipal heat plan (Fraunhofer IEG study 2022, closed-loop concept); no operator, licence or site found."
+   },
+   {
+    "name": "Neptune Energy Milde A-E, B-E, C-E geothermal exploration licences (Altmark)",
+    "reason": "Licences exist and were transferred on 27 August 2025, but the decisions were not opened; covered by the Jeetze-E entry of the same operator."
+   },
+   {
+    "name": "Neptune Energy Milde B-L, Jeetze-L",
+    "reason": "Lithium licences, not geothermal."
+   },
+   {
+    "name": "Meiningen and Suhl deep geothermal power plants",
+    "reason": "Feasibility study from 2013 only; no evidence of progress since 2023."
+   },
+   {
+    "name": "Freiberg mine water plants (Reiche Zeche, Kreiskrankenhaus, Schloss Freudenstein)",
+    "reason": "Mine water use via existing mine workings; no evidence of deep wells."
+   },
+   {
+    "name": "Ehrenfriedersdorf Mittelschule, Bad Schlema (Schlema 1), Pobershau kindergarten",
+    "reason": "Mine water geothermal use; no evidence of deep wells."
+   },
+   {
+    "name": "Erdwärme Coswig 1 and 2, Erdwärme Lampestraße (Leipzig), Deutsche Nationalbibliothek Leipzig",
+    "reason": "Small geothermal mining rights (0.0008 to 0.01 km2), most likely borehole heat exchanger fields; depth could not be verified."
+   },
+   {
+    "name": "Licence 'Vogtland' (Adorf), revoked 22 October 2025",
+    "reason": "Resource not stated in the notice; licence revoked at the holder's request."
+   },
+   {
+    "name": "Medium-deep borehole heat exchanger model sites Dresden, Leipzig, Chemnitz (LfULG study 2017 to 2020)",
+    "reason": "Hypothetical model sites with probes of 300 to 400 m; study only."
+   }
+  ]
+ },
+ "coverage_notes": {
+  "hh-sh-hb": "No operating deep geothermal plant could be confirmed in Hamburg, Schleswig-Holstein or Bremen. Hamburg-Wilhelmsburg was reported on 19 October 2026 as starting 'in the coming weeks'; I found no source confirming that heat delivery has begun, so it is listed as active / In execution and should be rechecked against a Hamburger Energiewerke press release. For Norderstedt, test drilling was announced for the end of 2026 but a drilling start could not be confirmed (the utility's press release page returned an error; the project page and trade press were used). The Schleswig-Holstein geological survey geothermal page (schleswig-holstein.de) could not be fetched, and GeotIS, TED and the Marktstammdatenregister were not queried directly. LBEG licence counts as of 1 January 2026 were 9 in Schleswig-Holstein, 3 in Hamburg and 4 in Bremen; all of these are identified (SH: Norderstedt, Neumuenster I, Husum, Kiel und Umgebung, Eckernfoerde, Schleswig, Stapelfeld, Schenefeld, Schwansen; HH: Wilhelmsburg, Rahlstedt, Lurup; HB: Hemelingen, Bremerhaven I, Bremen-West, Bremen-Ost), but licences granted, extended or expired later in 2026 were not systematically checked. In particular the Bremen-West/Ost licences ran only until 14 October 2026 and the Norderstedt licence originally until 31 August 2025; extensions were not verified. Most licence-only entries have no published work programme, target depth or site, so coordinates are municipality centres (approx). The cross-border HanseWerk fields are entered under Hamburg with the Schleswig-Holstein part named in the municipality field. Whether the BEAN Bremerhaven I licence and the Werftquartier deep probe are the same project was not verified; they are listed separately. The 4.5 km probe and 650 kW figures for Bremerhaven come from the Bremen climate action plan.",
+  "ni": "No operating deep geothermal heat or power plant in Lower Saxony could be substantiated; the Klimaschutz- und Energieagentur Niedersachsen page describes Ahnsbeck (2025 test production) as the first successful project of its kind in the state. I could not query GeotIS, the LBEG NIBIS map server (authoritative list of current licence fields), the Marktstammdatenregister or TED systematically; licence data come from individual LBEG press releases and a BVEG list with status December 2024. LBEG reported 33 geothermal exploration fields in Lower Saxony as of 31 July 2025, so some fields (especially grants after mid 2025 without a press release I found, and extensions of expired terms such as Garbsen, Göttingen I, Lüneburg I, Soltau, Uelzen I, Borkum I, Altwarmbüchener Moor) may be missing or wrongly excluded. Most entries are licence-only with no site, so all coordinates are approximate municipality centres from general knowledge, not from a source. For Munster the well depth, for Ahnsbeck the 2026 status and for Burgwedel any seismic or drilling progress after the 2025 licence grant could not be confirmed from sources opened; operator press releases of Stadtwerke Munster-Bispingen, Baker Hughes and NDEWG were not opened directly, trade press was used instead. The Blexen I press release date is given only as 2025 (licence effective 1 June 2025). Deep thermal spa wells without energy use were not researched.",
+  "mv": "Sources opened: BVEG licence tables (status December 2024), Bundesverband Geothermie poster (February 2026) and lexicon pages, Tiefe Geothermie project pages, operator and municipal pages, a Bergamt Stralsund notice, and regional and trade press. Not checked: the Bergamt Stralsund website itself (no current licence list opened), GeotIS, Marktstammdatenregister, TED (no relevant notice found), the UVP portal (blocked by robots rules), the Stadtwerke Schwerin press release on PresseBox (access restricted), usedomer-geothermie.de and the Stadtwerke Neustrelitz heat page (not reachable). Licence data is as of December 2024, so licences granted or expired in 2025 and 2026 may be missing; the Neustrelitz permit is supported by one press report only. Neubrandenburg is listed as active rather than operating because the operator reported dismantling of the aquifer storage in 2023 and describes geothermal plants as planned, although state and association sources still list it among existing plants; its current operating state could not be confirmed. The current status of Fleesensee (drilling was scheduled from August 2025) and of Kaiserbäder could not be confirmed with 2026 sources. Plant site coordinates are approximate municipality or district positions except Neubrandenburg. Licence-only candidates (Stralsund, Pasewalk, Greifswald, Zinnowitz, Wolgast, Eavor) may be real projects that lacked an openable public source.",
+  "b-bb": "Sources opened include the Berlin Senate geothermal pages, three Berlin parliamentary answers with the LBGR licence list for Berlin (2025 to 2026), LBGR UVP notices for Potsdam, Prenzlau and Bernau, the Brandenburg ministry brochure (Dec 2023), the BVG project map (March 2026), GFZ releases and trade press. Not checked: the LBGR Geoportal licence register for Brandenburg (no public list of Brandenburg exploration licences could be opened, so licences held by utilities or private developers in Brandenburg may be missing), GeotIS, Marktstammdatenregister, and TED beyond one EWP notice. The uvp-verbund search page was blocked, so further LBGR operating plan notices (LBGR mentions 15 geothermal operating plan procedures) could not be enumerated. Several places named on the BVG map (Potsdam-Nord, Schwielowsee, Gransee, Oranienburg, Schoenefeld, Berlin-Buch) could not be substantiated and are excluded. No result of the Potsdam HKW Sued drilling and no start of the Adlershof main wells could be confirmed for late 2026; Prenzlau plant construction start is not confirmed. The Prenzlau deep borehole heat exchanger operating status rests on a 2023 source; the Premnitz status rests on a 2024/2025 source. All coordinates are estimates from site names or town centres and are marked approximate. Inclusion of Templin (council resolution, no licence yet), Gross Schoenebeck (research test, no heat supply) and Adlershof (aquifer storage at 350 to 400 m) is a judgement call against the dataset rules.",
+  "he-sl-bw-rp-rest": "The web search budget for this run was exhausted partway through, so several candidates could not be followed up; the list is likely incomplete. Not checked or not confirmed: GeotIS site list (not opened), LGRB Baden-Württemberg site pages (only navigation text was retrievable), mining authority registers of Hessen (RP Darmstadt), Saarland (Oberbergamt) and Rheinland-Pfalz (LGB), TED and Marktstammdatenregister. Specific gaps: the Hessian Upper Rhine Graben entries Lampertheim I + II and Riedstadt shown on the Bundesverband Geothermie map could not be substantiated; the Jägersburg (Eavor) and Luftbrücke (Vulcan) entries rest on licence listings and a 2023 report with no newer milestone found; whether the Luftbrücke licence is still valid in 2026 was not verified. Thermal water uses with heating in Upper Swabia (Bad Waldsee, Bad Saulgau, Aulendorf, Bad Buchau, Bad Wurzach, Überlingen and others) and thermal wells at Böblingen, Waldshut-Tiengen and Bad Säckingen could not be verified for depth and energy use and are probably under-represented; Jordanbad Biberach is included on the strength of a 2023 permit notice stating bathing and heating use. The Ravensburg project status after May 2025 (whether TWS funded its own seismic survey) was not confirmed. No deep geothermal project with a deep well was found for Saarland. All coordinates are approximate (site area or municipality centre). Classification of the two closed-loop installations (Heubach 773 m probe, SKEWS 750 m storage) as operating deep geothermal follows the Bundesverband Geothermie list; SKEWS is a research storage currently charged with CHP heat.",
+  "sn-st-th": "Eight entries: one operating plant (Zwickau mine water, 628 m well) and seven active projects, all still before drilling. No operating hydrothermal or petrothermal plant was found in the three states. Limits of this run: the web search budget ran out partway, so follow-up searches for Sangerhausen, the Neptune Energy Altmark project, Schneeberg, Chemnitz and the latest Erfurt status after May 2026 were not possible. GeotIS, Marktstammdatenregister and TED were not checked (one TED notice and the erfurt.de city page could not be opened). The Sangerhausen licence decision is a scanned PDF without readable text, so that entry rests on the LAGB notice list and the BVEG licence table only. The grant date of the Erfurt licence, and of the Jena and Weimar licences, was not found in a primary TLUBN notice; Jena and Weimar rest on trade press and the Weimar utility page. The Saxon Oberbergamt licence maps (29 April 2025 and 9 April 2026) could only be read as text without the legend, so the type and holder of 'Tiefengeothermie Silberberg' and 'Tiefengeothermie Vogtlandkreis' are unconfirmed. The Zwickau plant's current operation rests on a 2018 commissioning report and a 2023 press report, not on a 2026 source. The Jeetze-E entry is primarily a lithium project with geothermal heat use; whether it belongs on the map is a judgement call. All coordinates are municipality or area centres (approx=true). Further Thuringian or Saxony-Anhalt licences granted in late 2026 may be missing."
+ },
+ "verifier_notes": {
+  "hh-sh-hb": "All 13 entries were checked against their primary source, which I opened in this run: 10 confirmed, 3 corrected (Wilhelmsburg status wording, Norderstedt well-site wording, Schwansen area wording), none rejected. Sources I did not reopen were removed from the entries' source lists. The search for missing projects could not be done: the web search budget for this run was already used up, so \"missing\" is empty because no search was possible, not because nothing exists. Open points that need a search in a follow-up run: (1) whether Geothermie Wilhelmsburg has started heat delivery (the Hamburger Energiewerke press page failed to load; the Bundesverband Geothermie entry edited November 2026 still says under construction); (2) whether test drilling in Norderstedt has started (planned for end of 2026); (3) whether the Bremen-West and Bremen-Ost licences were extended past 14 October 2026, otherwise that entry should be dropped; (4) Husum feasibility study results due Q4 2026; (5) whether the Neumuenster I licence was extended, and any newer LBEG licence grants in the three states in 2026. The Tiefe Geothermie news front page (28.10. to 02.12.2026) shows no items on these three states.",
+  "ni": "All 20 entries were checked by opening their sources (all opened successfully); none rejected. 12 confirmed, 8 corrected (mostly wording of area figures to match the source, plus Ahnsbeck: DemoCELL funding period ended 30 November 2026 and September 2025 status added; Bad Bevensen: council vote dated to January 2025, licence caveat; Blexen I: release date 13 June 2025). Limitation: web search was unavailable in this run (shared search budget exhausted), so the check for newer status and for missing projects relied only on fetching known pages (LBEG, ThinkGeoEnergy and Tiefe Geothermie listings). No status news after September 2026 for Munster, Ahnsbeck or Bad Bevensen could be searched. No operating deep geothermal plant in Lower Saxony was found. Missing candidates seen but not added because they could not be substantiated: (1) Oldenburg, Sport- und Gesundheitsbad am Flötenteich (Bäderbetrieb Oldenburg): ThinkGeoEnergy of 19 July 2024 reports a Daldrup & Söhne order of about EUR 5 million for exploratory and doublet drilling, LBEG approval in early 2024, permit depth 1,200 m, thermal water of about 50 C with heat pumps, drilling from Q4 2024; the city page on the geothermal project returned an error and the operator pages (updated October 2026, bath under construction) do not mention geothermal, so the current status is unverified. This one is worth a follow-up with search. (2) TerraThermo 'Projekt THERMO' (12 MW hot dry rock power, Lower Saxony): no site or municipality named in the sources, last news December 2024. Caveats on the list: Bad Bevensen has no verified current exploration licence (Ilmenau I was granted to the city only until 31 January 2025); Oldenburg Mühlenhofsweg expires 31 January 2027; Hemslingen II is a lithium-driven licence without a heat project; several entries (Altencelle, Nordhorn, Bad Fallingbostel) rest solely on a licence grant in 2023 or 2024 with no later activity found.",
+  "mv": "Verification was limited: the shared web search budget for this run was already used up, so every search query failed. I could only open the URLs given in the list (all opened except the DISA energy FAQ, which I dropped from the Kaiserbäder sources) plus pages linked from them. Consequences: (1) no independent search for projects the list misses was possible, so \"missing\" is empty by necessity, not because none exist. Candidates worth a follow-up search are Stralsund (SWS licence 'Geothermielagerstätte Stralsund' to 30.09.2026), Greifswald ('Gryps'), Pasewalk, Wismar, Ludwigslust and a second Schwerin site; the BVG poster of February 2026 labels Stralsund, Greifswald, Ludwigslust, Wismar, Zinnowitz and Wolgast on its map but gives no status. (2) No check for news later than the listed sources was possible, most importantly whether drilling at Fleesensee (planned August 2025, planner lists 2026) has started, which would change its stage to In execution, and whether Parchim or Karlshagen have progressed or stalled. Result: 4 confirmed, 4 corrected (Neubrandenburg, Karlshagen, Fleesensee wording and updates only; no kind or stage changes), 1 rejected (Kaiserbäder, no dated progress since 2023). The BVEG licence table carries status December 2024, so the licence terms quoted are as listed then.",
+  "b-bb": "All 12 entries were checked against their listed source URLs, every one of which opened: 9 confirmed, 2 corrected (Marzahn: removed the unsupported 'Rhinstrasse'; Premnitz: the source gives 'April' without a year for the permit application), 1 rejected on scope (Adlershof aquifer heat store at about 350 to 400 m, charged from a wood-fired CHP, not tied to a geothermal well; a judgement call, the facts themselves are supported). Limitation: the web search budget for this run was already used up, so no searches were possible. That means (a) the search for missing projects could not be carried out and 'missing' is empty for that reason, not because nothing exists; candidates worth a follow-up search are Campus Berlin-Buch, further awards of Erdwaerme Berlin sub-areas, and Potsdam-Nord, Schwielowsee, Gransee, Oranienburg and Schoenefeld (all named on the March 2026 BVG map without data); (b) the latest status after mid-2026 could not be re-checked for Potsdam HKW Sued (drilling result), Neuruppin (commissioning), Prenzlau (plant construction start, and whether the 1994 borehole heat exchanger still runs), Premnitz and Adlershof (main storage wells). Weakly evidenced entries that the map owner may want to reconsider: Premnitz (application only, nothing newer than January 2025), Berlin-Kladow (licence only, no project details), Templin (single press source, study and council resolution), Prenzlau borehole heat exchanger (only a 2023 brochure).",
+  "he-sl-bw-rp-rest": "All listed source URLs were opened and checked. Result: 6 confirmed, 2 corrected (Biberach, Luftbrücke), 1 rejected (Jägersburg). The search for missing projects could NOT be done properly: the shared web search budget for this run was already used up, so every WebSearch call was refused. I only browsed the Tiefe Geothermie (Enerchange) news index back to end of July 2026; the one regional item found, Hofheim (Hessen, 20 Nov 2026), is a city examining options after the GeoProH model with no licence, site or drilling plan, so it does not qualify. For the same reason, the latest status of Schussental (after May 2025), Kaiserslautern (after Dec 2025) and the current validity of the Luftbrücke licence could not be re-checked beyond the listed sources. Candidates worth a follow-up search: Lampertheim I + II and Riedstadt (named on the BVG poster of March 2026), Bad Waldsee, Konstanz, Bad Urach, Lauersdell (Homburg). The BVG poster shows figures for Pfullendorf (1,530 m, 5.7 MW, 75 °C) that differ from the GTN figures used; the GTN values were kept as the primary source.",
+  "sn-st-th": "All 8 entries stand: 5 confirmed, 3 corrected (Erfurt, Sangerhausen, Vogtland), none rejected. The search for missing projects was limited, so the empty \"missing\" list is not proof that nothing is missing.\n\nLimits of this check:\n- Web search was unavailable (the run's search budget was already used up), so I could only open URLs from the list and pages linked from them.\n- For missing projects I read the tiefegeothermie.de news listing from 30.04.2026 to 02.12.2026. It shows only the Erfurt, Jena and Weimar items already on the list.\n- I also read the LAGB Saxony-Anhalt notices page and the BVEG 2025 licence tables. I could not check the Saxon Oberbergamt or TLUBN licence registers.\n- The Sangerhausen decision PDF is a scan with no readable text. That entry rests on the LAGB notice page and the BVEG table.\n- A direct download of the PDFs was blocked by the proxy; they were read through the fetch tool only.\n\nOpen candidates I could not substantiate:\n- Schneeberg / Silberberg: the only source remains the dpa report of 11.08.2023 (two wells up to 5,000 m, permit hoped for in 2023). It needs a follow-up with search.\n- Neptune Energy Milde A-E, B-E and C-E: the LAGB page lists transfers on 27.08.2025, and BVEG lists Milde A-E (924.40 km2) and C-E (648.80 km2), both to 20.11.2029. I did not open the decisions, so no work programme is known; they remain covered by the Jeetze-E entry.\n\nSmaller points:\n- Halle: the LAGB overview page reportedly shows validity to 31.01.2031, but the decision itself says 06.03.2031. The entry's \"five years\" follows the decision.\n- Vogtland: no source newer than August 2024 was found.\n- Zwickau: no source newer than August 2023 confirms it is still operating."
+ }
+}
