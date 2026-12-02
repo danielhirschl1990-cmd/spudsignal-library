@@ -19,9 +19,13 @@ import sys
 import tempfile
 from html.parser import HTMLParser
 
-PAGES = ["index.html", "tenders/index.html", "map/index.html",
+sys.dont_write_bytecode = True  # the repo root is published, keep it free of __pycache__
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import home_update  # noqa: E402
+
+PAGES = ["index.html", "library/index.html", "tenders/index.html", "map/index.html",
          "projects/index.html", "whats-new/index.html"]
-TABBED = ["index.html", "tenders/index.html", "map/index.html", "projects/index.html"]
+TABBED = ["index.html", "library/index.html", "tenders/index.html", "map/index.html", "projects/index.html"]
 
 # Must never be published (GitHub Pages serves the whole repo).
 FORBIDDEN_PATHS = [
@@ -152,26 +156,26 @@ class Check:
 
     # 4. counts on the pages match the data (derived, never fixed numbers)
     def counts(self):
-        if self.exists("index.html"):
-            s = self.read("index.html")
+        if self.exists("library/index.html"):
+            s = self.read("library/index.html")
             n = len(re.findall(r'class="libcard\b', s))
             if n == 0:
-                self.err("index.html: no Library entries (.libcard) found")
+                self.err("library/index.html: no Library entries (.libcard) found")
             heads = re.findall(r'<h2 class="ss-h2" id="lib-([^"]+)"', s)
             countries = len([h for h in heads if h != "europeeuwide"])
             m = re.search(r'id="ss-hcount">(\d+) entries<', s)
             if not m:
-                self.err("index.html: header count '<N> entries' not found")
+                self.err("library/index.html: header count '<N> entries' not found")
             elif int(m.group(1)) != n:
-                self.err(f"index.html: header says {m.group(1)} entries, page has {n}")
+                self.err(f"library/index.html: header says {m.group(1)} entries, page has {n}")
             for m in re.finditer(r"(\d+) primary sources from (\d+) countries", s):
                 if int(m.group(1)) != n:
-                    self.err(f"index.html: meta text says {m.group(1)} sources, page has {n}")
+                    self.err(f"library/index.html: meta text says {m.group(1)} sources, page has {n}")
                 if int(m.group(2)) != countries:
-                    self.err(f"index.html: meta text says {m.group(2)} countries, page has {countries}")
+                    self.err(f"library/index.html: meta text says {m.group(2)} countries, page has {countries}")
             m = re.search(r"(\d+) countries \+ EU", s)
             if m and int(m.group(1)) != countries:
-                self.err(f"index.html: header says {m.group(1)} countries, page has {countries}")
+                self.err(f"library/index.html: header says {m.group(1)} countries, page has {countries}")
 
         if self.exists("tenders/tenders.json") and self.exists("tenders/index.html"):
             tj = json.loads(self.read("tenders/tenders.json"))
@@ -300,9 +304,25 @@ class Check:
         if not self.exists("CNAME") or self.read("CNAME").strip() != "spudsignal.com":
             self.err("CNAME must be spudsignal.com")
 
+    # 8. the start page shows the latest issue and the current numbers
+    def home(self):
+        if not self.exists("index.html"):
+            return
+        s = self.read("index.html")
+        if 'name="google-site-verification"' not in s:
+            self.err("index.html: google-site-verification meta tag missing (Search Console needs it on the start page)")
+        try:
+            want = home_update.render(s, home_update.facts(self.root))
+        except (SystemExit, OSError, ValueError, KeyError) as e:
+            self.err(f"index.html: start page cannot be derived from the site data ({e})")
+            return
+        if want != s:
+            self.err("index.html: start page is out of date (latest issue or a card number); "
+                     "run python3 .github/scripts/home_update.py")
+
     def run(self):
         for step in (self.forbidden_paths, self.placeholders, self.pages,
-                     self.counts, self.map_data, self.links, self.data_files):
+                     self.counts, self.map_data, self.links, self.data_files, self.home):
             step()
         return self.errors
 
@@ -391,9 +411,11 @@ def selftest():
         ("stage changed on /projects/ only: must FAIL",
          lambda r: edit(r, "projects/index.html", lambda s: s.replace("</td><td>In execution</td>", "</td><td>In preparation</td>", 1)), True),
         ("one Library entry and one tender fewer, counts updated: must PASS",
-         lambda r: (edit(r, "index.html", drop_libcard), drop_tender(r)), False),
+         lambda r: (edit(r, "library/index.html", drop_libcard), drop_tender(r), home_update.main([r])), False),
+        ("one Library entry and one tender fewer, start page left behind: must FAIL",
+         lambda r: (edit(r, "library/index.html", drop_libcard), drop_tender(r)), True),
         ("one Library entry fewer, header count left unchanged: must FAIL",
-         lambda r: edit(r, "index.html", lambda s: re.sub(r'<div class="libcard.*?(?=<div class="libcard)', "", s, count=1, flags=re.S)), True),
+         lambda r: edit(r, "library/index.html", lambda s: re.sub(r'<div class="libcard.*?(?=<div class="libcard)', "", s, count=1, flags=re.S)), True),
         ("handoff/ folder added: must FAIL",
          lambda r: (os.makedirs(os.path.join(r, "handoff")), open(os.path.join(r, "handoff", "x.md"), "w").write("x")), True),
         ("'set at go-live' placeholder: must FAIL",
