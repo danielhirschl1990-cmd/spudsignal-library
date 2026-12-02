@@ -8,38 +8,38 @@ X-WR-TIMEZONE:Europe/Brussels
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
-TZID:Europe/Warsaw
+TZID:Europe/Bucharest
 BEGIN:DAYLIGHT
-TZOFFSETFROM:+0100
-TZOFFSETTO:+0200
-DTSTART:19700329T020000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0300
+DTSTART:19700329T030000
 RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
 END:DAYLIGHT
 BEGIN:STANDARD
-TZOFFSETFROM:+0200
-TZOFFSETTO:+0100
-DTSTART:19701025T030000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+DTSTART:19701025T040000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b23794cd7971dbe3@library.spudsignal.com
+UID:77ba882e50cc7ac4@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261122T164749Z
-LAST-MODIFIED:20261115T165821Z
-SUMMARY:[Check source] Deadline: SZP/243-277/2026 - Dostawa systemu do pom
- iaru rozkładu i zmian temperatury w odwiertach geotermalnych wraz z ukł
- adem do automatycznej kalibracji rozpr
-DTSTART;TZID=Europe/Warsaw:20261123T100000
-DTEND;TZID=Europe/Warsaw:20261123T103000
-DESCRIPTION:Source: TED 788685-2026. Published by source: 12 Nov 2026 · L
- ast checked by SpudSignal: 22 Nov 2026. Deadlines can change through corr
+DTSTAMP:20261202T071735Z
+LAST-MODIFIED:20261202T071735Z
+SUMMARY:[Check source] Deadline: PROIECTAREA si EXECUTIA LUCRARILOR pentru
+  obiectivul de investitii: CENTRALA TERMICA GEOTERMALA IN INCINTA OBIECTI
+ VULUI GRADINA TERMALA IOSIA
+DTSTART;TZID=Europe/Bucharest:20270122T150000
+DTEND;TZID=Europe/Bucharest:20270122T153000
+DESCRIPTION:Source: TED 821927-2026. Published by source: 26 Nov 2026 · L
+ ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
  \, subscribe to the feed: https://library.spudsignal.com/tenders/deadline
  s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti
- ce/-/detail/788685-2026. No guarantee of completeness or accuracy. As pub
- lished: 23 Nov 2026\, 10:00 CET.
-URL:https://ted.europa.eu/en/notice/-/detail/788685-2026
+ ce/-/detail/821927-2026. No guarantee of completeness or accuracy. As pub
+ lished: 22 Jan 2027\, 14:00 CET (notice: 15:00 UTC+02:00).
+URL:https://ted.europa.eu/en/notice/-/detail/821927-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -25,14 +25,14 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:d2bbd53b6c34045e@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261122T164749Z
+DTSTAMP:20261202T071735Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Deadline: Stadt Owen - Sanierung und Erweiterung Ra
  thaus Owen\, Gewerk: Erdwärmesondenfeld / Geothermie
 DTSTART;TZID=Europe/Berlin:20270111T120000
 DTEND;TZID=Europe/Berlin:20270111T123000
 DESCRIPTION:Source: TED 801899-2026. Published by source: 18 Nov 2026 · L
- ast checked by SpudSignal: 22 Nov 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
  \, subscribe to the feed: https://library.spudsignal.com/tenders/deadline
  s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti

@@ -25,7 +25,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:8718be26632e9180@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261122T164749Z
+DTSTAMP:20261202T071735Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Deadline: „Opakování - Realizace vrtů pro syst
  émy BTES2 a BTES3 projektu SYNERGYS a vrtů BTES3-U4H projektu USES4HEAT
@@ -33,7 +33,7 @@ SUMMARY:[Check source] Deadline: „Opakování - Realizace vrtů pro syst
 DTSTART;TZID=Europe/Prague:20261216T120000
 DTEND;TZID=Europe/Prague:20261216T123000
 DESCRIPTION:Source: TED 794245-2026. Published by source: 16 Nov 2026 · L
- ast checked by SpudSignal: 22 Nov 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
  \, subscribe to the feed: https://library.spudsignal.com/tenders/deadline
  s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti
