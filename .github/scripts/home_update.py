@@ -95,7 +95,9 @@ def blocks(f):
         return (f'<a class="hm-c{cls}" href="{href}">{t}<span class="t">{icon(key)} {name}</span>'
                 f'<span class="big">{big}</span><p>{text}</p><span class="go">{go}</span></a>')
 
-    cards = "\n".join([
+    # one blank line between cards: two pull requests that each change a different
+    # card (map numbers, tender numbers) then merge without a conflict
+    cards = "\n\n".join([
         card(" w first feat", "/map/", "map", "Map",
              f'{plural(f["map_projects"], "project", "projects")}, {plural(f["map_tenders"], "tender", "tenders")}',
              f'Every project and open tender on one map of Europe, across {plural(f["map_countries"], "country", "countries")}. Filter by what you supply.',
