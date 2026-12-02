@@ -237,3 +237,14 @@ main.ss-main:has(>article.pj)>.crumb{max-width:860px;margin-left:auto;margin-rig
 section.feed:not(.compact) .feedmini{display:flex!important;flex-direction:column;align-items:flex-start;gap:14px;margin:0 0 14px}
 section.feed:not(.compact) .feedmini .fh{display:block}
 section.feed:not(.compact) .fshort{margin-top:0}
+/* phone tab bar: Home first, so the start page is reachable, 2026-12-02 */
+@media(max-width:760px){
+ .appnav{display:flex}
+ .appnav .ab{display:flex;flex:1 1 0;min-width:0;min-height:56px;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--gb);font-size:11px;font-weight:400;border-top:3px solid transparent}
+ .appnav .ab img{width:22px;height:22px}
+ .appnav .ab b{font-size:0;font-weight:400}
+ .appnav .ab b::after{content:"Home";font-size:11px}
+ .appnav .ab[aria-current]{color:var(--orange);border-top-color:var(--orange)}
+ .appnav .al{flex:5 1 0;min-width:0}
+ .appnav .al a.tab{min-width:0}
+}
