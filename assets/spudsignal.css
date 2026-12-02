@@ -248,3 +248,7 @@ section.feed:not(.compact) .fshort{margin-top:0}
  .appnav .al{flex:5 1 0;min-width:0}
  .appnav .al a.tab{min-width:0}
 }
+/* library: country chips work as a filter together with the audience filter, 2026-12-02 */
+.ss-chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ss-chip.is-empty{opacity:.4;cursor:default}
+.ss-cnote{margin:0 0 4px}
