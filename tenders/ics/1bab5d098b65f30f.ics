@@ -25,13 +25,13 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:1bab5d098b65f30f@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261122T164749Z
+DTSTAMP:20261202T071735Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Deadline: Ganztagesgrundschule Mörsch - Geothermie
 DTSTART;TZID=Europe/Berlin:20261221T090000
 DTEND;TZID=Europe/Berlin:20261221T093000
 DESCRIPTION:Source: TED 809843-2026. Published by source: 20 Nov 2026 · L
- ast checked by SpudSignal: 22 Nov 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
  \, subscribe to the feed: https://library.spudsignal.com/tenders/deadline
  s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti

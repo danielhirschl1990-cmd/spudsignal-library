@@ -24,21 +24,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:71a5f9ee90af9d4f@library.spudsignal.com
-SEQUENCE:0
-DTSTAMP:20261122T164749Z
-LAST-MODIFIED:20261108T202117Z
+SEQUENCE:1
+DTSTAMP:20261202T071735Z
+LAST-MODIFIED:20261202T071735Z
 SUMMARY:[Check source] Deadline: Távhőszolgáltatási rendszer kialakít
  ása Kabán
-DTSTART;TZID=Europe/Budapest:20261124T110000
-DTEND;TZID=Europe/Budapest:20261124T113000
-DESCRIPTION:Source: TED 763136-2026. Published by source: 03 Nov 2026 · L
- ast checked by SpudSignal: 22 Nov 2026. Deadlines can change through corr
- igenda. This calendar entry does NOT update itself. For automatic updates
- \, subscribe to the feed: https://library.spudsignal.com/tenders/deadline
- s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti
- ce/-/detail/763136-2026. No guarantee of completeness or accuracy. As pub
- lished: 24 Nov 2026\, 11:00 CET.
-URL:https://ted.europa.eu/en/notice/-/detail/763136-2026
+DTSTART;TZID=Europe/Budapest:20261221T110000
+DTEND;TZID=Europe/Budapest:20261221T113000
+DESCRIPTION:Source: TED 816807-2026 (orig. 763136-2026). Published by sour
+ ce: 24 Nov 2026 · Last checked by SpudSignal: 02 Dec 2026. Deadlines can
+  change through corrigenda. This calendar entry does NOT update itself. F
+ or automatic updates\, subscribe to the feed: https://library.spudsignal.
+ com/tenders/deadlines.ics. Only the original notice is binding: https://t
+ ed.europa.eu/en/notice/-/detail/816807-2026. No guarantee of completeness
+  or accuracy. As published: 21 Dec 2026\, 11:00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/816807-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
