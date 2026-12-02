@@ -137,7 +137,7 @@ footer.ss-foot .ss-links a{min-width:44px;justify-content:center}
 }
 
 /* start page, 2026-12-02 */
-.hm-hero{background:var(--navy);color:#fff;border-bottom:4px solid var(--orange);border-radius:0 0 var(--radius) var(--radius);padding:34px 36px 36px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;margin:0 0 22px}
+.hm-hero{background:var(--navy);color:#fff;border-bottom:4px solid var(--orange);border-radius:var(--radius);padding:34px 36px 36px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;margin:20px 0 22px}
 .hm-hero .k{margin:0 0 10px;color:var(--orange);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .hm-hero h1{margin:0 0 12px;font-size:38px;line-height:1.12;color:#fff}
 .hm-hero p.l{margin:0 0 22px;font-size:18px;line-height:1.5;color:var(--gb);max-width:34em}
