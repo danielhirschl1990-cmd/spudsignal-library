@@ -251,7 +251,7 @@ ${body}
 </head><body style="margin:0;background:#fff;color:#1B2B38;font:16px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif">
 <main style="max-width:640px;margin:0 auto;padding:16px">
 <p><strong>Template excerpt only.</strong> The Beehiiv newsletter was not edited. Words stay readable if the images are blocked. Do not shorten the names.</p>
-<p>Image addresses in this file are root-relative (<code>/symbols/…</code>). They work on this Library site. They are not portable in Beehiiv. When a label is inserted there, replace each <code>src</code> and <code>srcset</code> with the absolute public URL of the same file, such as <code>https://library.spudsignal.com/symbols/aud-drilling.png</code> and its <code>@2x</code> file, after that file is on the public site. This excerpt is not ready to paste into Beehiiv.</p>
+<p>Image addresses in this file are root-relative (<code>/symbols/…</code>). They work on this Library site. They are not portable in Beehiiv. When a label is inserted there, replace each <code>src</code> and <code>srcset</code> with the absolute public URL of the same file, such as <code>https://spudsignal.com/symbols/aud-drilling.png</code> and its <code>@2x</code> file, after that file is on the public site. This excerpt is not ready to paste into Beehiiv.</p>
 <h1 style="font-size:22px;color:#0F2A3D">Audience legend</h1>
 <img class="audlegendimg" src="/symbols/legend.png" srcset="/symbols/legend.png 1x, /symbols/legend@2x.png 2x" width="594" height="59" alt="">
 <ul class="newsletter-legend">${legend}</ul>

@@ -83,7 +83,7 @@ The map uses the same assignment record and joins a pin only when the source URL
 
 The “For:” line in `audience/newsletter-item.html` uses the same labels as the Library. The words stay if images are blocked. The Library uses the original SVG files `symbols/aud-drilling.svg`, `symbols/aud-equipment.svg`, `symbols/aud-engineering.svg` and `symbols/aud-owners.svg`.
 
-The template’s image addresses are root-relative (`/symbols/…`). They are for this site. They are not ready to paste into Beehiiv. At insertion, replace each `src` and `srcset` with the absolute public URL of that file, for example `https://library.spudsignal.com/symbols/aud-drilling.png` and `https://library.spudsignal.com/symbols/aud-drilling@2x.png`, once the file is on the public site. The Beehiiv newsletter has not been edited.
+The template’s image addresses are root-relative (`/symbols/…`). They are for this site. They are not ready to paste into Beehiiv. At insertion, replace each `src` and `srcset` with the absolute public URL of that file, for example `https://spudsignal.com/symbols/aud-drilling.png` and `https://spudsignal.com/symbols/aud-drilling@2x.png`, once the file is on the public site. The Beehiiv newsletter has not been edited.
 
 Do not start a segmented mailing from these tags. Do not present a pending label as a finished newsletter tag.
 

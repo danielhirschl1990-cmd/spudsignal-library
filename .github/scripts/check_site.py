@@ -297,8 +297,8 @@ class Check:
                 s = self.read(rel)
                 if not (s.lstrip().startswith("BEGIN:VCALENDAR") and "END:VCALENDAR" in s):
                     self.err(f"{rel}: not a valid calendar file")
-        if not self.exists("CNAME") or self.read("CNAME").strip() != "library.spudsignal.com":
-            self.err("CNAME must be library.spudsignal.com")
+        if not self.exists("CNAME") or self.read("CNAME").strip() != "spudsignal.com":
+            self.err("CNAME must be spudsignal.com")
 
     def run(self):
         for step in (self.forbidden_paths, self.placeholders, self.pages,
