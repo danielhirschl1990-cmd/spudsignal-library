@@ -10,6 +10,7 @@ Every number is derived from the files in this repo, nothing is typed by hand:
   Projects       folders under projects/
   Issues         folders under issues/
   Library        library/index.html (.libcard entries, country headings)
+  Reader answers answers/index.html (first Field Note section: question, answers)
 
 Usage:
   python3 .github/scripts/home_update.py [site_dir]          rewrite index.html
@@ -29,6 +30,7 @@ ICON = {
     "projects": '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10"/><path d="M7 13h10"/><path d="M7 17h6"/>',
     "issues": '<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/>',
     "library": '<path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M8 7h7"/><path d="M8 11h7"/>',
+    "answers": '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/>',
 }
 
 
@@ -78,6 +80,13 @@ def facts(root):
     f["sources"] = len(re.findall(r'class="libcard\b', lib))
     heads = re.findall(r'<h2 class="ss-h2" id="lib-([^"]+)"', lib)
     f["source_countries"] = len([h for h in heads if h != "europeeuwide"])
+
+    ans = read("answers/index.html")
+    m = re.search(r'<section id="field-note-(\d+)"><h2>Field Note #\1: (.*?)</h2>(.*?)</section>', ans, re.S)
+    if not m:
+        raise SystemExit("home_update: cannot read the current question from answers/index.html")
+    f["note_n"], f["note_q"] = int(m.group(1)), html.unescape(m.group(2))
+    f["note_answers"] = len(re.findall(r'<div class="card"', m.group(3)))
     return f
 
 
@@ -98,11 +107,11 @@ def blocks(f):
     # one blank line between cards: two pull requests that each change a different
     # card (map numbers, tender numbers) then merge without a conflict
     cards = "\n\n".join([
-        card(" w first feat", "/map/", "map", "Map",
+        card(" feat", "/map/", "map", "Map",
              f'{plural(f["map_projects"], "project", "projects")}, {plural(f["map_tenders"], "tender", "tenders")}',
              f'Every project and open tender on one map of Europe, across {plural(f["map_countries"], "country", "countries")}. Filter by what you supply.',
              "Open the map", "Start here"),
-        card(" w", "/tenders/", "tenders", "Tenders",
+        card("", "/tenders/", "tenders", "Tenders",
              f'<span id="hm-tn">{plural(f["tenders"], "tender and call", "tenders and calls")}</span>',
              f'Tenders and funding calls in {plural(f["tender_countries"], "country", "countries")}, sorted by deadline, each linked to the original notice.<span id="hm-next"></span>',
              "See all deadlines", "Updated weekly"),
@@ -118,6 +127,12 @@ def blocks(f):
              plural(f["sources"], "source", "sources"),
              f'Primary sources from {plural(f["source_countries"], "country", "countries")} and the EU: registers, portals and funding programmes.',
              "Open the library"),
+        card(" ask", f'/answers/#field-note-{f["note_n"]}', "answers", "Reader answers",
+             e(f["note_q"]),
+             f'The question from Field Note #{f["note_n"]}. '
+             + (f'{plural(f["note_answers"], "answer", "answers")} so far, published with name and role.'
+                if f["note_answers"] else "Be the first to answer. Answers are published only with consent, with name and role."),
+             "Read and answer", "This week\u2019s question"),
     ])
     return {"latest": latest, "cta": cta, "cards": cards}
 
