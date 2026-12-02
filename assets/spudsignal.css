@@ -114,3 +114,24 @@ footer.ss-foot .ss-links a{min-width:44px;justify-content:center}
 .ss-hbtn::after{content:"";position:absolute;left:-10px;right:-10px;top:-14px;bottom:-14px}
 .ss-head .s{line-height:1.6}
 @media(max-width:700px){.ss-side .audhelp.ss-info{display:none}}
+/* nav: Issues tab and Subscribe button, 2026-12-02 */
+.appnav .sub{display:none}
+@media(min-width:761px){
+ .appnav .sub{display:inline-flex;align-items:center;min-height:36px;margin-left:10px;padding:0 16px;border-radius:999px;background:var(--orange);color:var(--navy);font-size:14px;font-weight:700;white-space:nowrap}
+ .appnav .sub:hover{filter:brightness(1.08)}
+}
+@media(min-width:761px) and (max-width:1180px){
+ .appnav .al a.tab{padding:0 12px}
+ .appnav .wn>span:first-child{display:none}
+}
+@media(min-width:761px) and (max-width:980px){
+ .appnav .wn{display:none}
+ .appnav .sub{margin-left:auto}
+ .appnav{padding:0 12px}
+ .appnav .al a.tab{padding:0 7px;gap:5px;font-size:14px}
+ .appnav .ab{padding-right:10px;margin-right:2px;gap:8px;font-size:16px}
+ .appnav .sub{padding:0 12px}
+}
+@media(max-width:760px){
+ .appnav .al a.tab{font-size:11px}
+}
