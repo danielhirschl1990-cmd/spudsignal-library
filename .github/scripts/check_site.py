@@ -312,13 +312,14 @@ class Check:
         if 'name="google-site-verification"' not in s:
             self.err("index.html: google-site-verification meta tag missing (Search Console needs it on the start page)")
         try:
-            want = home_update.render(s, home_update.facts(self.root))
+            pages = home_update.stale(self.root)
         except (SystemExit, OSError, ValueError, KeyError) as e:
-            self.err(f"index.html: start page cannot be derived from the site data ({e})")
+            self.err(f"index.html: start page and page heads cannot be derived from the site data ({e})")
             return
-        if want != s:
-            self.err("index.html: start page is out of date (latest issue or a card number); "
-                     "run python3 .github/scripts/home_update.py")
+        for rel, (old, new) in pages.items():
+            if new != old:
+                what = "latest issue or a card number" if rel == "index.html" else "the number in the page head"
+                self.err(f"{rel}: out of date ({what}); run python3 .github/scripts/home_update.py")
 
     def run(self):
         for step in (self.forbidden_paths, self.placeholders, self.pages,

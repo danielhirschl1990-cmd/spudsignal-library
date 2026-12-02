@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Keeps the start page (index.html) in step with the rest of the site.
+"""Keeps the start page (index.html) and the big numbers in the page heads
+in step with the rest of the site.
 
 The start page shows the latest issue and one card per section with a number.
 Every number is derived from the files in this repo, nothing is typed by hand:
@@ -12,9 +13,14 @@ Every number is derived from the files in this repo, nothing is typed by hand:
   Library        library/index.html (.libcard entries, country headings)
   Reader answers answers/index.html (first Field Note section: question, answers)
 
+The section pages show the same number in their head, between the comments
+<!--st:KEY--> and <!--/st:KEY-->: library (sources), tenders (tenders),
+projects (projects) and issues (issues). A generator only has to emit the
+markers, this script fills in the number.
+
 Usage:
-  python3 .github/scripts/home_update.py [site_dir]          rewrite index.html
-  python3 .github/scripts/home_update.py --check [site_dir]  exit 1 if it is out of date
+  python3 .github/scripts/home_update.py [site_dir]          rewrite the pages
+  python3 .github/scripts/home_update.py --check [site_dir]  exit 1 if one is out of date
 
 Run it after any routine that changes one of the files above, before committing.
 """
@@ -156,25 +162,54 @@ def render(page, f):
     return page
 
 
+# page -> (marker key, key in facts())
+STATS = {
+    "library/index.html": ("sources", "sources"),
+    "tenders/index.html": ("tenders", "tenders"),
+    "projects/index.html": ("projects", "projects"),
+    "issues/index.html": ("issues", "issues"),
+}
+
+
+def render_stat(page, key, n, rel="page"):
+    rx = re.compile(rf"(<!--st:{key}-->).*?(<!--/st:{key}-->)", re.S)
+    if len(rx.findall(page)) != 1:
+        raise SystemExit(f"home_update: {rel} must contain exactly one <!--st:{key}--> number in its head")
+    return rx.sub(lambda m: f"{m.group(1)}{n}{m.group(2)}", page)
+
+
+def stale(root):
+    """Returns {relative path: (old text, new text)} for every page this script keeps."""
+    f = facts(root)
+    out = {}
+
+    def read(rel):
+        with open(os.path.join(root, rel), encoding="utf-8") as fh:
+            return fh.read()
+
+    old = read("index.html")
+    out["index.html"] = (old, render(old, f))
+    for rel, (key, fact) in STATS.items():
+        old = read(rel)
+        out[rel] = (old, render_stat(old, key, f[fact], rel))
+    return out
+
+
 def main(argv):
     check = "--check" in argv
     args = [a for a in argv if not a.startswith("--")]
     root = args[0] if args else "."
-    path = os.path.join(root, "index.html")
-    with open(path, encoding="utf-8") as fh:
-        old = fh.read()
-    new = render(old, facts(root))
+    changed = [(rel, new) for rel, (old, new) in stale(root).items() if new != old]
     if check:
-        if new != old:
-            print("index.html: start page is out of date; run python3 .github/scripts/home_update.py")
-            return 1
-        return 0
-    if new != old:
-        with open(path, "w", encoding="utf-8") as fh:
+        for rel, _ in changed:
+            print(f"{rel}: out of date; run python3 .github/scripts/home_update.py")
+        return 1 if changed else 0
+    for rel, new in changed:
+        with open(os.path.join(root, rel), "w", encoding="utf-8") as fh:
             fh.write(new)
-        print("index.html updated")
-    else:
-        print("index.html already up to date")
+        print(f"{rel} updated")
+    if not changed:
+        print("start page and page heads already up to date")
     return 0
 
 
