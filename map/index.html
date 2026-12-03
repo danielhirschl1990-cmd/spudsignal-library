@@ -204,8 +204,9 @@ function licBlock(x){let h=`<b class="hd">${esc(x.name)}</b><div class="st">${es
  if(x.note)h+=`<div class="sl">${esc(x.note)}</div>`;
  h+=`<div class="src">Source: <a href="${esc(x.source_url)}" target="_blank" rel="noopener">${esc(x.source_name)}</a></div><div class="ln">${esc(x.state)}. Marker at the approximate centre of the named place. The licence area itself is not drawn.</div>`;return h}
 const licLayer=window.SSLIC=window.L.layerGroup().addTo(m);
-function drawLic(){licLayer.clearLayers();if(!on.licence||!sel.has('DE')||!window.SpudAudience.audienceMatch([],audSel))return 0;
- LIC.forEach(x=>{window.L.marker([x.lat,x.lon],{sstype:'licence',zIndexOffset:-600,icon:window.L.divIcon({html:licS(20),className:'',iconSize:[20,20],iconAnchor:[10,10],popupAnchor:[0,-8]})}).bindPopup('<div class="pp">'+licBlock(x)+'</div>',{maxWidth:300}).addTo(licLayer)});return LIC.length}
+function drawLic(){licLayer.clearLayers();if(!on.licence||!sel.has('DE')||!window.SpudAudience.audienceMatch([],audSel))return 0;const z=licZ=m.getZoom()<7?14:20;
+ LIC.forEach(x=>{window.L.marker([x.lat,x.lon],{sstype:'licence',zIndexOffset:-600,icon:window.L.divIcon({html:licS(z),className:'',iconSize:[z,z],iconAnchor:[z/2,z/2],popupAnchor:[0,-z/2+2]})}).bindPopup('<div class="pp">'+licBlock(x)+'</div>',{maxWidth:300,autoPanPaddingTopLeft:[10,innerWidth<=760?76:10]}).addTo(licLayer)});return LIC.length}
+let licZ=0;m.on('zoomend',()=>{const z=m.getZoom()<7?14:20;if(on.licence&&z!==licZ&&!m._popup)drawLic()});
 function drawTest(){let k=0;const audOk=window.SpudAudience.audienceMatch([],audSel);if(!audOk||!sel.has('DE'))return 0;
  const badges={};TL.operating.forEach(o=>{if(o.pipeline_at_site)(badges[o.pipeline_at_site]=badges[o.pipeline_at_site]||[]).push(o)});
  if(on.active)TL.active.forEach(p=>{const bo=on.operating?(badges[p.id]||[]):[];let pop=`<div class="pp">${tblock(p)}`;bo.forEach(o=>pop+=`<hr>${tblock(o)}`);pop+='</div>';
