@@ -91,7 +91,7 @@ nav.tabs a:focus-visible{outline-offset:-4px}
 .pp .ln{margin-top:4px;font-size:12px;color:#4a6072}
 details.more{margin-top:4px;font-size:12px} details.more summary{cursor:pointer;color:var(--navy);font-weight:bold;list-style:revert}
 details.more ul{margin:3px 0 0;padding-left:16px} details.more li{margin:1px 0} details.more a{color:var(--navy);font-weight:normal;overflow-wrap:anywhere}
-.pp .sl{margin:4px 0}.pp .src a{color:var(--navy);font-weight:bold}.pp hr{border:0;border-top:1px solid #C8D2DC;margin:8px 0}
+.pp .sl{margin:4px 0}.pp .pbtn{margin:8px 0 4px}.pp .pbtn a{display:inline-block;background:var(--navy);color:#fff;border-radius:8px;padding:7px 12px;text-decoration:none;min-height:20px}.pp .pbtn a b{display:inline;margin:0}.pp .pbtn a:hover,.pp .pbtn a:focus-visible{background:#1d4763}.pp .src a{color:var(--navy);font-weight:bold}.pp hr{border:0;border-top:1px solid #C8D2DC;margin:8px 0}
 .sscta{display:flex;align-items:center;gap:10px;color:#0F2A3D;font-family:"DejaVu Sans",Verdana,sans-serif}
 .sscta .ctab{flex:none;background:#E97828;color:#fff!important;font-weight:bold;text-decoration:none;border-radius:14px;padding:4px 11px;font-size:12px;line-height:1.3;white-space:nowrap}
 .sscta .ctab:hover,.sscta .ctab:focus-visible{background:#0F2A3D}
@@ -192,7 +192,7 @@ function tblock(p){let h=`<b class="hd">${esc(p.name)}</b><div class="st">${esc(
  if(p.paused_chip)h+=`<div><span class="chip paused">${esc(p.paused_chip)}</span></div>`;
  if(p.status_line)h+=`<div class="sl">${esc(p.status_line)}</div>`;
  if(p.source_url)h+=`<div class="src">Source: <a href="${esc(p.source_url)}" target="_blank" rel="noopener">${esc(p.source_name||p.source_url)}</a></div>`;
- if(p.page)h+=`<div class="src"><a href="${esc(p.page)}"><b>Project page</b></a></div>`;h+=moreSrc(p);if(p.location_note)h+=`<div class="ln">${esc(p.location_note)}</div>`;return h}
+ if(p.page)h+=`<div class="pbtn"><a href="${esc(p.page)}"><b>Project page</b> <span aria-hidden="true">→</span></a></div>`;h+=moreSrc(p);if(p.location_note)h+=`<div class="ln">${esc(p.location_note)}</div>`;return h}
 const MONS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 function licDate(v){const a=String(v).split('-');return (a[2]?(+a[2])+' ':'')+MONS[(+a[1])-1]+' '+a[0]}
 function licEnd(v){const a=String(v).split('-').map(Number);return a[2]?new Date(a[0],a[1]-1,a[2],23,59,59):new Date(a[0],a[1],0,23,59,59)}
@@ -203,10 +203,11 @@ function licBlock(x){let h=`<b class="hd">${esc(x.name)}</b><div class="st">${es
  const v=x.granted&&x.expires?`Valid: ${licDate(x.granted)} to ${licDate(x.expires)}`:x.expires?`Valid until ${licDate(x.expires)}`:x.granted?`Granted ${licDate(x.granted)}`:'';if(v)h+=`<div class="sl">${v}</div>`;
  if(x.note)h+=`<div class="sl">${esc(x.note)}</div>`;
  h+=`<div class="src">Source: <a href="${esc(x.source_url)}" target="_blank" rel="noopener">${esc(x.source_name)}</a></div><div class="ln">${esc(x.state)}. Marker at the approximate centre of the named place. The licence area itself is not drawn.</div>`;return h}
-const licLayer=window.SSLIC=window.L.layerGroup().addTo(m);
-function drawLic(){licLayer.clearLayers();if(!on.licence||!sel.has('DE')||!window.SpudAudience.audienceMatch([],audSel))return 0;const z=licZ=m.getZoom()<7?14:20;
- LIC.forEach(x=>{window.L.marker([x.lat,x.lon],{sstype:'licence',zIndexOffset:-600,icon:window.L.divIcon({html:licS(z),className:'',iconSize:[z,z],iconAnchor:[z/2,z/2],popupAnchor:[0,-z/2+2]})}).bindPopup('<div class="pp">'+licBlock(x)+'</div>',{maxWidth:300,autoPanPaddingTopLeft:[10,innerWidth<=760?112:10]}).addTo(licLayer)});return LIC.length}
-let licZ=0;m.on('zoomend',()=>{const z=m.getZoom()<7?14:20;if(on.licence&&z!==licZ&&!m._popup)drawLic()});
+function licClusterIcon(c){const n=c.getChildCount(),s=n<5?30:n<10?34:38;return window.L.divIcon({html:`<svg width="${s}" height="${s}"><rect x="2" y="2" width="${s-4}" height="${s-4}" rx="6" fill="#fff"/><rect x="2" y="2" width="${s-4}" height="${s-4}" rx="6" fill="#F2C230" fill-opacity=".8" stroke="#0F2A3D" stroke-width="2" stroke-dasharray="4 2.6"/><text x="50%" y="50%" dy=".35em" text-anchor="middle" font-size="13" font-weight="bold" fill="#0F2A3D" font-family="DejaVu Sans,sans-serif">${n}</text></svg>`,className:'',iconSize:[s,s]})}
+const licLayer=window.SSLIC=window.L.markerClusterGroup({maxClusterRadius:38,spiderfyOnMaxZoom:true,showCoverageOnHover:false,iconCreateFunction:licClusterIcon}).addTo(m);
+function drawLic(){licLayer.clearLayers();if(!on.licence||!sel.has('DE')||!window.SpudAudience.audienceMatch([],audSel))return 0;const z=20;
+ LIC.forEach(x=>{window.L.marker([x.lat,x.lon],{sstype:'licence',icon:window.L.divIcon({html:licS(z),className:'',iconSize:[z,z],iconAnchor:[z/2,z/2],popupAnchor:[0,-z/2+2]})}).bindPopup('<div class="pp">'+licBlock(x)+'</div>',{maxWidth:300,autoPanPaddingTopLeft:[10,innerWidth<=760?112:10]}).addTo(licLayer)});return LIC.length}
+
 function drawTest(){let k=0;const audOk=window.SpudAudience.audienceMatch([],audSel);if(!audOk||!sel.has('DE'))return 0;
  const badges={};TL.operating.forEach(o=>{if(o.pipeline_at_site)(badges[o.pipeline_at_site]=badges[o.pipeline_at_site]||[]).push(o)});
  if(on.active)TL.active.forEach(p=>{const bo=on.operating?(badges[p.id]||[]):[];let pop=`<div class="pp">${tblock(p)}`;bo.forEach(o=>pop+=`<hr>${tblock(o)}`);pop+='</div>';
