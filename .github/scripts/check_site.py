@@ -265,6 +265,17 @@ class Check:
                 json.JSONDecoder().raw_decode(raw.split("=", 1)[1].strip())
             except (ValueError, IndexError) as e:
                 self.err(f"map/data.js: cannot parse ({e})")
+        if self.exists("map/licences.js"):
+            raw = self.read("map/licences.js")
+            try:
+                rows, _ = json.JSONDecoder().raw_decode(raw.split("=", 1)[1].strip())
+            except (ValueError, IndexError) as e:
+                self.err(f"map/licences.js: cannot parse ({e})")
+            else:
+                for r in rows:
+                    for k in ("id", "name", "holder", "source_name", "source_url", "lat", "lon"):
+                        if r.get(k) in (None, ""):
+                            self.err(f"map/licences.js: {r.get('id') or r.get('name')}: missing {k}")
 
     # 6. internal links and assets point to files that exist
     def links(self):
