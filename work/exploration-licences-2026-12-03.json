@@ -1,0 +1,552 @@
+{
+ "stand": "2026-12-03",
+ "zweck": "Arbeitsdatei für die Ebene Exploration licences (Stufe 3). Keine Projekte, keine Pins. Koordinaten = grobe Ortsmitte (OSM/Nominatim), approx; Felder nicht als Fläche geprüft.",
+ "quelle": "Stufe-2-Nachrecherche (Workflow, Recherche plus unabhängige Prüfung). Ergänzend: die licence_only-Einträge der Cloud-Liste work/germany-candidates-2026-12-03.json.",
+ "items": [
+  {
+   "name": "Lampertheim (and Lampertheim II)",
+   "holder": "Vulcan Energie Ressourcen GmbH",
+   "state": "Hessen",
+   "granted": null,
+   "expires": "2027-07",
+   "primary_source": {
+    "url": "https://www.finanzwire.com/press-release/vulcan-energy-resources-limited-etr-quarterly-activities-report-for-the-period-ending-30-september-2026-L8CSlzW5DtN",
+    "publisher": "Vulcan Energy Resources (quarterly report, operator filing)",
+    "date": "2026-10-30"
+   },
+   "lat": 49.6239449,
+   "lon": 8.4093474,
+   "approx": true,
+   "coord_basis": "OSM/Nominatim municipality centre of Lampertheim (licence area, not a site)",
+   "note": "Exploration licences of 108 km2 and 2 km2, extended to 7.2027. No field work reported."
+  },
+  {
+   "name": "Ried",
+   "holder": "Vulcan Energie Ressourcen GmbH",
+   "state": "Hessen",
+   "granted": null,
+   "expires": "2027-07",
+   "primary_source": {
+    "url": "https://www.finanzwire.com/press-release/vulcan-energy-resources-limited-etr-quarterly-activities-report-for-the-period-ending-30-september-2026-L8CSlzW5DtN",
+    "publisher": "Vulcan Energy Resources (quarterly report)",
+    "date": "2026-10-30"
+   },
+   "lat": 49.8425212,
+   "lon": 8.4829447,
+   "approx": true,
+   "coord_basis": "OSM/Nominatim centre of Riedstadt as an approximate locator for the licence area (Riedstadt not confirmed as licence centre)",
+   "note": "Exploration licence of 290 km2, extended to 7.2027. No new field work reported."
+  },
+  {
+   "name": "Luftbrücke",
+   "holder": "Vulcan Energie Ressourcen GmbH",
+   "state": "Hessen",
+   "granted": null,
+   "expires": "2028-03",
+   "primary_source": {
+    "url": "https://www.finanzwire.com/press-release/vulcan-energy-resources-limited-etr-quarterly-activities-report-for-the-period-ending-30-september-2026-L8CSlzW5DtN",
+    "publisher": "Vulcan Energy Resources (quarterly report)",
+    "date": "2026-10-30"
+   },
+   "lat": 49.9923836,
+   "lon": 8.5622468,
+   "approx": true,
+   "coord_basis": "OSM/Nominatim centre of Mörfelden-Walldorf as a rough locator. The licence position is inferred from its name and is not verified.",
+   "note": "Exploration licence of 207 km2, now valid to 3.2028. No field work reported."
+  },
+  {
+   "name": "Halle Geothermie (EVH / Stadtwerke Halle)",
+   "holder": "EVH GmbH (100% Stadtwerke Halle)",
+   "state": "Sachsen-Anhalt",
+   "granted": null,
+   "expires": "2031-03-06",
+   "primary_source": {
+    "url": "https://lagb.sachsen-anhalt.de/fileadmin/Bibliothek/LaGB/_Bergbau/Bekanntmachungen_und_Auslegungen/Bekanntmachungen_nach_Landkreisen/Halle/202603_ErlaubnisHalleErdw%C3%A4rme.pdf",
+    "publisher": "LAGB Sachsen-Anhalt",
+    "date": "2026-03-06"
+   },
+   "lat": 51.4825,
+   "lon": 11.9697,
+   "approx": true,
+   "coord_basis": "Halle (Saale) city centre (approximate, OSM). The field covers about 360 km², no site has been named.",
+   "note": "Halle utility holds an exploration licence since March 2026; seismic and drilling only planned"
+  },
+  {
+   "name": "Zittau (Stadtwerke Zittau)",
+   "holder": "Stadtwerke Zittau GmbH",
+   "state": "Sachsen",
+   "granted": "2025-05-08",
+   "expires": null,
+   "primary_source": {
+    "url": "https://geothermie.stadtwerke-zittau.de/",
+    "publisher": "Stadtwerke Zittau",
+    "date": "2026-06-25"
+   },
+   "lat": 50.8964,
+   "lon": 14.8073,
+   "approx": true,
+   "coord_basis": "Zittau town centre (approximate, OSM). The field covers about 45 km², no site has been named.",
+   "note": "Zittau utility explores a heat anomaly under licence; seismic not yet started"
+  },
+  {
+   "name": "Altmark Milde A-E / B-E / C-E (Neptune Energy, geothermal plus lithium)",
+   "holder": "Neptune Energy Innovations GmbH",
+   "state": "Sachsen-Anhalt",
+   "granted": null,
+   "expires": "2029-12-31",
+   "primary_source": {
+    "url": "https://lagb.sachsen-anhalt.de/fileadmin/Bibliothek/LaGB/_Bergbau/Bekanntmachungen_und_Auslegungen/Bekanntmachungen_nach_Landkreisen/Altmarkkreis/20250827_%C3%9CbertragungMilde-B-E.pdf",
+    "publisher": "LAGB Sachsen-Anhalt",
+    "date": "2025-08-27"
+   },
+   "lat": 52.6528,
+   "lon": 11.3847,
+   "approx": true,
+   "coord_basis": "Kalbe (Milde) town centre (approximate, OSM), used as a proxy for the Milde fields",
+   "note": "Neptune holds geothermal exploration licences in the Altmark next to its lithium fields"
+  },
+  {
+   "name": "Erdwaerme Berlin, remaining six sub-areas (Teilaufsuchungsgebiete 1-1, 1-2, 2-1, 2-2, 3, 4, 5 minus the BEW one)",
+   "holder": "Land Berlin (SenMVKU) as licence holder; concessionaires not yet named",
+   "state": "Berlin",
+   "granted": null,
+   "expires": null,
+   "primary_source": {
+    "url": "https://ted.europa.eu/de/notice/-/detail/812224-2025",
+    "publisher": "TED (Land Berlin, SenMVKU)",
+    "date": "2025-12-08"
+   },
+   "lat": null,
+   "lon": null,
+   "approx": true,
+   "coord_basis": "",
+   "note": "Seven sub areas offered via TED in Dec 2025. Only one award so far (BEW). Bidders and drill sites for the other six are not public."
+  },
+  {
+   "name": "Kleefeld II (Eavor)",
+   "holder": "Eavor GmbH",
+   "state": "Niedersachsen",
+   "granted": null,
+   "expires": "2029-06-30",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-in-der-region-hannover-lbeg-teilt-erlaubnisfeld-kleefeld-ii-zu-252853.html",
+    "publisher": "LBEG",
+    "date": "2026-08-03"
+   },
+   "lat": 52.4431,
+   "lon": 9.739,
+   "approx": true,
+   "coord_basis": "Langenhagen municipality centre (Nominatim); field runs Langenhagen to Misburg, true centroid lies further east",
+   "note": "Exploration licence for Eavor, merged from Buchholz and Kleefeld I, valid until 30 Jun 2029"
+  },
+  {
+   "name": "Wolfsburger Revier",
+   "holder": "Stadtwerke Wolfsburg AG",
+   "state": "Niedersachsen",
+   "granted": "2025-02-01",
+   "expires": "2030-01-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/stadtwerke-wolfsburg-ag-bekommt-wolfsburger-revier-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-238493.html",
+    "publisher": "LBEG",
+    "date": "2025-01-08"
+   },
+   "lat": 52.4205,
+   "lon": 10.7861,
+   "approx": true,
+   "coord_basis": "Wolfsburg city centre (Nominatim)",
+   "note": "Exploration licence for Stadtwerke Wolfsburg, 1 Feb 2025 to 31 Jan 2030"
+  },
+  {
+   "name": "Burgwedel (re-grant)",
+   "holder": "Norddeutsche Erdwaerme Gewinnungsgesellschaft mbH (NDEWG)",
+   "state": "Niedersachsen",
+   "granted": "2025-03-01",
+   "expires": "2028-02-28",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-vergibt-erlaubnis-zur-aufsuchung-von-erdwarme-ndewg-bekommt-feld-burgwedel-neu-zugeteilt-239744.html",
+    "publisher": "LBEG",
+    "date": "2025-02-21"
+   },
+   "lat": 52.5,
+   "lon": 9.8667,
+   "approx": true,
+   "coord_basis": "Burgwedel municipality centre (Nominatim); field covers south Burgwedel and part of Isernhagen",
+   "note": "Exploration licence for NDEWG granted again from 1 Mar 2025, valid until 28 Feb 2028"
+  },
+  {
+   "name": "Lingen II",
+   "holder": "NDEWG",
+   "state": "Niedersachsen",
+   "granted": "2025-03-01",
+   "expires": "2030-02-28",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-vergibt-erlaubnis-zur-aufsuchung-von-erdwarme-ndewg-bekommt-feld-lingen-ii-zugeteilt-239741.html",
+    "publisher": "LBEG",
+    "date": "2025-02-21"
+   },
+   "lat": 52.5224,
+   "lon": 7.3166,
+   "approx": true,
+   "coord_basis": "Lingen town centre (Nominatim)",
+   "note": "Exploration licence for NDEWG over Lingen, 1 Mar 2025 to 28 Feb 2030"
+  },
+  {
+   "name": "Bentheimer Wald Verkleinerung",
+   "holder": "NDEWG",
+   "state": "Niedersachsen",
+   "granted": null,
+   "expires": "2027-06-14",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-bei-bad-bentheim-erlaubnisfeld-wird-deutlich-kleiner-253243.html",
+    "publisher": "LBEG",
+    "date": "2026-08-21"
+   },
+   "lat": 52.307,
+   "lon": 7.1162,
+   "approx": true,
+   "coord_basis": "Bad Bentheim town centre (Nominatim)",
+   "note": "NDEWG licence cut from about 215 to 116 km2 in Aug 2026, still valid until 14 Jun 2027"
+  },
+  {
+   "name": "Kiel und Umgebung",
+   "holder": "Innargi Germany Project I GmbH",
+   "state": "Schleswig-Holstein",
+   "granted": "2025-03-01",
+   "expires": "2030-02-28",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-rund-um-die-landeshauptstadt-lbeg-teilt-erlaubnisfeld-kiel-und-umgebung-zu-240490.html",
+    "publisher": "LBEG",
+    "date": "2025-03-21"
+   },
+   "lat": 54.3227,
+   "lon": 10.1355,
+   "approx": true,
+   "coord_basis": "Kiel city centre (Nominatim)",
+   "note": "Exploration licence for Innargi over Kiel, 1 Mar 2025 to 28 Feb 2030"
+  },
+  {
+   "name": "Geoenergie Neustadt",
+   "holder": "Stadtwerke Neustadt am Ruebenberge GmbH",
+   "state": "Niedersachsen",
+   "granted": "2025-05-01",
+   "expires": "2030-04-30",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-am-unterlauf-der-leine-lbeg-teilt-erlaubnisfeld-geoenergie-neustadt-zu-241468.html",
+    "publisher": "LBEG",
+    "date": "2025-04-29"
+   },
+   "lat": 52.5045,
+   "lon": 9.4617,
+   "approx": true,
+   "coord_basis": "Neustadt am Ruebenberge town centre (Nominatim)",
+   "note": "Exploration licence for Stadtwerke Neustadt am Ruebenberge, 1 May 2025 to 30 Apr 2030"
+  },
+  {
+   "name": "Nienburg-Weser",
+   "holder": "Avacon Natur GmbH",
+   "state": "Niedersachsen",
+   "granted": "2025-05-01",
+   "expires": "2027-04-30",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/aufsuchung-von-erdwarme-in-der-mittelweserregion-lbeg-teilt-erlaubnisfeld-nienburg-weser-zu-241472.html",
+    "publisher": "LBEG",
+    "date": "2025-04-29"
+   },
+   "lat": 52.6386,
+   "lon": 9.2056,
+   "approx": true,
+   "coord_basis": "Nienburg/Weser town centre (Nominatim)",
+   "note": "Exploration licence for Avacon Natur around Nienburg, 1 May 2025 to 30 Apr 2027"
+  },
+  {
+   "name": "Eckernfoerde",
+   "holder": "Stadtwerke Eckernfoerde GmbH",
+   "state": "Schleswig-Holstein",
+   "granted": "2025-05-01",
+   "expires": "2028-04-30",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-rund-um-die-hafenstadt-lbeg-teilt-erlaubnisfeld-eckernforde-zu-242193.html",
+    "publisher": "LBEG",
+    "date": "2025-05-28"
+   },
+   "lat": 54.4716,
+   "lon": 9.8375,
+   "approx": true,
+   "coord_basis": "Eckernfoerde town centre (Nominatim)",
+   "note": "Exploration licence for Stadtwerke Eckernfoerde, 1 May 2025 to 30 Apr 2028"
+  },
+  {
+   "name": "Schleswig",
+   "holder": "Schleswiger Stadtwerke GmbH",
+   "state": "Schleswig-Holstein",
+   "granted": "2025-06-01",
+   "expires": "2027-05-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-teilt-erlaubnisfeld-schleswig-zu-tiefengeothermie-aufsuchung-von-erdwarme-rund-um-die-kreisstadt-242332.html",
+    "publisher": "LBEG",
+    "date": "2025-06-04"
+   },
+   "lat": 54.5185,
+   "lon": 9.5653,
+   "approx": true,
+   "coord_basis": "Schleswig town centre (Nominatim)",
+   "note": "Exploration licence for Schleswiger Stadtwerke, 1 Jun 2025 to 31 May 2027"
+  },
+  {
+   "name": "Blexen I",
+   "holder": "BEAN Bremerhavener Entwicklungsgesellschaft",
+   "state": "Niedersachsen",
+   "granted": "2025-06-01",
+   "expires": "2028-05-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-an-der-wesermundung-lbeg-teilt-erlaubnisfelder-blexen-i-und-bremerhaven-i-zu-242522.html",
+    "publisher": "LBEG",
+    "date": "2025-06-13"
+   },
+   "lat": 53.4973,
+   "lon": 8.482,
+   "approx": true,
+   "coord_basis": "Nordenham town centre (Nominatim); field covers northern Nordenham",
+   "note": "Exploration licence for BEAN on the Nordenham side of the Weser mouth, 1 Jun 2025 to 31 May 2028"
+  },
+  {
+   "name": "Bremerhaven I",
+   "holder": "BEAN Bremerhavener Entwicklungsgesellschaft",
+   "state": "Bremen",
+   "granted": "2025-06-01",
+   "expires": "2028-05-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-an-der-wesermundung-lbeg-teilt-erlaubnisfelder-blexen-i-und-bremerhaven-i-zu-242522.html",
+    "publisher": "LBEG",
+    "date": "2025-06-13"
+   },
+   "lat": 53.5505,
+   "lon": 8.5852,
+   "approx": true,
+   "coord_basis": "Bremerhaven city centre (Nominatim); field covers the southern part of the city",
+   "note": "Exploration licence for BEAN over south Bremerhaven, 1 Jun 2025 to 31 May 2028"
+  },
+  {
+   "name": "Kreyenbrueck",
+   "holder": "EWE Vertrieb GmbH",
+   "state": "Niedersachsen",
+   "granted": "2025-08-01",
+   "expires": "2028-07-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-243920.html",
+    "publisher": "LBEG",
+    "date": "2025-08-07"
+   },
+   "lat": 53.1065,
+   "lon": 8.2082,
+   "approx": true,
+   "coord_basis": "Oldenburg Kreyenbrueck district centre (Nominatim)",
+   "note": "Exploration licence for EWE Vertrieb south of Oldenburg, 1 Aug 2025 to 31 Jul 2028"
+  },
+  {
+   "name": "Hamburg-Rahlstedt",
+   "holder": "HanseWerk Natur GmbH",
+   "state": "Hamburg",
+   "granted": null,
+   "expires": "2028-09-30",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-im-osten-hamburgs-lbeg-teilt-erlaubnisfelder-rahlstedt-und-stapelfeld-zu-245447.html",
+    "publisher": "LBEG",
+    "date": "2025-10-07"
+   },
+   "lat": 53.6038,
+   "lon": 10.1581,
+   "approx": true,
+   "coord_basis": "Rahlstedt district centre (Nominatim)",
+   "note": "Exploration licence for HanseWerk Natur in east Hamburg, valid until 30 Sep 2028"
+  },
+  {
+   "name": "Stapelfeld",
+   "holder": "HanseWerk Natur GmbH",
+   "state": "Schleswig-Holstein",
+   "granted": null,
+   "expires": "2028-09-30",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-im-osten-hamburgs-lbeg-teilt-erlaubnisfelder-rahlstedt-und-stapelfeld-zu-245447.html",
+    "publisher": "LBEG",
+    "date": "2025-10-07"
+   },
+   "lat": 53.6069,
+   "lon": 10.2189,
+   "approx": true,
+   "coord_basis": "Stapelfeld municipality centre (Nominatim)",
+   "note": "Exploration licence for HanseWerk Natur next to Rahlstedt, valid until 30 Sep 2028"
+  },
+  {
+   "name": "Hamburg-Lurup",
+   "holder": "HanseWerk Natur GmbH",
+   "state": "Hamburg",
+   "granted": null,
+   "expires": "2028-10-14",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-im-westen-hamburgs-lbeg-teilt-erlaubnisfelder-lurup-und-schenefeld-zu-246089.html",
+    "publisher": "LBEG",
+    "date": "2025-10-29"
+   },
+   "lat": 53.5929,
+   "lon": 9.8746,
+   "approx": true,
+   "coord_basis": "Lurup district centre (Nominatim)",
+   "note": "Exploration licence for HanseWerk Natur in west Hamburg, valid until 14 Oct 2028"
+  },
+  {
+   "name": "Schenefeld",
+   "holder": "HanseWerk Natur GmbH",
+   "state": "Schleswig-Holstein",
+   "granted": null,
+   "expires": "2028-10-14",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-im-westen-hamburgs-lbeg-teilt-erlaubnisfelder-lurup-und-schenefeld-zu-246089.html",
+    "publisher": "LBEG",
+    "date": "2025-10-29"
+   },
+   "lat": 53.6002,
+   "lon": 9.8364,
+   "approx": true,
+   "coord_basis": "Schenefeld town centre (Nominatim)",
+   "note": "Exploration licence for HanseWerk Natur toward Pinneberg, valid until 14 Oct 2028"
+  },
+  {
+   "name": "Delmenhorst",
+   "holder": "OMV Green Energy GmbH",
+   "state": "Niedersachsen",
+   "granted": null,
+   "expires": "2027-10-14",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-links-und-rechts-der-weser-lbeg-teilt-erlaubnisfelder-in-bremen-und-delmenhorst-zu-246133.html",
+    "publisher": "LBEG",
+    "date": "2025-10-30"
+   },
+   "lat": 53.048,
+   "lon": 8.6286,
+   "approx": true,
+   "coord_basis": "Delmenhorst city centre (Nominatim); field lies at the eastern edge toward Brinkum",
+   "note": "Exploration licence for OMV Green Energy east of Delmenhorst, valid until 14 Oct 2027"
+  },
+  {
+   "name": "Braunschweig VI",
+   "holder": "Braunschweiger Versorgungs-AG & Co. KG (BS|ENERGY)",
+   "state": "Niedersachsen",
+   "granted": null,
+   "expires": "2028-10-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnisse-zur-aufsuchung-von-erdwarme-braunschweiger-versorgungs-ag-bekommt-drei-felder-zugeteilt-246198.html",
+    "publisher": "LBEG",
+    "date": "2025-11-03"
+   },
+   "lat": 52.2608,
+   "lon": 10.3694,
+   "approx": true,
+   "coord_basis": "Vechelde municipality centre (Nominatim) as rough proxy inside the field; field runs Ribbesbuettel (NE) to Ilsede (SW)",
+   "note": "Exploration licence for BS Energy between Ribbesbuettel and Ilsede, valid until 31 Oct 2028"
+  },
+  {
+   "name": "Braunschweig VII",
+   "holder": "Braunschweiger Versorgungs-AG & Co. KG (BS|ENERGY)",
+   "state": "Niedersachsen",
+   "granted": null,
+   "expires": "2028-10-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnisse-zur-aufsuchung-von-erdwarme-braunschweiger-versorgungs-ag-bekommt-drei-felder-zugeteilt-246198.html",
+    "publisher": "LBEG",
+    "date": "2025-11-03"
+   },
+   "lat": 52.1503,
+   "lon": 10.3593,
+   "approx": true,
+   "coord_basis": "Salzgitter city centroid (Nominatim) as rough proxy",
+   "note": "Exploration licence for BS Energy between Salzgitter works and Feldbergen, valid until 31 Oct 2028"
+  },
+  {
+   "name": "Gifhorn II",
+   "holder": "Braunschweiger Versorgungs-AG & Co. KG (BS|ENERGY)",
+   "state": "Niedersachsen",
+   "granted": null,
+   "expires": "2028-10-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/lbeg-erteilt-erlaubnisse-zur-aufsuchung-von-erdwarme-braunschweiger-versorgungs-ag-bekommt-drei-felder-zugeteilt-246198.html",
+    "publisher": "LBEG",
+    "date": "2025-11-03"
+   },
+   "lat": 52.4882,
+   "lon": 10.5453,
+   "approx": true,
+   "coord_basis": "Gifhorn town centre (Nominatim)",
+   "note": "Exploration licence for BS Energy around Gifhorn, valid until 31 Oct 2028"
+  },
+  {
+   "name": "Meerwaerme I",
+   "holder": "Stadtwerke Wunstorf GmbH & Co. KG",
+   "state": "Niedersachsen",
+   "granted": "2025-12-01",
+   "expires": "2028-11-30",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/stadtwerke-wunstorf-bekommen-das-feld-meerwarme-i-zugeteilt-lbeg-erteilt-erlaubnis-zur-aufsuchung-von-erdwarme-246780.html",
+    "publisher": "LBEG",
+    "date": "2025-11-25"
+   },
+   "lat": 52.4257,
+   "lon": 9.4294,
+   "approx": true,
+   "coord_basis": "Wunstorf town centre (Nominatim)",
+   "note": "Exploration licence for Stadtwerke Wunstorf, 1 Dec 2025 to 30 Nov 2028"
+  },
+  {
+   "name": "Schwansen",
+   "holder": "Moin Moin! Innovativcluster Erdwaerme GmbH",
+   "state": "Schleswig-Holstein",
+   "granted": "2026-01-01",
+   "expires": "2028-12-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-an-der-eckernforder-bucht-lbeg-teilt-erlaubnisfeld-schwansen-zu-247663.html",
+    "publisher": "LBEG",
+    "date": "2026-01-05"
+   },
+   "lat": 54.5199,
+   "lon": 9.888,
+   "approx": true,
+   "coord_basis": "Loose municipality centre (Nominatim), south west end of the field",
+   "note": "Exploration licence for Moin Moin Innovativcluster Erdwaerme, 1 Jan 2026 to 31 Dec 2028"
+  },
+  {
+   "name": "Bad Rehburg",
+   "holder": "Umwelt & Energie GmbH & Co. KG (Nienburg)",
+   "state": "Niedersachsen",
+   "granted": "2026-01-01",
+   "expires": "2028-12-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-am-steinhuder-meer-lbeg-teilt-erlaubnisfeld-bad-rehburg-zu-247700.html",
+    "publisher": "LBEG",
+    "date": "2026-01-07"
+   },
+   "lat": 52.4565,
+   "lon": 9.1969,
+   "approx": true,
+   "coord_basis": "Rehburg-Loccum municipality centre (Nominatim)",
+   "note": "Exploration licence between Loccum and Steinhuder Meer, 1 Jan 2026 to 31 Dec 2028"
+  },
+  {
+   "name": "Hemslingen II",
+   "holder": "ESSO Deutschland GmbH (ExxonMobil)",
+   "state": "Niedersachsen",
+   "granted": "2026-03-01",
+   "expires": "2029-12-31",
+   "primary_source": {
+    "url": "https://www.lbeg.niedersachsen.de/aktuelles/pressemitteilungen/tiefengeothermie-aufsuchung-von-erdwarme-am-westrand-der-heide-lbeg-teilt-erlaubnisfeld-hemslingen-ii-zu-249073.html",
+    "publisher": "LBEG",
+    "date": "2026-02-27"
+   },
+   "lat": 52.9849,
+   "lon": 9.5778,
+   "approx": true,
+   "coord_basis": "Visselhoevede town centre (Nominatim), western part of the strip",
+   "note": "Exploration licence for Esso between Soltau and Rotenburg, 1 Mar 2026 to 31 Dec 2029"
+  }
+ ],
+ "felder": "granted/expires als ISO-Datum, nur wenn in der Primärquelle belegt; sonst null (dann ist primary_source.date das Datum der Meldung). expires teils nur Monat (YYYY-MM)."
+}
