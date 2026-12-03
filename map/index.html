@@ -147,7 +147,7 @@ body #wrap{top:calc(48px + env(safe-area-inset-top))!important}}
 const NOTICE_HTML="<p class=\"tnotice\">Built from public sources. Spotted an error or a new project? <a href=\"mailto:hello@spudsignal.com?subject=Map%20report%3A%20&amp;body=Project%20or%20pin%3A%0ASource%20link%20%28public%29%3A%0AWhat%20is%20wrong%20or%20new%3A%0A\">Tell us</a> \u2013 please include a public source link. We check every report before it goes on the map.</p>";
 const CTA_DESKTOP="<p class=\"sscta\" data-cta=\"desktop\"><span class=\"ctat\">Get map updates in the free SpudSignal briefing.</span> <a class=\"ctab\" href=\"https://spudsignal.beehiiv.com/subscribe?utm_source=map&amp;utm_medium=cta&amp;utm_content=desktop\" target=\"_blank\" rel=\"noopener\">Subscribe free</a></p>";
 const CN={AT:"Austria",CH:"Switzerland",CZ:"Czechia",DE:"Germany",ES:"Spain",FR:"France",HU:"Hungary",IE:"Ireland",IS:"Iceland",IT:"Italy",NL:"Netherlands",PL:"Poland",RO:"Romania",TR:"Türkiye",UA:"Ukraine",UK:"United Kingdom",GB:"United Kingdom",BE:"Belgium",EE:"Estonia",PT:"Portugal",SE:"Sweden",SI:"Slovenia",EU:"EU-wide"};const C={project:'#0F2A3D',tender:'#E97828',funding:'#1B998B'},LB={project:'Projects & wells',tender:'Open tenders',funding:'Funding calls'};
-const CT={active:'#0F2A3D',operating:'#8FA3B5',licence:'#E0B93B'},LBT={active:'Active projects',operating:'Operating plants',licence:'Exploration licences'};
+const CT={active:'#0F2A3D',operating:'#8FA3B5'},LBT={active:'Active projects',operating:'Operating plants',licence:'Exploration licences'};
 const m=Lf();function Lf(){const mm=window.L.map('map',{zoomControl:true,maxZoom:12,zoomSnap:0.25}).setView([49,10],3.75);
 window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(mm);return mm}
 const TODAY=new Date();const F=SS_DATA.features.filter(f=>!f.properties.deadline_iso||new Date(f.properties.deadline_iso)>TODAY),on={project:1,tender:1,funding:1,active:1,operating:0,licence:/[#&]layer=licences/.test(location.hash)?1:0},ctys=[...new Set(F.map(f=>f.properties.country))].sort();let sel=new Set(ctys);
@@ -169,7 +169,7 @@ if(t=='tender')return `<svg width="${s}" height="${s}" viewBox="0 0 24 24"><rect
 if(t=='funding')return `<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M12 1.5 22.5 12 12 22.5 1.5 12Z" fill="${c}" ${sw} ${st}/><text x="12" y="16" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff" font-family="DejaVu Sans,sans-serif">€</text></svg>`;
 return `<svg width="${s}" height="${s}" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="${c}" ${sw} ${st}/><circle cx="12" cy="12" r="3" fill="#fff"/></svg>`}
 function donut(cnt,n){const s=n<5?34:n<10?40:46,r=s/2-3,ci=2*Math.PI*r;let off=0,seg='';
-['tender','project','funding','active','operating','licence'].forEach(t=>{const v=cnt[t]||0;if(!v)return;const l=ci*v/n;seg+=`<circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${C[t]||CT[t]}" stroke-width="4" stroke-dasharray="${l} ${ci-l}" stroke-dashoffset="${-off}" transform="rotate(-90 ${s/2} ${s/2})"/>`;off+=l});
+['tender','project','funding','active','operating'].forEach(t=>{const v=cnt[t]||0;if(!v)return;const l=ci*v/n;seg+=`<circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${C[t]||CT[t]}" stroke-width="4" stroke-dasharray="${l} ${ci-l}" stroke-dashoffset="${-off}" transform="rotate(-90 ${s/2} ${s/2})"/>`;off+=l});
 return {s,html:`<svg width="${s}" height="${s}"><circle cx="${s/2}" cy="${s/2}" r="${s/2-1}" fill="#C8D2DC" stroke="#fff" stroke-width="1.5"/>${seg}<text x="50%" y="50%" dy=".35em" text-anchor="middle" font-size="13" font-weight="bold" fill="#0F2A3D" font-family="DejaVu Sans,sans-serif">${n}</text></svg>`}}
 const layer=window.SSLAYER=window.L.markerClusterGroup({maxClusterRadius:35,spiderfyOnMaxZoom:true,showCoverageOnHover:false,iconCreateFunction:c=>{const cnt={};c.getAllChildMarkers().forEach(k=>cnt[k.options.sstype]=(cnt[k.options.sstype]||0)+1);const d=donut(cnt,c.getChildCount());return window.L.divIcon({html:d.html,className:'',iconSize:[d.s,d.s]})}}).addTo(m);
 
@@ -197,14 +197,15 @@ const MONS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','D
 function licDate(v){const a=String(v).split('-');return (a[2]?(+a[2])+' ':'')+MONS[(+a[1])-1]+' '+a[0]}
 function licEnd(v){const a=String(v).split('-').map(Number);return a[2]?new Date(a[0],a[1]-1,a[2],23,59,59):new Date(a[0],a[1],0,23,59,59)}
 const LIC=(window.SS_LIC||[]).filter(x=>!x.expires||licEnd(x.expires)>=TODAY);
-function licS(s){return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" overflow="visible"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="2.4" fill="#fff"/><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="2.4" fill="#F2C230" fill-opacity=".45" stroke="#0F2A3D" stroke-width="2" stroke-dasharray="3.4 2.2"/></svg>`}
+function licS(s){return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" overflow="visible"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="2.4" fill="#fff"/><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="2.4" fill="#F2C230" fill-opacity=".8" stroke="#0F2A3D" stroke-width="2" stroke-dasharray="3.4 2.2"/></svg>`}
 function licBlock(x){let h=`<b class="hd">${esc(x.name)}</b><div class="st">${esc(x.kind||'Exploration licence')}</div><div><span class="chip paused">Licence area, not a drill site</span></div>`;
  h+=`<div class="sl">Holder: ${esc(x.holder)}</div>`;
  const v=x.granted&&x.expires?`Valid: ${licDate(x.granted)} to ${licDate(x.expires)}`:x.expires?`Valid until ${licDate(x.expires)}`:x.granted?`Granted ${licDate(x.granted)}`:'';if(v)h+=`<div class="sl">${v}</div>`;
  if(x.note)h+=`<div class="sl">${esc(x.note)}</div>`;
  h+=`<div class="src">Source: <a href="${esc(x.source_url)}" target="_blank" rel="noopener">${esc(x.source_name)}</a></div><div class="ln">${esc(x.state)}. Marker at the approximate centre of the named place. The licence area itself is not drawn.</div>`;return h}
-function drawLic(){if(!on.licence||!sel.has('DE')||!window.SpudAudience.audienceMatch([],audSel))return 0;
- LIC.forEach(x=>{window.L.marker([x.lat,x.lon],{sstype:'licence',icon:window.L.divIcon({html:licS(20),className:'',iconSize:[20,20],iconAnchor:[10,10],popupAnchor:[0,-8]})}).bindPopup('<div class="pp">'+licBlock(x)+'</div>',{maxWidth:300}).addTo(layer)});return LIC.length}
+const licLayer=window.SSLIC=window.L.layerGroup().addTo(m);
+function drawLic(){licLayer.clearLayers();if(!on.licence||!sel.has('DE')||!window.SpudAudience.audienceMatch([],audSel))return 0;
+ LIC.forEach(x=>{window.L.marker([x.lat,x.lon],{sstype:'licence',zIndexOffset:-600,icon:window.L.divIcon({html:licS(20),className:'',iconSize:[20,20],iconAnchor:[10,10],popupAnchor:[0,-8]})}).bindPopup('<div class="pp">'+licBlock(x)+'</div>',{maxWidth:300}).addTo(licLayer)});return LIC.length}
 function drawTest(){let k=0;const audOk=window.SpudAudience.audienceMatch([],audSel);if(!audOk||!sel.has('DE'))return 0;
  const badges={};TL.operating.forEach(o=>{if(o.pipeline_at_site)(badges[o.pipeline_at_site]=badges[o.pipeline_at_site]||[]).push(o)});
  if(on.active)TL.active.forEach(p=>{const bo=on.operating?(badges[p.id]||[]):[];let pop=`<div class="pp">${tblock(p)}`;bo.forEach(o=>pop+=`<hr>${tblock(o)}`);pop+='</div>';
