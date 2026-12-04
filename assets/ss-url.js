@@ -3,6 +3,13 @@
 (function(){
   if(!window.URLSearchParams||!history.replaceState)return;
   var P=new URLSearchParams(location.search);
+  /* Campaign tag: a visitor who arrives with ?utm_source=…&utm_campaign=… (e.g. from a LinkedIn post) keeps that tag
+     on the subscribe link of this page, so the signup can be matched to the post. Nothing is stored. */
+  var camp=[P.get("utm_source"),P.get("utm_campaign")].filter(Boolean).join("-").replace(/[^A-Za-z0-9_-]/g,"").slice(0,60);
+  if(camp)document.addEventListener("click",function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[href*="beehiiv.com/subscribe"]'):null;if(!a)return;
+    try{var u=new URL(a.href);u.searchParams.set("utm_campaign",camp);a.href=u.toString();}catch(_){}
+  },true);
   function list(k){return (P.get(k)||"").split(",").map(function(s){return s.trim();}).filter(Boolean);}
   var want={aud:list("aud"),country:list("country"),q:P.get("q")||""};
   function audBtns(){return [].slice.call(document.querySelectorAll("#audience-bar .audchip[data-v], #audrow button[data-v]"));}
