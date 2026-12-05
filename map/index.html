@@ -209,12 +209,12 @@ const licLayer=window.SSLIC=window.L.markerClusterGroup({clusterPane:'licPane',m
 function drawLic(){licLayer.clearLayers();if(!on.licence||!sel.has('DE')||!window.SpudAudience.audienceMatch([],audSel))return 0;const z=20;
  LIC.forEach(x=>{window.L.marker([x.lat,x.lon],{sstype:'licence',pane:'licPane',icon:window.L.divIcon({html:licS(z),className:'',iconSize:[z,z],iconAnchor:[z/2,z/2],popupAnchor:[0,-z/2+2]})}).bindPopup('<div class="pp">'+licBlock(x)+'</div>',{maxWidth:300,autoPanPaddingTopLeft:[10,innerWidth<=760?112:10]}).addTo(licLayer)});return LIC.length}
 
-function drawTest(){let k=0;const audOk=window.SpudAudience.audienceMatch([],audSel);if(!audOk||!sel.has('DE'))return 0;
- const badges={};TL.operating.forEach(o=>{if(o.pipeline_at_site)(badges[o.pipeline_at_site]=badges[o.pipeline_at_site]||[]).push(o)});
- if(on.active)TL.active.forEach(p=>{const bo=on.operating?(badges[p.id]||[]):[];let pop=`<div class="pp">${tblock(p)}`;bo.forEach(o=>pop+=`<hr>${tblock(o)}`);pop+='</div>';
+function drawTest(){let k=0;const audOk=window.SpudAudience.audienceMatch([],audSel);if(!audOk)return 0;const inC=x=>sel.has(x.country||'DE'),TA=TL.active.filter(inC),TO=TL.operating.filter(inC);
+ const badges={};TO.forEach(o=>{if(o.pipeline_at_site)(badges[o.pipeline_at_site]=badges[o.pipeline_at_site]||[]).push(o)});
+ if(on.active)TA.forEach(p=>{const bo=on.operating?(badges[p.id]||[]):[];let pop=`<div class="pp">${tblock(p)}`;bo.forEach(o=>pop+=`<hr>${tblock(o)}`);pop+='</div>';
   const mk=window.L.marker([p.lat,p.lon],{sstype:'active',icon:window.L.divIcon({html:hexS(p.pin_fill,24,p.status_open,bo.length>0,!!p.paused_chip,!!p.approx),className:'',iconSize:[24,24],iconAnchor:[12,12],popupAnchor:[0,-10]})}).bindPopup(pop,{maxWidth:300}).addTo(layer);
   SSTEST_MARKERS[p.id]=mk;k++});
- if(on.operating){const grp=new Map();TL.operating.forEach(o=>{if(o.pipeline_at_site&&on.active)return;const key=o.lat+','+o.lon;if(!grp.has(key))grp.set(key,[]);grp.get(key).push(o)});
+ if(on.operating){const grp=new Map();TO.forEach(o=>{if(o.pipeline_at_site&&on.active)return;const key=o.lat+','+o.lon;if(!grp.has(key))grp.set(key,[]);grp.get(key).push(o)});
   grp.forEach(g=>{const pop='<div class="pp">'+g.map(tblock).join('<hr>')+'</div>';
    const mk=window.L.marker([g[0].lat,g[0].lon],{sstype:'operating',icon:window.L.divIcon({html:(g.every(o=>o.paused_chip)?hexS('outline',22,false,false,true):opS(22,g.length>1,g.every(o=>o.approx))),className:'',iconSize:[22,22],iconAnchor:[11,11],popupAnchor:[0,-9]})}).bindPopup(pop,{maxWidth:300}).addTo(layer);
    g.forEach(o=>SSTEST_MARKERS[o.id]=mk);k++})}
