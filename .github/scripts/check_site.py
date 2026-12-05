@@ -86,6 +86,7 @@ class Check:
     def __init__(self, root):
         self.root = root
         self.errors = []
+        self.warnings = []  # shown, but do not fail the check
 
     def err(self, msg):
         self.errors.append(msg)
@@ -332,9 +333,47 @@ class Check:
                 what = "latest issue or a card number" if rel == "index.html" else "the number in the page head"
                 self.err(f"{rel}: out of date ({what}); run python3 .github/scripts/home_update.py")
 
+    # 8. freshness (added 5 Dec 2026): every map entry carries "checked" (ISO date of the
+    # last comparison with its source). Warn when it is missing or older than 60 days
+    # (active projects) or 120 days (operating plants, licences). Warning only, never an error.
+    def freshness(self, today=None):
+        import datetime as dt
+        today = today or dt.date.today()
+        def look(items, label, limit):
+            missing, old = [], []
+            for x in items:
+                c = x.get("checked")
+                try:
+                    age = (today - dt.date.fromisoformat(c)).days if c else None
+                except ValueError:
+                    age = None
+                if age is None:
+                    missing.append(x.get("id", "?"))
+                elif age > limit:
+                    old.append(f"{x.get('id', '?')} ({c})")
+            if missing:
+                self.warnings.append(f"{label}: no 'checked' date: {', '.join(missing)}")
+            if old:
+                self.warnings.append(f"{label}: last checked more than {limit} days ago: {', '.join(old)}")
+        if self.exists("map/testlayers.js"):
+            raw = self.read("map/testlayers.js")
+            try:
+                tl = json.JSONDecoder().raw_decode(raw.split("=", 1)[1].strip())[0]
+                look(tl.get("active", []), "map/testlayers.js active", 60)
+                look(tl.get("operating", []), "map/testlayers.js operating", 120)
+            except (ValueError, IndexError):
+                pass
+        if self.exists("map/licences.js"):
+            raw = self.read("map/licences.js")
+            try:
+                look(json.JSONDecoder().raw_decode(raw.split("=", 1)[1].strip())[0], "map/licences.js", 120)
+            except (ValueError, IndexError):
+                pass
+
     def run(self):
         for step in (self.forbidden_paths, self.placeholders, self.pages,
-                     self.counts, self.map_data, self.links, self.data_files, self.home):
+                     self.counts, self.map_data, self.links, self.data_files, self.home,
+                     self.freshness):
             step()
         return self.errors
 
@@ -452,7 +491,12 @@ def main():
     if "--selftest" in sys.argv:
         sys.exit(0 if selftest() else 1)
     root = sys.argv[1] if len(sys.argv) > 1 else "."
-    errors = Check(root).run()
+    chk = Check(root)
+    errors = chk.run()
+    for w in chk.warnings:
+        print("WARNING " + w)
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(f"::warning::{w}")
     for e in errors:
         print("ERROR " + e)
         if os.environ.get("GITHUB_ACTIONS"):
