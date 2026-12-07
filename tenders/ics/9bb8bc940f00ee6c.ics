@@ -25,19 +25,19 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:9bb8bc940f00ee6c@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261108T202117Z
 SUMMARY:[Check source] Requests to participate: SV-KWE-261103-004 - TW - G
  eothermie Michaelibad - Wärmestation - Spezialtiefbau Baugrube
 DTSTART;TZID=Europe/Berlin:20261207T130000
 DTEND;TZID=Europe/Berlin:20261207T133000
 DESCRIPTION:Source: TED 766383-2026. Published by source: 04 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
- \, subscribe to the feed: https://spudsignal.com/tenders/deadline
- s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti
- ce/-/detail/766383-2026. No guarantee of completeness or accuracy. As pub
- lished: 07 Dec 2026\, 13:00 CET.
+ \, subscribe to the feed: https://spudsignal.com/tenders/deadlines.ics. O
+ nly the original notice is binding: https://ted.europa.eu/en/notice/-/det
+ ail/766383-2026. No guarantee of completeness or accuracy. As published: 
+ 07 Dec 2026\, 13:00 CET.
 URL:https://ted.europa.eu/en/notice/-/detail/766383-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
