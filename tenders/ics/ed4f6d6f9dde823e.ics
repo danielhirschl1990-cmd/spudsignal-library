@@ -25,19 +25,19 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ed4f6d6f9dde823e@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261101T221916Z
 SUMMARY:[Check source] Deadline: Maitrise d'oeuvre pour la réalisation et
   l'extension de réseaux de chaleurs parisiens
 DTSTART;TZID=Europe/Paris:20261208T120000
 DTEND;TZID=Europe/Paris:20261208T123000
 DESCRIPTION:Source: TED 755201-2026. Published by source: 30 Oct 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
- \, subscribe to the feed: https://spudsignal.com/tenders/deadline
- s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti
- ce/-/detail/755201-2026. No guarantee of completeness or accuracy. As pub
- lished: 08 Dec 2026\, 12:00 CET.
+ \, subscribe to the feed: https://spudsignal.com/tenders/deadlines.ics. O
+ nly the original notice is binding: https://ted.europa.eu/en/notice/-/det
+ ail/755201-2026. No guarantee of completeness or accuracy. As published: 
+ 08 Dec 2026\, 12:00 CET.
 URL:https://ted.europa.eu/en/notice/-/detail/755201-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

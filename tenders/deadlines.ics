@@ -151,6 +151,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VTIMEZONE
+TZID:Europe/Zagreb
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
 TZID:Europe/Zurich
 BEGIN:DAYLIGHT
 TZOFFSETFROM:+0100
@@ -166,69 +181,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:33fedeabccf98de1@library.spudsignal.com
-SEQUENCE:0
-DTSTAMP:20261202T071735Z
-LAST-MODIFIED:20261108T202117Z
-SUMMARY:[Check source] Deadline: Geotermikus hőenergia beszerzés Szegedi
-  Szakképzés
-DTSTART;TZID=Europe/Budapest:20261202T100000
-DTEND;TZID=Europe/Budapest:20261202T103000
-DESCRIPTION:Source: TED 759601-2026. Published by source: 02 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
- igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
- k\, but your calendar app may show changes with a delay. Only the origina
- l notice is binding: https://ted.europa.eu/en/notice/-/detail/759601-2026
- . No guarantee of completeness or accuracy. As published: 02 Dec 2026\, 1
- 0:00 CET.
-URL:https://ted.europa.eu/en/notice/-/detail/759601-2026
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Re-check the deadline on the original notice before submitting
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Re-check the deadline on the original notice before submitting
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:586d99079d0ef1cd@library.spudsignal.com
-SEQUENCE:0
-DTSTAMP:20261202T071735Z
-LAST-MODIFIED:20261122T163114Z
-SUMMARY:[Check source] Requests to participate: Bohrplatzerrichtung zur Ex
- plorationsbohrung Geothermie Marzahn im Rahmen eines Gesamtprojektes
-DTSTART;TZID=Europe/Berlin:20261204T120000
-DTEND;TZID=Europe/Berlin:20261204T123000
-DESCRIPTION:Source: TED 807413-2026. Published by source: 20 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
- igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
- k\, but your calendar app may show changes with a delay. Only the origina
- l notice is binding: https://ted.europa.eu/en/notice/-/detail/807413-2026
- . No guarantee of completeness or accuracy. As published: 04 Dec 2026\, 1
- 2:00 CET.
-URL:https://ted.europa.eu/en/notice/-/detail/807413-2026
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Re-check the deadline on the original notice before submitting
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Re-check the deadline on the original notice before submitting
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:061f0cb82b9176bf@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261115T165821Z
 SUMMARY:[Check source] Deadline: étude de faisabilité géothermique et s
  tratégie énergétique patrimoniale  - Analyse des synergies avec le dé
@@ -236,7 +191,7 @@ SUMMARY:[Check source] Deadline: étude de faisabilité géothermique et s
 DTSTART;TZID=Europe/Paris:20261207T120000
 DTEND;TZID=Europe/Paris:20261207T123000
 DESCRIPTION:Source: BOAMP 26-108789. Published by source: 09 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://www.boamp.fr/pages/avis/?q=idweb:26-108789. 
@@ -259,14 +214,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9bb8bc940f00ee6c@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261108T202117Z
 SUMMARY:[Check source] Requests to participate: SV-KWE-261103-004 - TW - G
  eothermie Michaelibad - Wärmestation - Spezialtiefbau Baugrube
 DTSTART;TZID=Europe/Berlin:20261207T130000
 DTEND;TZID=Europe/Berlin:20261207T133000
 DESCRIPTION:Source: TED 766383-2026. Published by source: 04 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/766383-2026
@@ -289,14 +244,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7ead6eb08485a1d8@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261115T165821Z
 SUMMARY:[Check source] Requests to participate: Anlagenbau Kompressionswä
  rmepumpe
 DTSTART;TZID=Europe/Berlin:20261207T130000
 DTEND;TZID=Europe/Berlin:20261207T133000
 DESCRIPTION:Source: TED 775181-2026. Published by source: 09 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/775181-2026
@@ -319,13 +274,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4d64898b82a9eb0a@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261115T165821Z
 SUMMARY:[Check source] Deadline: SYNERGYS PROJECT: MUD LOGGING
 DTSTART;TZID=Europe/Prague:20261208T100000
 DTEND;TZID=Europe/Prague:20261208T103000
 DESCRIPTION:Source: TED 781999-2026. Published by source: 10 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/781999-2026
@@ -348,14 +303,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ed4f6d6f9dde823e@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261101T221916Z
 SUMMARY:[Check source] Deadline: Maitrise d'oeuvre pour la réalisation et
   l'extension de réseaux de chaleurs parisiens
 DTSTART;TZID=Europe/Paris:20261208T120000
 DTEND;TZID=Europe/Paris:20261208T123000
 DESCRIPTION:Source: TED 755201-2026. Published by source: 30 Oct 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/755201-2026
@@ -378,14 +333,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:134f041368647f35@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261101T221916Z
 SUMMARY:[Check source] Deadline: New Building 07B / Cost Group 241 / Geoth
  ermal Boreholes
 DTSTART;TZID=Europe/Zurich:20261208T235900
 DTEND;TZID=Europe/Zurich:20261209T002900
 DESCRIPTION:Source: TED 752632-2026. Published by source: 29 Oct 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/752632-2026
@@ -408,7 +363,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4f4caef9d5bed147@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Requests to participate: Prequalification Questionn
  aire (PQQ) for the provision of services for the design\, build\, operati
@@ -416,7 +371,7 @@ SUMMARY:[Check source] Requests to participate: Prequalification Questionn
 DTSTART;TZID=Europe/Dublin:20261209T120000
 DTEND;TZID=Europe/Dublin:20261209T123000
 DESCRIPTION:Source: TED 798417-2026. Published by source: 17 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/798417-2026
@@ -439,7 +394,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d01c30182b220cd9@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261115T165821Z
 SUMMARY:[Check source] Requests to participate: SV-KWE-261112-003 - TW - G
  eothermie Michaelibad - Sicherheits- und Gesundheitsschutzkoordination (S
@@ -447,7 +402,7 @@ SUMMARY:[Check source] Requests to participate: SV-KWE-261112-003 - TW - G
 DTSTART;TZID=Europe/Berlin:20261214T100000
 DTEND;TZID=Europe/Berlin:20261214T103000
 DESCRIPTION:Source: TED 790186-2026. Published by source: 13 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/790186-2026
@@ -470,7 +425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e892589bb80f89b2@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CHANGED] [Check source] Deadline: Wykonanie otworów geotermalnyc
  h Kutno GT-1 i Kutno GT-2\, dla Inwestycji pn.: BUDOWA CIEPŁOWNI GEOTERM
@@ -478,7 +433,7 @@ SUMMARY:[CHANGED] [Check source] Deadline: Wykonanie otworów geotermalnyc
 DTSTART;TZID=Europe/Warsaw:20261215T100000
 DTEND;TZID=Europe/Warsaw:20261215T103000
 DESCRIPTION:Source: TED 836256-2026 (orig. 801779-2026). Published by sour
- ce: 02 Dec 2026 · Last checked by SpudSignal: 02 Dec 2026. Deadlines can
+ ce: 02 Dec 2026 · Last checked by SpudSignal: 07 Dec 2026. Deadlines can
   change through corrigenda. This calendar feed is refreshed by SpudSignal
   on each weekly check\, but your calendar app may show changes with a del
  ay. Only the original notice is binding: https://ted.europa.eu/en/notice/
@@ -501,7 +456,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8718be26632e9180@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Deadline: „Opakování - Realizace vrtů pro syst
  émy BTES2 a BTES3 projektu SYNERGYS a vrtů BTES3-U4H projektu USES4HEAT
@@ -509,7 +464,7 @@ SUMMARY:[Check source] Deadline: „Opakování - Realizace vrtů pro syst
 DTSTART;TZID=Europe/Prague:20261216T120000
 DTEND;TZID=Europe/Prague:20261216T123000
 DESCRIPTION:Source: TED 794245-2026. Published by source: 16 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/794245-2026
@@ -530,9 +485,39 @@ DESCRIPTION:Re-check the deadline on the original notice before submitting
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:0f7a3172f43162d8@library.spudsignal.com
+SEQUENCE:0
+DTSTAMP:20261207T063430Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[Check source] Requests to participate: ECHANGEUR GEOTHERMAL à PL
+ AQUES DE 8MW EN TITANE
+DTSTART;TZID=Europe/Paris:20261217T120000
+DTEND;TZID=Europe/Paris:20261217T123000
+DESCRIPTION:Source: TED 841886-2026. Published by source: 03 Dec 2026 · L
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
+ igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
+ k\, but your calendar app may show changes with a delay. Only the origina
+ l notice is binding: https://ted.europa.eu/en/notice/-/detail/841886-2026
+ . No guarantee of completeness or accuracy. As published: 17 Dec 2026\, 1
+ 2:00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/841886-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:4eac0e6fe27f55f7@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Deadline: Travaux pour l'installation de géothermi
  e sur sondes en complément de la boucle d'eau tempérée sur le Campus M
@@ -540,7 +525,7 @@ SUMMARY:[Check source] Deadline: Travaux pour l'installation de géothermi
 DTSTART;TZID=Europe/Paris:20261218T170000
 DTEND;TZID=Europe/Paris:20261218T173000
 DESCRIPTION:Source: BOAMP 26-111813. Published by source: 17 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://www.boamp.fr/pages/avis/?q=idweb:26-111813. 
@@ -563,13 +548,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1bab5d098b65f30f@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Deadline: Ganztagesgrundschule Mörsch - Geothermie
 DTSTART;TZID=Europe/Berlin:20261221T090000
 DTEND;TZID=Europe/Berlin:20261221T093000
 DESCRIPTION:Source: TED 809843-2026. Published by source: 20 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/809843-2026
@@ -592,14 +577,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:71a5f9ee90af9d4f@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CHANGED] [Check source] Deadline: Távhőszolgáltatási rendszer
   kialakítása Kabán
 DTSTART;TZID=Europe/Budapest:20261221T110000
 DTEND;TZID=Europe/Budapest:20261221T113000
 DESCRIPTION:Source: TED 816807-2026 (orig. 763136-2026). Published by sour
- ce: 24 Nov 2026 · Last checked by SpudSignal: 02 Dec 2026. Deadlines can
+ ce: 24 Nov 2026 · Last checked by SpudSignal: 07 Dec 2026. Deadlines can
   change through corrigenda. This calendar feed is refreshed by SpudSignal
   on each weekly check\, but your calendar app may show changes with a del
  ay. Only the original notice is binding: https://ted.europa.eu/en/notice/
@@ -620,16 +605,105 @@ DESCRIPTION:Re-check the deadline on the original notice before submitting
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:b6771c1af5f045ad@library.spudsignal.com
+SEQUENCE:0
+DTSTAMP:20261207T063430Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[Check source] Requests to participate: Leistungsstufe 1 - Vor-\, 
+ Entwurfs-\, Genehmigungsplanung (Basisbeauftragung) Leistungsstufe 2 - Vo
+ rbereitung- und Mitwirkung bei der Vergabe Leistungss
+DTSTART;TZID=Europe/Berlin:20261230T150000
+DTEND;TZID=Europe/Berlin:20261230T153000
+DESCRIPTION:Source: TED 831437-2026. Published by source: 30 Nov 2026 · L
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
+ igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
+ k\, but your calendar app may show changes with a delay. Only the origina
+ l notice is binding: https://ted.europa.eu/en/notice/-/detail/831437-2026
+ . No guarantee of completeness or accuracy. As published: 30 Dec 2026\, 1
+ 5:00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/831437-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ce2a1de2b2d5dd2a@library.spudsignal.com
+SEQUENCE:0
+DTSTAMP:20261207T063430Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[Check source] Deadline: VE 24 Thermalwasser-Wärmeübertrager
+DTSTART;TZID=Europe/Berlin:20270104T120000
+DTEND;TZID=Europe/Berlin:20270104T123000
+DESCRIPTION:Source: TED 831819-2026. Published by source: 30 Nov 2026 · L
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
+ igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
+ k\, but your calendar app may show changes with a delay. Only the origina
+ l notice is binding: https://ted.europa.eu/en/notice/-/detail/831819-2026
+ . No guarantee of completeness or accuracy. As published: 4 Jan 2027\, 12
+ :00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/831819-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c71e441dcb23fe95@library.spudsignal.com
+SEQUENCE:0
+DTSTAMP:20261207T063430Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[Check source] Deadline: SYNERGYS PROJECT: WIRELINE LOGGING
+DTSTART;TZID=Europe/Prague:20270106T100000
+DTEND;TZID=Europe/Prague:20270106T103000
+DESCRIPTION:Source: TED 834726-2026. Published by source: 01 Dec 2026 · L
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
+ igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
+ k\, but your calendar app may show changes with a delay. Only the origina
+ l notice is binding: https://ted.europa.eu/en/notice/-/detail/834726-2026
+ . No guarantee of completeness or accuracy. As published: 6 Jan 2027\, 10
+ :00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/834726-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:d2bbd53b6c34045e@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Deadline: Stadt Owen - Sanierung und Erweiterung Ra
  thaus Owen\, Gewerk: Erdwärmesondenfeld / Geothermie
 DTSTART;TZID=Europe/Berlin:20270111T120000
 DTEND;TZID=Europe/Berlin:20270111T123000
 DESCRIPTION:Source: TED 801899-2026. Published by source: 18 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/801899-2026
@@ -650,15 +724,77 @@ DESCRIPTION:Re-check the deadline on the original notice before submitting
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:41f97888d2e6dd85@library.spudsignal.com
+SEQUENCE:0
+DTSTAMP:20261207T063430Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[Check source] Deadline: Izrada 4 istražne geotermalne bušotine 
+ – projektiranje\, nabava materijala i izrada istražnih bušotina po pr
+ incipu „ključ u ruke“
+DTSTART;TZID=Europe/Zagreb:20270111T120000
+DTEND;TZID=Europe/Zagreb:20270111T123000
+DESCRIPTION:Source: TED 846036-2026. Published by source: 04 Dec 2026 · L
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
+ igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
+ k\, but your calendar app may show changes with a delay. Only the origina
+ l notice is binding: https://ted.europa.eu/en/notice/-/detail/846036-2026
+ . No guarantee of completeness or accuracy. As published: 11 Jan 2027\, 1
+ 2:00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/846036-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d2b292930b992e0f@library.spudsignal.com
+SEQUENCE:0
+DTSTAMP:20261207T063430Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[Check source] Deadline: Izrada 4 istražne geotermalne bušotine 
+ – projektiranje\, nabava materijala i izrada istražnih bušotina po pr
+ incipu „ključ u ruke“
+DTSTART;TZID=Europe/Zagreb:20270111T120000
+DTEND;TZID=Europe/Zagreb:20270111T123000
+DESCRIPTION:Source: TED 842072-2026. Published by source: 03 Dec 2026 · L
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
+ igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
+ k\, but your calendar app may show changes with a delay. Only the origina
+ l notice is binding: https://ted.europa.eu/en/notice/-/detail/842072-2026
+ . No guarantee of completeness or accuracy. As published: 11 Jan 2027\, 1
+ 2:00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/842072-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:368db92497e3aa91@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Deadline: THT10 Steam Gathering System
 DTSTART;TZID=Atlantic/Reykjavik:20270112T140000
 DTEND;TZID=Atlantic/Reykjavik:20270112T143000
 DESCRIPTION:Source: TED 803586-2026. Published by source: 18 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/803586-2026
@@ -681,7 +817,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:77ba882e50cc7ac4@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[Check source] Deadline: PROIECTAREA si EXECUTIA LUCRARILOR pentru
   obiectivul de investitii: CENTRALA TERMICA GEOTERMALA IN INCINTA OBIECTI
@@ -689,7 +825,7 @@ SUMMARY:[Check source] Deadline: PROIECTAREA si EXECUTIA LUCRARILOR pentru
 DTSTART;TZID=Europe/Bucharest:20270122T150000
 DTEND;TZID=Europe/Bucharest:20270122T153000
 DESCRIPTION:Source: TED 821927-2026. Published by source: 26 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar feed is refreshed by SpudSignal on each weekly chec
  k\, but your calendar app may show changes with a delay. Only the origina
  l notice is binding: https://ted.europa.eu/en/notice/-/detail/821927-2026
@@ -712,7 +848,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7b5311b7bce42b93@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261108T201956Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Schulhaus Langwiesen Erweiter
  ung und Sanierung\; BKP 242 Erdsonden
@@ -743,7 +879,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4d8245a64661a9ca@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261108T201956Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Travaux de rénovation énerg
  étique et mise en place d’un système de chauffage par géothermie sur
@@ -775,7 +911,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:00be19d0c9c0cbfd@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261108T201956Z
 SUMMARY:[CANCELLED] [Check source] Deadline: SYNERGYS PROJECT: LONG LEAD I
  TEMS (LLI) - LINER HANGER AND INSTALLATION SERVICES
@@ -806,7 +942,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:59eca9045bac22e1@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261108T201956Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Réalisation d'un champ de so
  ndes géothermiques verticales et de son réseau de distribution de surfa
@@ -838,7 +974,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7095f2787aa83db3@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261113T211435Z
 SUMMARY:[CANCELLED] [Check source] Deadline: SYNERGYS PROJECT: LONG LEAD I
  TEMS (LLI) - WELLHEAD AND FRAC TREE SYSTEMS
@@ -869,7 +1005,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3a5d2c3eb36bebba@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261113T211435Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Erdwärmesondenfeld für kalt
  es Nahwärmenetz in Linnich-Süd
@@ -900,7 +1036,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4100e4cedb042af9@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261113T211435Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Marché de maîtrise d'oeuvre
   pour la réalisation d'un puits de prospection géothermique sur le sect
@@ -932,7 +1068,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7bded30fa2266c1c@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261113T211435Z
 SUMMARY:[CANCELLED] [Check source] Requests to participate: Planungsleistu
  ngen Wärmenetz Bauabschnitte 2027–2029\; Aschheim\, Feldkirchen\, Kirc
@@ -964,7 +1100,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:253e005b3f55f334@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261113T211435Z
 SUMMARY:[CANCELLED] [Check source] Deadline: SZP/243-277/2026 - Dostawa sy
  stemu do pomiaru rozkładu i zmian temperatury w odwiertach geotermalnych
@@ -996,7 +1132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:798e608fb28b08cb@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261113T211435Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Neubau Ruwertalschule in Wald
  rach
@@ -1027,7 +1163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d6aceeed5e1cf4bd@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Appel à projets FEDER 2026 
  – Création ou extension des installations de distribution et productio
@@ -1062,7 +1198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f0353bf382e57b2b@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[CANCELLED] [Check source] Deadline: La présente consultation con
  cerne la mission de Maitrise d’œuvre complète\, découpée en tranche
@@ -1097,7 +1233,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6b774d72bcf5d7f5@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Maîtrise d'oeuvre pour la ge
  stion des installations de surface du réseau de chaleur UniGéo
@@ -1128,7 +1264,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4fd50c9eb94424d6@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Servicii de proiectare şi Ex
  ecuţie lucrări pentru obiectivul: “Creșterea producției de energie 
@@ -1161,7 +1297,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c063c46f5a23a0b2@library.spudsignal.com
 SEQUENCE:2
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Etude et accompagnement sur l
  es forages Les Cybéliades et Hélions II
@@ -1192,7 +1328,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1d1fcdf4e5f90302@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Stimulering Duurzame Energiep
  roductie en Klimaattransitie (SDE++)
@@ -1225,7 +1361,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0eb0e95523645031@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Resource assessment for deep 
  sedimentary and basement reservoirs
@@ -1259,7 +1395,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ffefc6bd40ec17bb@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261108T201956Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Távhőszolgáltatási rendsz
  er kialakítása Kabán
@@ -1291,7 +1427,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:41cabab7a5f09b40@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261108T201956Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Prestations d’accompagnemen
  t à Maîtrise d’Ouvrage pour la gestion du Syndicat Intercommunal pour
@@ -1323,7 +1459,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fbe0bf1d339c6850@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261108T201956Z
 SUMMARY:[CANCELLED] [Check source] Deadline: „Realizace vrtů pro systé
  my BTES2 a BTES3 projektu SYNERGYS a vrtů BTES3-U4H projektu USES4HEAT
@@ -1355,7 +1491,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:803c662051981e98@library.spudsignal.com
 SEQUENCE:2
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Travaux de Création d'une ce
  ntrale de géothermie sur sonde et travaux de remplacement des émetteurs
@@ -1387,7 +1523,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3942db59a0569a17@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[CANCELLED] [Check source] Requests to participate: Bohrplatzerric
  htung zur Explorationsbohrung Geothermie Marzahn im Rahmen eines Gesamtpr
@@ -1419,7 +1555,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d1a2305da5242137@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[CANCELLED] [Check source] Requests to participate: Fernwärmeverb
  undleitungstrasse Laufzorn II nach Laufzorn I der Erdwärme II GmbH und C
@@ -1451,7 +1587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0c87fc4157e326c0@library.spudsignal.com
 SEQUENCE:2
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: PUITS DE PRODUCTION GEOTHERMI
  QUE DE VILLETANEUSE FOURNITURE D'UNE ELECTROPOMPE DE PRODUCTION IMMERGEE
@@ -1482,7 +1618,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:82be64efeab79612@library.spudsignal.com
 SEQUENCE:2
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Rénovation énergétique d'u
  n ensemble de bâtiments communaux et réalisation d'une installation de 
@@ -1514,7 +1650,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:06fd138aa75e9be4@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Wykonanie otworów geotermaln
  ych Kutno GT-1 i Kutno GT-2\, dla Inwestycji pn.: BUDOWA CIEPŁOWNI GEOTE
@@ -1546,7 +1682,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dadbf94b3d55275a@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Requests to participate: Framework Agre
  ement regarding the supply of Heat Exchangers for Geothermal Projects
@@ -1578,7 +1714,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3c97938c6f31d0cc@library.spudsignal.com
 SEQUENCE:2
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261113T211435Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Single-Party Framework for Wo
  rks-Related Technical Services in Geothermal Engineering Consultancy at G
@@ -1613,7 +1749,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0dc12863fa50d657@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Requests to participate: Forschungsbohr
  ung Münster - Teil 1 Bohrkontraktor
@@ -1644,7 +1780,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5fbc2426027d65b6@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Geothermal Consultancy Servic
  es for University Hospital Galway
@@ -1675,7 +1811,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:50fb456c6fff3b64@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Maintenance and repair of dia
  phragms
@@ -1707,7 +1843,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:76d3e3d4f7f4b6c3@library.spudsignal.com
 SEQUENCE:2
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[CANCELLED] [Check source] Deadline: Travaux de rénovation énerg
  étique avec la mise en place d'une PAC Géothermique sur sondes vertical
@@ -1737,9 +1873,40 @@ DESCRIPTION:Re-check the deadline on the original notice before submitting
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:33fedeabccf98de1@library.spudsignal.com
+SEQUENCE:1
+DTSTAMP:20261207T063430Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[CANCELLED] [Check source] Deadline: Geotermikus hőenergia beszer
+ zés Szegedi Szakképzés
+DTSTART;TZID=Europe/Budapest:20261202T100000
+DTEND;TZID=Europe/Budapest:20261202T103000
+DESCRIPTION:CANCELLED – removed from the SpudSignal list on 07 Dec 2026:
+  deadline passed 02 Dec 2026\, 10:00 CET. Source: TED 759601-2026. Publis
+ hed by source: 02 Nov 2026 · Last checked by SpudSignal: 02 Dec 2026. De
+ adlines can change through corrigenda. This calendar feed is refreshed by
+  SpudSignal on each weekly check\, but your calendar app may show changes
+  with a delay. Only the original notice is binding: https://ted.europa.eu
+ /en/notice/-/detail/759601-2026. No guarantee of completeness or accuracy
+ . As published: 02 Dec 2026\, 10:00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/759601-2026
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b23794cd7971dbe3@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: SZP/243-277/2026 - Dostawa sy
  stemu do pomiaru rozkładu i zmian temperatury w odwiertach geotermalnych
@@ -1771,7 +1938,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3271aefb65e558b2@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[CANCELLED] [Check source] Deadline: PHSG Gossau - BKP 242 Erdwär
  mesonden				
@@ -1790,6 +1957,38 @@ DESCRIPTION:CANCELLED – removed from the SpudSignal list on 02 Dec 2026:
   23:59 CET.
 URL:https://www.simap.ch/de/project-detail/4a531af0-0afd-4088-9c1d-1a194b8
  2e6fa#publication/8387d283-d92a-4596-8278-f9a3616bb3b5
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Re-check the deadline on the original notice before submitting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:586d99079d0ef1cd@library.spudsignal.com
+SEQUENCE:1
+DTSTAMP:20261207T063430Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[CANCELLED] [Check source] Requests to participate: Bohrplatzerric
+ htung zur Explorationsbohrung Geothermie Marzahn im Rahmen eines Gesamtpr
+ ojektes
+DTSTART;TZID=Europe/Berlin:20261204T120000
+DTEND;TZID=Europe/Berlin:20261204T123000
+DESCRIPTION:CANCELLED – removed from the SpudSignal list on 07 Dec 2026:
+  deadline passed 04 Dec 2026\, 12:00 CET. Source: TED 807413-2026. Publis
+ hed by source: 20 Nov 2026 · Last checked by SpudSignal: 02 Dec 2026. De
+ adlines can change through corrigenda. This calendar feed is refreshed by
+  SpudSignal on each weekly check\, but your calendar app may show changes
+  with a delay. Only the original notice is binding: https://ted.europa.eu
+ /en/notice/-/detail/807413-2026. No guarantee of completeness or accuracy
+ . As published: 04 Dec 2026\, 12:00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/807413-2026
 STATUS:CANCELLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
