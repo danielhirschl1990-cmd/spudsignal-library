@@ -25,7 +25,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:d01c30182b220cd9@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T063430Z
 LAST-MODIFIED:20261115T165821Z
 SUMMARY:[Check source] Requests to participate: SV-KWE-261112-003 - TW - G
  eothermie Michaelibad - Sicherheits- und Gesundheitsschutzkoordination (S
@@ -33,12 +33,12 @@ SUMMARY:[Check source] Requests to participate: SV-KWE-261112-003 - TW - G
 DTSTART;TZID=Europe/Berlin:20261214T100000
 DTEND;TZID=Europe/Berlin:20261214T103000
 DESCRIPTION:Source: TED 790186-2026. Published by source: 13 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
- \, subscribe to the feed: https://spudsignal.com/tenders/deadline
- s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti
- ce/-/detail/790186-2026. No guarantee of completeness or accuracy. As pub
- lished: 14 Dec 2026\, 10:00 CET.
+ \, subscribe to the feed: https://spudsignal.com/tenders/deadlines.ics. O
+ nly the original notice is binding: https://ted.europa.eu/en/notice/-/det
+ ail/790186-2026. No guarantee of completeness or accuracy. As published: 
+ 14 Dec 2026\, 10:00 CET.
 URL:https://ted.europa.eu/en/notice/-/detail/790186-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

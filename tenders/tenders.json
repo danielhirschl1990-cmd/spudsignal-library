@@ -1,68 +1,7 @@
 {
- "generated": "2026-12-02T08:17+01:00",
+ "generated": "2026-12-07T07:34+01:00",
  "note": "As published by source, no guarantee – check the original.",
  "entries": [
-  {
-   "uid": "33fedeabccf98de1",
-   "kind": "tender",
-   "src": "TED",
-   "id": "TED 759601-2026",
-   "title": "Geotermikus hőenergia beszerzés Szegedi Szakképzés",
-   "title_official": null,
-   "buyer": "Szegedi Szakképzési Centrum",
-   "country": "HU",
-   "tz": "Europe/Budapest",
-   "deadline_iso": "2026-12-02T10:00:00+01:00",
-   "deadline_utc": "2026-12-02T09:00:00Z",
-   "deadline_txt": "02 Dec 2026, 10:00 CET",
-   "deadline_label": null,
-   "time_note": null,
-   "tags": [
-    "Other"
-   ],
-   "cpv": [
-    "09320000"
-   ],
-   "url": "https://ted.europa.eu/en/notice/-/detail/759601-2026",
-   "checked": "2026-12-02",
-   "flag": null,
-   "first_seen": "2026-11-08",
-   "change": null,
-   "accessed": "2026-12-02",
-   "audience": [],
-   "audience_status": "unassigned"
-  },
-  {
-   "uid": "586d99079d0ef1cd",
-   "kind": "tender",
-   "src": "TED",
-   "id": "TED 807413-2026",
-   "title": "Bohrplatzerrichtung zur Explorationsbohrung Geothermie Marzahn im Rahmen eines Gesamtprojektes",
-   "title_official": null,
-   "buyer": "BEW Berliner Energie und Wärme GmbH",
-   "country": "DE",
-   "tz": "Europe/Berlin",
-   "deadline_iso": "2026-12-04T12:00:00+01:00",
-   "deadline_utc": "2026-12-04T11:00:00Z",
-   "deadline_txt": "04 Dec 2026, 12:00 CET",
-   "deadline_label": "Requests to participate",
-   "time_note": null,
-   "tags": [
-    "Other"
-   ],
-   "cpv": [
-    "45113000",
-    "45255500"
-   ],
-   "url": "https://ted.europa.eu/en/notice/-/detail/807413-2026",
-   "checked": "2026-12-02",
-   "flag": null,
-   "first_seen": "2026-11-22",
-   "change": null,
-   "accessed": "2026-12-02",
-   "audience": [],
-   "audience_status": "unassigned"
-  },
   {
    "uid": "061f0cb82b9176bf",
    "kind": "tender",
@@ -83,11 +22,11 @@
    ],
    "cpv": [],
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108789",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-15",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -115,11 +54,11 @@
     "45262212"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/766383-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-08",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -146,11 +85,11 @@
     "45331000"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/775181-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-15",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -179,11 +118,11 @@
     "76460000"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/781999-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-15",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -209,11 +148,11 @@
     "71321200"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/755201-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-01",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [
     "Engineering & Services"
    ],
@@ -241,11 +180,11 @@
     "45000000"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/752632-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-01",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [
     "Drilling"
    ],
@@ -277,11 +216,11 @@
     "45251141"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/798417-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-22",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -308,11 +247,11 @@
     "71317210"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/790186-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-15",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -346,7 +285,7 @@
     "76300000"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/836256-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-22",
    "change": {
@@ -358,7 +297,7 @@
     "notice_url": "https://ted.europa.eu/en/notice/-/detail/836256-2026",
     "new": "15 Dec 2026, 10:00 CET"
    },
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -386,11 +325,41 @@
     "71351730"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/794245-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-22",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
+   "audience": [],
+   "audience_status": "unassigned"
+  },
+  {
+   "uid": "0f7a3172f43162d8",
+   "kind": "tender",
+   "src": "TED",
+   "id": "TED 841886-2026",
+   "title": "ECHANGEUR GEOTHERMAL à PLAQUES DE 8MW EN TITANE",
+   "title_official": null,
+   "buyer": "GEOCOUL (92)",
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "deadline_iso": "2026-12-17T12:00:00+01:00",
+   "deadline_utc": "2026-12-17T11:00:00Z",
+   "deadline_txt": "17 Dec 2026, 12:00 CET",
+   "deadline_label": "Requests to participate",
+   "time_note": null,
+   "tags": [
+    "Other"
+   ],
+   "cpv": [
+    "42511100"
+   ],
+   "url": "https://ted.europa.eu/en/notice/-/detail/841886-2026",
+   "checked": "2026-12-07",
+   "flag": null,
+   "first_seen": "2026-12-07",
+   "change": null,
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -414,11 +383,11 @@
    ],
    "cpv": [],
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111813",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-22",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -444,11 +413,11 @@
     "45251141"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/809843-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-22",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -476,7 +445,7 @@
     "45251250"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/816807-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-08",
    "change": {
@@ -488,12 +457,108 @@
     "notice_url": "https://ted.europa.eu/en/notice/-/detail/816807-2026",
     "new": "21 Dec 2026, 11:00 CET"
    },
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [
     "Drilling",
     "Equipment"
    ],
    "audience_status": "reviewed"
+  },
+  {
+   "uid": "b6771c1af5f045ad",
+   "kind": "tender",
+   "src": "TED",
+   "id": "TED 831437-2026",
+   "title": "Leistungsstufe 1 - Vor-, Entwurfs-, Genehmigungsplanung (Basisbeauftragung) Leistungsstufe 2 - Vorbereitung- und Mitwirkung bei der Vergabe Leistungsstufe 3 - Planungsbegleitung der Errichterfirmen",
+   "title_official": null,
+   "buyer": "Geohardt GmbH",
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "deadline_iso": "2026-12-30T15:00:00+01:00",
+   "deadline_utc": "2026-12-30T14:00:00Z",
+   "deadline_txt": "30 Dec 2026, 15:00 CET",
+   "deadline_label": "Requests to participate",
+   "time_note": null,
+   "tags": [
+    "Other"
+   ],
+   "cpv": [
+    "71300000",
+    "71320000",
+    "71340000"
+   ],
+   "url": "https://ted.europa.eu/en/notice/-/detail/831437-2026",
+   "checked": "2026-12-07",
+   "flag": null,
+   "first_seen": "2026-12-07",
+   "change": null,
+   "accessed": "2026-12-07",
+   "audience": [],
+   "audience_status": "unassigned"
+  },
+  {
+   "uid": "ce2a1de2b2d5dd2a",
+   "kind": "tender",
+   "src": "TED",
+   "id": "TED 831819-2026",
+   "title": "VE 24 Thermalwasser-Wärmeübertrager",
+   "title_official": null,
+   "buyer": "Energie und Wasser Potsdam GmbH",
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "deadline_iso": "2027-01-04T12:00:00+01:00",
+   "deadline_utc": "2027-01-04T11:00:00Z",
+   "deadline_txt": "4 Jan 2027, 12:00 CET",
+   "deadline_label": null,
+   "time_note": null,
+   "tags": [
+    "Other"
+   ],
+   "cpv": [
+    "42511100",
+    "42510000"
+   ],
+   "url": "https://ted.europa.eu/en/notice/-/detail/831819-2026",
+   "checked": "2026-12-07",
+   "flag": null,
+   "first_seen": "2026-12-07",
+   "change": null,
+   "accessed": "2026-12-07",
+   "audience": [],
+   "audience_status": "unassigned"
+  },
+  {
+   "uid": "c71e441dcb23fe95",
+   "kind": "tender",
+   "src": "TED",
+   "id": "TED 834726-2026",
+   "title": "SYNERGYS PROJECT: WIRELINE LOGGING",
+   "title_official": null,
+   "buyer": "Univerzita Karlova",
+   "country": "CZ",
+   "tz": "Europe/Prague",
+   "deadline_iso": "2027-01-06T10:00:00+01:00",
+   "deadline_utc": "2027-01-06T09:00:00Z",
+   "deadline_txt": "6 Jan 2027, 10:00 CET",
+   "deadline_label": null,
+   "time_note": null,
+   "tags": [
+    "Other"
+   ],
+   "cpv": [
+    "76440000",
+    "76000000",
+    "71351000",
+    "76460000"
+   ],
+   "url": "https://ted.europa.eu/en/notice/-/detail/834726-2026",
+   "checked": "2026-12-07",
+   "flag": null,
+   "first_seen": "2026-12-07",
+   "change": null,
+   "accessed": "2026-12-07",
+   "audience": [],
+   "audience_status": "unassigned"
   },
   {
    "uid": "d2bbd53b6c34045e",
@@ -517,11 +582,89 @@
     "45000000"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/801899-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-22",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
+   "audience": [],
+   "audience_status": "unassigned"
+  },
+  {
+   "uid": "41f97888d2e6dd85",
+   "kind": "tender",
+   "src": "TED",
+   "id": "TED 846036-2026",
+   "title": "Izrada 4 istražne geotermalne bušotine – projektiranje, nabava materijala i izrada istražnih bušotina po principu „ključ u ruke“",
+   "title_official": null,
+   "buyer": "Agencija za ugljikovodike",
+   "country": "HR",
+   "tz": "Europe/Zagreb",
+   "deadline_iso": "2027-01-11T12:00:00+01:00",
+   "deadline_utc": "2027-01-11T11:00:00Z",
+   "deadline_txt": "11 Jan 2027, 12:00 CET",
+   "deadline_label": null,
+   "time_note": null,
+   "tags": [
+    "Other"
+   ],
+   "cpv": [
+    "45255110",
+    "45250000",
+    "45255121",
+    "76431000",
+    "71320000",
+    "76470000",
+    "76441000",
+    "76442000",
+    "76411000",
+    "76420000"
+   ],
+   "url": "https://ted.europa.eu/en/notice/-/detail/846036-2026",
+   "checked": "2026-12-07",
+   "flag": null,
+   "first_seen": "2026-12-07",
+   "change": null,
+   "accessed": "2026-12-07",
+   "audience": [],
+   "audience_status": "unassigned"
+  },
+  {
+   "uid": "d2b292930b992e0f",
+   "kind": "tender",
+   "src": "TED",
+   "id": "TED 842072-2026",
+   "title": "Izrada 4 istražne geotermalne bušotine – projektiranje, nabava materijala i izrada istražnih bušotina po principu „ključ u ruke“",
+   "title_official": null,
+   "buyer": "Agencija za ugljikovodike",
+   "country": "HR",
+   "tz": "Europe/Zagreb",
+   "deadline_iso": "2027-01-11T12:00:00+01:00",
+   "deadline_utc": "2027-01-11T11:00:00Z",
+   "deadline_txt": "11 Jan 2027, 12:00 CET",
+   "deadline_label": null,
+   "time_note": null,
+   "tags": [
+    "Other"
+   ],
+   "cpv": [
+    "45255110",
+    "45250000",
+    "45255121",
+    "76431000",
+    "71320000",
+    "76470000",
+    "76441000",
+    "76442000",
+    "76411000",
+    "76420000"
+   ],
+   "url": "https://ted.europa.eu/en/notice/-/detail/842072-2026",
+   "checked": "2026-12-07",
+   "flag": null,
+   "first_seen": "2026-12-07",
+   "change": null,
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -552,11 +695,11 @@
     "45321000"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/803586-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-11-22",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   },
@@ -583,11 +726,11 @@
     "71321200"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/821927-2026",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-12-02",
    "change": null,
-   "accessed": "2026-12-02",
+   "accessed": "2026-12-07",
    "audience": [],
    "audience_status": "unassigned"
   }
@@ -1067,6 +1210,34 @@
    "src": "simap",
    "id": "simap 46554-01",
    "country": "CH",
+   "kind": "tender"
+  },
+  {
+   "uid": "33fedeabccf98de1",
+   "status": "removed",
+   "gone": "2026-12-07",
+   "reason": "deadline passed 02 Dec 2026, 10:00 CET",
+   "title": "Geotermikus hőenergia beszerzés Szegedi Szakképzés",
+   "url": "https://ted.europa.eu/en/notice/-/detail/759601-2026",
+   "deadline_iso": "2026-12-02T10:00:00+01:00",
+   "deadline_txt": "02 Dec 2026, 10:00 CET",
+   "src": "TED",
+   "id": "TED 759601-2026",
+   "country": "HU",
+   "kind": "tender"
+  },
+  {
+   "uid": "586d99079d0ef1cd",
+   "status": "removed",
+   "gone": "2026-12-07",
+   "reason": "deadline passed 04 Dec 2026, 12:00 CET",
+   "title": "Bohrplatzerrichtung zur Explorationsbohrung Geothermie Marzahn im Rahmen eines Gesamtprojektes",
+   "url": "https://ted.europa.eu/en/notice/-/detail/807413-2026",
+   "deadline_iso": "2026-12-04T12:00:00+01:00",
+   "deadline_txt": "04 Dec 2026, 12:00 CET",
+   "src": "TED",
+   "id": "TED 807413-2026",
+   "country": "DE",
    "kind": "tender"
   }
  ]
