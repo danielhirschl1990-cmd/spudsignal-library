@@ -1,98 +1,7 @@
 {
- "generated": "2026-12-07T07:34+01:00",
+ "generated": "2026-12-07T20:21+01:00",
  "note": "As published by source, no guarantee – check the original.",
  "entries": [
-  {
-   "uid": "061f0cb82b9176bf",
-   "kind": "tender",
-   "src": "BOAMP",
-   "id": "BOAMP 26-108789",
-   "title": "étude de faisabilité géothermique et stratégie énergétique patrimoniale  - Analyse des synergies avec le développement photovoltaïque",
-   "title_official": null,
-   "buyer": "Fondation Bon Sauveur d'Alby",
-   "country": "FR",
-   "tz": "Europe/Paris",
-   "deadline_iso": "2026-12-07T12:00:00+01:00",
-   "deadline_utc": "2026-12-07T11:00:00Z",
-   "deadline_txt": "07 Dec 2026, 12:00 CET",
-   "deadline_label": null,
-   "time_note": null,
-   "tags": [
-    "Other"
-   ],
-   "cpv": [],
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108789",
-   "checked": "2026-12-07",
-   "flag": null,
-   "first_seen": "2026-11-15",
-   "change": null,
-   "accessed": "2026-12-07",
-   "audience": [],
-   "audience_status": "unassigned"
-  },
-  {
-   "uid": "9bb8bc940f00ee6c",
-   "kind": "tender",
-   "src": "TED",
-   "id": "TED 766383-2026",
-   "title": "SV-KWE-261103-004 - TW - Geothermie Michaelibad - Wärmestation - Spezialtiefbau Baugrube",
-   "title_official": null,
-   "buyer": "SWM Services GmbH",
-   "country": "DE",
-   "tz": "Europe/Berlin",
-   "deadline_iso": "2026-12-07T13:00:00+01:00",
-   "deadline_utc": "2026-12-07T12:00:00Z",
-   "deadline_txt": "07 Dec 2026, 13:00 CET",
-   "deadline_label": "Requests to participate",
-   "time_note": null,
-   "tags": [
-    "Other"
-   ],
-   "cpv": [
-    "45112000",
-    "45262210",
-    "45262212"
-   ],
-   "url": "https://ted.europa.eu/en/notice/-/detail/766383-2026",
-   "checked": "2026-12-07",
-   "flag": null,
-   "first_seen": "2026-11-08",
-   "change": null,
-   "accessed": "2026-12-07",
-   "audience": [],
-   "audience_status": "unassigned"
-  },
-  {
-   "uid": "7ead6eb08485a1d8",
-   "kind": "tender",
-   "src": "TED",
-   "id": "TED 775181-2026",
-   "title": "Anlagenbau Kompressionswärmepumpe",
-   "title_official": null,
-   "buyer": "GTU Geothermie Unterschleißheim AG",
-   "country": "DE",
-   "tz": "Europe/Berlin",
-   "deadline_iso": "2026-12-07T13:00:00+01:00",
-   "deadline_utc": "2026-12-07T12:00:00Z",
-   "deadline_txt": "07 Dec 2026, 13:00 CET",
-   "deadline_label": "Requests to participate",
-   "time_note": null,
-   "tags": [
-    "Other"
-   ],
-   "cpv": [
-    "45317200",
-    "45331000"
-   ],
-   "url": "https://ted.europa.eu/en/notice/-/detail/775181-2026",
-   "checked": "2026-12-07",
-   "flag": null,
-   "first_seen": "2026-11-15",
-   "change": null,
-   "accessed": "2026-12-07",
-   "audience": [],
-   "audience_status": "unassigned"
-  },
   {
    "uid": "4d64898b82a9eb0a",
    "kind": "tender",
@@ -621,45 +530,6 @@
     "76420000"
    ],
    "url": "https://ted.europa.eu/en/notice/-/detail/846036-2026",
-   "checked": "2026-12-07",
-   "flag": null,
-   "first_seen": "2026-12-07",
-   "change": null,
-   "accessed": "2026-12-07",
-   "audience": [],
-   "audience_status": "unassigned"
-  },
-  {
-   "uid": "d2b292930b992e0f",
-   "kind": "tender",
-   "src": "TED",
-   "id": "TED 842072-2026",
-   "title": "Izrada 4 istražne geotermalne bušotine – projektiranje, nabava materijala i izrada istražnih bušotina po principu „ključ u ruke“",
-   "title_official": null,
-   "buyer": "Agencija za ugljikovodike",
-   "country": "HR",
-   "tz": "Europe/Zagreb",
-   "deadline_iso": "2027-01-11T12:00:00+01:00",
-   "deadline_utc": "2027-01-11T11:00:00Z",
-   "deadline_txt": "11 Jan 2027, 12:00 CET",
-   "deadline_label": null,
-   "time_note": null,
-   "tags": [
-    "Other"
-   ],
-   "cpv": [
-    "45255110",
-    "45250000",
-    "45255121",
-    "76431000",
-    "71320000",
-    "76470000",
-    "76441000",
-    "76442000",
-    "76411000",
-    "76420000"
-   ],
-   "url": "https://ted.europa.eu/en/notice/-/detail/842072-2026",
    "checked": "2026-12-07",
    "flag": null,
    "first_seen": "2026-12-07",
@@ -1227,6 +1097,48 @@
    "kind": "tender"
   },
   {
+   "uid": "9bb8bc940f00ee6c",
+   "status": "removed",
+   "gone": "2026-12-07",
+   "reason": "deadline passed 07 Dec 2026, 13:00 CET",
+   "title": "SV-KWE-261103-004 - TW - Geothermie Michaelibad - Wärmestation - Spezialtiefbau Baugrube",
+   "url": "https://ted.europa.eu/en/notice/-/detail/766383-2026",
+   "deadline_iso": "2026-12-07T13:00:00+01:00",
+   "deadline_txt": "07 Dec 2026, 13:00 CET",
+   "src": "TED",
+   "id": "TED 766383-2026",
+   "country": "DE",
+   "kind": "tender"
+  },
+  {
+   "uid": "061f0cb82b9176bf",
+   "status": "removed",
+   "gone": "2026-12-07",
+   "reason": "deadline passed 07 Dec 2026, 12:00 CET",
+   "title": "étude de faisabilité géothermique et stratégie énergétique patrimoniale  - Analyse des synergies avec le développement photovoltaïque",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108789",
+   "deadline_iso": "2026-12-07T12:00:00+01:00",
+   "deadline_txt": "07 Dec 2026, 12:00 CET",
+   "src": "BOAMP",
+   "id": "BOAMP 26-108789",
+   "country": "FR",
+   "kind": "tender"
+  },
+  {
+   "uid": "7ead6eb08485a1d8",
+   "status": "removed",
+   "gone": "2026-12-07",
+   "reason": "deadline passed 07 Dec 2026, 13:00 CET",
+   "title": "Anlagenbau Kompressionswärmepumpe",
+   "url": "https://ted.europa.eu/en/notice/-/detail/775181-2026",
+   "deadline_iso": "2026-12-07T13:00:00+01:00",
+   "deadline_txt": "07 Dec 2026, 13:00 CET",
+   "src": "TED",
+   "id": "TED 775181-2026",
+   "country": "DE",
+   "kind": "tender"
+  },
+  {
    "uid": "586d99079d0ef1cd",
    "status": "removed",
    "gone": "2026-12-07",
@@ -1238,6 +1150,20 @@
    "src": "TED",
    "id": "TED 807413-2026",
    "country": "DE",
+   "kind": "tender"
+  },
+  {
+   "uid": "d2b292930b992e0f",
+   "status": "removed",
+   "gone": "2026-12-07",
+   "reason": "replaced by TED 846036-2026 (same procedure)",
+   "title": "Izrada 4 istražne geotermalne bušotine – projektiranje, nabava materijala i izrada istražnih bušotina po principu „ključ u ruke“",
+   "url": "https://ted.europa.eu/en/notice/-/detail/842072-2026",
+   "deadline_iso": "2027-01-11T12:00:00+01:00",
+   "deadline_txt": "11 Jan 2027, 12:00 CET",
+   "src": "TED",
+   "id": "TED 842072-2026",
+   "country": "HR",
    "kind": "tender"
   }
  ]
