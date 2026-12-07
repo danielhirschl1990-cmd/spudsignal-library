@@ -19,11 +19,18 @@ document.getElementById('hstat').textContent=D.length+' plants in '+Object.keys(
 var m=L.map('tlmap',{scrollWheelZoom:false,zoomSnap:0.25}).setView([50.6,10.4],5.75);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(m);
 var b=L.latLngBounds(D.map(function(x){return [x.lat,x.lon];}));m.fitBounds(b.pad(0.15));
-D.forEach(function(x){
+function info(x){
   var cap=[];if(x.h!=null)cap.push(fmt(x.h)+' MW heat');if(x.p!=null)cap.push(fmt(x.p)+' MW power');
   var st=x.e?'Shut down in '+x.e:(shut(x)?'Shut down (year not published)':'');
-  var h='<b>'+esc(x.n)+'</b><br>'+esc(TYPE[x.t]||'')+', '+esc(x.s)+'<br>In operation since '+x.y+(cap.length?'<br>'+cap.join(', '):'')+(st?'<br>'+st:'')+(x.c?'<br><i>'+esc(x.c)+'</i>':'')+(x.u?'<br><a href="'+esc(x.u)+'" target="_blank" rel="noopener">Source'+(x.sn?': '+esc(x.sn):'')+'</a>':'');
-  x._m=L.circleMarker([x.lat,x.lon],{radius:6,weight:2}).bindPopup(h,{maxWidth:280});
+  return '<b>'+esc(x.n)+'</b><br>'+esc(TYPE[x.t]||'')+', '+esc(x.s)+'<br>In operation since '+x.y+(cap.length?'<br>'+cap.join(', '):'')+(st?'<br>'+st:'')+(x.c?'<br><i>'+esc(x.c)+'</i>':'')+(x.u?'<br><a href="'+esc(x.u)+'" target="_blank" rel="noopener">Source'+(x.sn?': '+esc(x.sn):'')+'</a>':'');
+}
+/* plants at the same coordinates share one popup listing all of them up to the shown year */
+var cur=Y1;
+D.forEach(function(x){
+  var k=x.lat+','+x.lon;
+  x._m=L.circleMarker([x.lat,x.lon],{radius:6,weight:2}).bindPopup(function(){
+    return D.filter(function(o){return o.lat+','+o.lon===k&&o.y<=cur;}).map(info).join('<hr style="border:0;border-top:1px solid #D5DEE6;margin:6px 0">');
+  },{maxWidth:280,maxHeight:320});
 });
 function style(x,y){
   var off=gone(x,y);
@@ -34,7 +41,7 @@ function style(x,y){
 var sl=document.getElementById('sl'),yr=document.getElementById('yr'),btn=document.getElementById('play');
 sl.min=Y0;sl.max=Y1;sl.step=1;sl.value=Y1;
 function show(y){
-  y=+y;yr.textContent=y;var n=0,h=0,p=0,nw=[];
+  y=+y;cur=y;yr.textContent=y;var n=0,h=0,p=0,nw=[];
   D.forEach(function(x){
     if(x.y<=y){
       if(!m.hasLayer(x._m))x._m.addTo(m);
@@ -53,7 +60,7 @@ var timer=null;
 function stop(){clearInterval(timer);timer=null;btn.textContent='Play';}
 btn.addEventListener('click',function(){
   if(timer){stop();return;}
-  if(+sl.value>=Y1)sl.value=Y0-1;
+  if(+sl.value>=Y1){sl.value=Y0;show(Y0);}
   btn.textContent='Pause';
   timer=setInterval(function(){var v=+sl.value+1;if(v>Y1){stop();return;}sl.value=v;show(v);},650);
 });
@@ -102,5 +109,5 @@ keys.forEach(function(k){var o=S[k];t2+='<tr><td>'+esc(k)+'</td><td class="n">'+
 document.getElementById('t-s').innerHTML=t2+'</tbody></table>';
 
 var q=(location.hash.match(/year=(\d{4})/)||[])[1];
-show(q&&+q>=Y0&&+q<=Y1?+q:Y1);
+var y0=q&&+q>=Y0&&+q<=Y1?+q:Y1;sl.value=y0;show(y0);
 })();
