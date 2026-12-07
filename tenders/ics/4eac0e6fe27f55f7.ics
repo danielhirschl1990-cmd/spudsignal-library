@@ -25,7 +25,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:4eac0e6fe27f55f7@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T192153Z
 LAST-MODIFIED:20261122T163114Z
 SUMMARY:[Check source] Deadline: Travaux pour l'installation de géothermi
  e sur sondes en complément de la boucle d'eau tempérée sur le Campus M
@@ -33,12 +33,12 @@ SUMMARY:[Check source] Deadline: Travaux pour l'installation de géothermi
 DTSTART;TZID=Europe/Paris:20261218T170000
 DTEND;TZID=Europe/Paris:20261218T173000
 DESCRIPTION:Source: BOAMP 26-111813. Published by source: 17 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
- \, subscribe to the feed: https://spudsignal.com/tenders/deadline
- s.ics. Only the original notice is binding: https://www.boamp.fr/pages/av
- is/?q=idweb:26-111813. No guarantee of completeness or accuracy. As publi
- shed: 18 Dec 2026\, 17:00 CET.
+ \, subscribe to the feed: https://spudsignal.com/tenders/deadlines.ics. O
+ nly the original notice is binding: https://www.boamp.fr/pages/avis/?q=id
+ web:26-111813. No guarantee of completeness or accuracy. As published: 18
+  Dec 2026\, 17:00 CET.
 URL:https://www.boamp.fr/pages/avis/?q=idweb:26-111813
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

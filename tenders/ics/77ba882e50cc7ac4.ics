@@ -25,7 +25,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:77ba882e50cc7ac4@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T192153Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[Check source] Deadline: PROIECTAREA si EXECUTIA LUCRARILOR pentru
   obiectivul de investitii: CENTRALA TERMICA GEOTERMALA IN INCINTA OBIECTI
@@ -33,12 +33,12 @@ SUMMARY:[Check source] Deadline: PROIECTAREA si EXECUTIA LUCRARILOR pentru
 DTSTART;TZID=Europe/Bucharest:20270122T150000
 DTEND;TZID=Europe/Bucharest:20270122T153000
 DESCRIPTION:Source: TED 821927-2026. Published by source: 26 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
- \, subscribe to the feed: https://spudsignal.com/tenders/deadline
- s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti
- ce/-/detail/821927-2026. No guarantee of completeness or accuracy. As pub
- lished: 22 Jan 2027\, 14:00 CET (notice: 15:00 UTC+02:00).
+ \, subscribe to the feed: https://spudsignal.com/tenders/deadlines.ics. O
+ nly the original notice is binding: https://ted.europa.eu/en/notice/-/det
+ ail/821927-2026. No guarantee of completeness or accuracy. As published: 
+ 22 Jan 2027\, 14:00 CET (notice: 15:00 UTC+02:00).
 URL:https://ted.europa.eu/en/notice/-/detail/821927-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

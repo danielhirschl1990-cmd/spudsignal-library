@@ -25,19 +25,19 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:134f041368647f35@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T192153Z
 LAST-MODIFIED:20261101T221916Z
 SUMMARY:[Check source] Deadline: New Building 07B / Cost Group 241 / Geoth
  ermal Boreholes
 DTSTART;TZID=Europe/Zurich:20261208T235900
 DTEND;TZID=Europe/Zurich:20261209T002900
 DESCRIPTION:Source: TED 752632-2026. Published by source: 29 Oct 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
- \, subscribe to the feed: https://spudsignal.com/tenders/deadline
- s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti
- ce/-/detail/752632-2026. No guarantee of completeness or accuracy. As pub
- lished: 08 Dec 2026\, 23:59 CET.
+ \, subscribe to the feed: https://spudsignal.com/tenders/deadlines.ics. O
+ nly the original notice is binding: https://ted.europa.eu/en/notice/-/det
+ ail/752632-2026. No guarantee of completeness or accuracy. As published: 
+ 08 Dec 2026\, 23:59 CET.
 URL:https://ted.europa.eu/en/notice/-/detail/752632-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
