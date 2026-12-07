@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Brussels
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
-TZID:Europe/Paris
+TZID:Europe/Prague
 BEGIN:DAYLIGHT
 TZOFFSETFROM:+0100
 TZOFFSETTO:+0200
@@ -23,23 +23,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:061f0cb82b9176bf@library.spudsignal.com
+UID:c71e441dcb23fe95@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
-LAST-MODIFIED:20261115T165821Z
-SUMMARY:[Check source] Deadline: étude de faisabilité géothermique et s
- tratégie énergétique patrimoniale  - Analyse des synergies avec le dé
- veloppement photovoltaïque
-DTSTART;TZID=Europe/Paris:20261207T120000
-DTEND;TZID=Europe/Paris:20261207T123000
-DESCRIPTION:Source: BOAMP 26-108789. Published by source: 09 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+DTSTAMP:20261207T192153Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[Check source] Deadline: SYNERGYS PROJECT: WIRELINE LOGGING
+DTSTART;TZID=Europe/Prague:20270106T100000
+DTEND;TZID=Europe/Prague:20270106T103000
+DESCRIPTION:Source: TED 834726-2026. Published by source: 01 Dec 2026 · L
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
- \, subscribe to the feed: https://spudsignal.com/tenders/deadline
- s.ics. Only the original notice is binding: https://www.boamp.fr/pages/av
- is/?q=idweb:26-108789. No guarantee of completeness or accuracy. As publi
- shed: 07 Dec 2026\, 12:00 CET.
-URL:https://www.boamp.fr/pages/avis/?q=idweb:26-108789
+ \, subscribe to the feed: https://spudsignal.com/tenders/deadlines.ics. O
+ nly the original notice is binding: https://ted.europa.eu/en/notice/-/det
+ ail/834726-2026. No guarantee of completeness or accuracy. As published: 
+ 6 Jan 2027\, 10:00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/834726-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
