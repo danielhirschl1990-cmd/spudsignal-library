@@ -23,22 +23,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:586d99079d0ef1cd@library.spudsignal.com
+UID:b6771c1af5f045ad@library.spudsignal.com
 SEQUENCE:0
-DTSTAMP:20261202T071735Z
-LAST-MODIFIED:20261122T163114Z
-SUMMARY:[Check source] Requests to participate: Bohrplatzerrichtung zur Ex
- plorationsbohrung Geothermie Marzahn im Rahmen eines Gesamtprojektes
-DTSTART;TZID=Europe/Berlin:20261204T120000
-DTEND;TZID=Europe/Berlin:20261204T123000
-DESCRIPTION:Source: TED 807413-2026. Published by source: 20 Nov 2026 · L
- ast checked by SpudSignal: 02 Dec 2026. Deadlines can change through corr
+DTSTAMP:20261207T192153Z
+LAST-MODIFIED:20261207T063430Z
+SUMMARY:[Check source] Requests to participate: Leistungsstufe 1 - Vor-\, 
+ Entwurfs-\, Genehmigungsplanung (Basisbeauftragung) Leistungsstufe 2 - Vo
+ rbereitung- und Mitwirkung bei der Vergabe Leistungss
+DTSTART;TZID=Europe/Berlin:20261230T150000
+DTEND;TZID=Europe/Berlin:20261230T153000
+DESCRIPTION:Source: TED 831437-2026. Published by source: 30 Nov 2026 · L
+ ast checked by SpudSignal: 07 Dec 2026. Deadlines can change through corr
  igenda. This calendar entry does NOT update itself. For automatic updates
- \, subscribe to the feed: https://spudsignal.com/tenders/deadline
- s.ics. Only the original notice is binding: https://ted.europa.eu/en/noti
- ce/-/detail/807413-2026. No guarantee of completeness or accuracy. As pub
- lished: 04 Dec 2026\, 12:00 CET.
-URL:https://ted.europa.eu/en/notice/-/detail/807413-2026
+ \, subscribe to the feed: https://spudsignal.com/tenders/deadlines.ics. O
+ nly the original notice is binding: https://ted.europa.eu/en/notice/-/det
+ ail/831437-2026. No guarantee of completeness or accuracy. As published: 
+ 30 Dec 2026\, 15:00 CET.
+URL:https://ted.europa.eu/en/notice/-/detail/831437-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
