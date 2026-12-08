@@ -371,11 +371,11 @@ class Check:
                 pass
 
     def timeline(self):
-        """The time-lapse (map/timeline/) must match the Operating plants layer of the live map:
+        """The History time-lapse (analysis/) must match the Operating plants layer of the live map:
         every plant taken from the map ('mid') must still be there, at the same position.
         Map plants that are not in the time-lapse only give a warning (new plants are added
         to the time-lapse after their start year is checked)."""
-        rel = "map/timeline/data.js"
+        rel = "analysis/data.js"
         if not self.exists(rel):
             return
         try:
