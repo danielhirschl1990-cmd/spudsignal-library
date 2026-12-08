@@ -90,7 +90,16 @@ cy.querySelectorAll('.hit').forEach(function(r){var y=+r.getAttribute('data-y');
   r.addEventListener('mousemove',function(e){var l=cnt[y];tipOn(e,'<b>'+y+'</b>: '+l.length+' new'+(l.length?'<br>'+l.map(function(x){return esc(x.n.replace(/\s*\(.*$/,''));}).join('<br>'):''));});
   r.addEventListener('mouseleave',tipOff);
   r.addEventListener('click',function(){stop();sl.value=y;show(y);document.getElementById('tlmap').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});});});
-function hl(y){cy.querySelectorAll('.bar').forEach(function(p){p.classList.toggle('on',+p.getAttribute('data-y')===y);});}
+function hl(y){
+  /* the charts grow with the time-lapse: later years fade out, the line stops at the shown year */
+  cy.querySelectorAll('.bar').forEach(function(p){var b=+p.getAttribute('data-y');p.classList.toggle('on',b===y);p.classList.toggle('fut',b>y);});
+  var c=document.getElementById('c-c');if(!c||!c.querySelector('#tlcr'))return;
+  var i=Math.max(0,Math.min(years.length-1,y-Y0)),x=L0+i*bw+bw/2,yy=T0+ph-ph*cum[i]/mC;
+  c.querySelector('#tlcr').setAttribute('width',x+1);
+  var dot=c.querySelector('#tldot');dot.setAttribute('cx',x);dot.setAttribute('cy',yy);
+  var lab=c.querySelector('#tllab');lab.textContent=fmt(cum[i])+' MW';
+  var right=x>W-120;lab.setAttribute('x',right?x-8:x+8);lab.setAttribute('y',yy-8);lab.setAttribute('text-anchor',right?'end':'start');
+}
 var t='<table class="tl-t"><thead><tr><th>Year</th><th class="n">New</th><th>Plants</th></tr></thead><tbody>';
 years.forEach(function(y){if(cnt[y].length)t+='<tr><td>'+y+'</td><td class="n">'+cnt[y].length+'</td><td>'+cnt[y].map(function(x){return esc(x.n);}).join('; ')+'</td></tr>';});
 document.getElementById('t-y').innerHTML=t+'</tbody></table>';
@@ -98,7 +107,7 @@ document.getElementById('t-y').innerHTML=t+'</tbody></table>';
 /* cumulative heat */
 var mC=Math.ceil(run/100)*100;var s2='<svg class="ch" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Line chart of summed heat capacity by year">'+axis(mC,100,'');
 var d='';years.forEach(function(y,i){var x=L0+i*bw+bw/2,yy=T0+ph-ph*cum[i]/mC;d+=(i?'L':'M')+x.toFixed(1)+','+yy.toFixed(1);});
-s2+='<path class="ln" d="'+d+'"/><text x="'+(W-R0)+'" y="'+(T0+ph-ph*run/mC-8)+'" text-anchor="end" style="fill:#0F2A3D;font-weight:600">'+fmt(run)+' MW</text><line class="xh" id="xh" y1="'+T0+'" y2="'+(T0+ph)+'" style="display:none"/><rect class="hit" id="ch2" x="'+L0+'" y="'+T0+'" width="'+pw+'" height="'+ph+'"/></svg>';
+s2+='<defs><clipPath id="tlclip"><rect id="tlcr" x="0" y="0" width="'+W+'" height="'+H+'"/></clipPath></defs><path class="ln" clip-path="url(#tlclip)" d="'+d+'"/><circle id="tldot" r="4" fill="#0F2A3D"/><text id="tllab" style="fill:#0F2A3D;font-weight:600"></text><line class="xh" id="xh" y1="'+T0+'" y2="'+(T0+ph)+'" style="display:none"/><rect class="hit" id="ch2" x="'+L0+'" y="'+T0+'" width="'+pw+'" height="'+ph+'"/></svg>';
 var cc=document.getElementById('c-c');cc.innerHTML=s2;
 var t3='<table class="tl-t"><thead><tr><th>Year</th><th class="n">Added, MW heat</th><th class="n">Running sum, MW heat</th></tr></thead><tbody>';
 years.forEach(function(y,i){var a=cnt[y].reduce(function(z,x){return z+(x.h||0);},0);if(a)t3+='<tr><td>'+y+'</td><td class="n">'+fmt(a)+'</td><td class="n">'+fmt(cum[i])+'</td></tr>';});
