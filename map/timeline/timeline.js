@@ -2,18 +2,20 @@
 'use strict';
 var D=(window.SS_TL||[]).slice().sort(function(a,b){return a.y-b.y;});
 if(!D.length)return;
-var Y0=D[0].y, NOW=new Date().getFullYear(), Y1=Math.max(D[D.length-1].y,Math.min(NOW,2100));
+var CHECKED=2026; /* year of the last full check; the slider ends here, not at today's date */
+var Y0=D[0].y, Y1=Math.max(D[D.length-1].y,CHECKED);
 var NAVY='#0F2A3D', ORANGE='#E97828', GREY='#8A9AA8';
 var fmt=function(v){return (Math.round(v*10)/10).toLocaleString('en-GB');};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
 var TYPE={heat:'Heat plant',chp:'Heat and power plant',power:'Power plant',deep_bhe:'Deep borehole heat exchanger'};
 var powOn=function(x,y){return !!(x.p&&x.ps&&x.ps<=y&&!(x.pe&&y>=x.pe));};
 var shut=function(x){return x.st==='shut_down';};
-var gone=function(x,y){return x.e?y>=x.e:(shut(x)&&y>=Y1);};
+var gone=function(x,y){return x.e?y>=x.e:shut(x);};
 
 /* header stat */
 var states={};D.forEach(function(x){states[x.s]=1;});
-document.getElementById('hstat').textContent=D.length+' plants in '+Object.keys(states).length+' states, from '+Y0+' to today.';
+var nowN=D.filter(function(x){return !gone(x,Y1);}).length;
+document.getElementById('hstat').textContent=D.length+' plants in '+Object.keys(states).length+' states since '+Y0+', '+nowN+' of them in operation today.';
 
 /* map */
 var m=L.map('tlmap',{scrollWheelZoom:false,zoomSnap:0.25}).setView([50.6,10.4],5.75);
@@ -58,11 +60,11 @@ function show(y){
   hl(y);
 }
 var timer=null;
-function stop(){clearInterval(timer);timer=null;btn.textContent='Play';}
+function stop(){clearInterval(timer);timer=null;btn.textContent='Play';btn.setAttribute('aria-pressed','false');yr.setAttribute('aria-live','polite');}
 btn.addEventListener('click',function(){
   if(timer){stop();return;}
   if(+sl.value>=Y1){sl.value=Y0;show(Y0);}
-  btn.textContent='Pause';
+  btn.textContent='Pause';btn.setAttribute('aria-pressed','true');yr.setAttribute('aria-live','off');
   timer=setInterval(function(){var v=+sl.value+1;if(v>Y1){stop();return;}sl.value=v;show(v);},650);
 });
 sl.addEventListener('input',function(){stop();show(sl.value);});
@@ -87,7 +89,7 @@ s+='</svg>';var cy=document.getElementById('c-y');cy.innerHTML=s;
 cy.querySelectorAll('.hit').forEach(function(r){var y=+r.getAttribute('data-y');
   r.addEventListener('mousemove',function(e){var l=cnt[y];tipOn(e,'<b>'+y+'</b>: '+l.length+' new'+(l.length?'<br>'+l.map(function(x){return esc(x.n.replace(/\s*\(.*$/,''));}).join('<br>'):''));});
   r.addEventListener('mouseleave',tipOff);
-  r.addEventListener('click',function(){stop();sl.value=y;show(y);document.getElementById('tlmap').scrollIntoView({behavior:'smooth',block:'center'});});});
+  r.addEventListener('click',function(){stop();sl.value=y;show(y);document.getElementById('tlmap').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});});});
 function hl(y){cy.querySelectorAll('.bar').forEach(function(p){p.classList.toggle('on',+p.getAttribute('data-y')===y);});}
 var t='<table class="tl-t"><thead><tr><th>Year</th><th class="n">New</th><th>Plants</th></tr></thead><tbody>';
 years.forEach(function(y){if(cnt[y].length)t+='<tr><td>'+y+'</td><td class="n">'+cnt[y].length+'</td><td>'+cnt[y].map(function(x){return esc(x.n);}).join('; ')+'</td></tr>';});
@@ -98,6 +100,9 @@ var mC=Math.ceil(run/100)*100;var s2='<svg class="ch" viewBox="0 0 '+W+' '+H+'" 
 var d='';years.forEach(function(y,i){var x=L0+i*bw+bw/2,yy=T0+ph-ph*cum[i]/mC;d+=(i?'L':'M')+x.toFixed(1)+','+yy.toFixed(1);});
 s2+='<path class="ln" d="'+d+'"/><text x="'+(W-R0)+'" y="'+(T0+ph-ph*run/mC-8)+'" text-anchor="end" style="fill:#0F2A3D;font-weight:600">'+fmt(run)+' MW</text><line class="xh" id="xh" y1="'+T0+'" y2="'+(T0+ph)+'" style="display:none"/><rect class="hit" id="ch2" x="'+L0+'" y="'+T0+'" width="'+pw+'" height="'+ph+'"/></svg>';
 var cc=document.getElementById('c-c');cc.innerHTML=s2;
+var t3='<table class="tl-t"><thead><tr><th>Year</th><th class="n">Added, MW heat</th><th class="n">Running sum, MW heat</th></tr></thead><tbody>';
+years.forEach(function(y,i){var a=cnt[y].reduce(function(z,x){return z+(x.h||0);},0);if(a)t3+='<tr><td>'+y+'</td><td class="n">'+fmt(a)+'</td><td class="n">'+fmt(cum[i])+'</td></tr>';});
+document.getElementById('t-c').innerHTML=t3+'</tbody></table>';
 var hit=cc.querySelector('#ch2'),xh=cc.querySelector('#xh'),svg=cc.querySelector('svg');
 hit.addEventListener('mousemove',function(e){var r=svg.getBoundingClientRect();var px=(e.clientX-r.left)*W/r.width;var i=Math.max(0,Math.min(years.length-1,Math.floor((px-L0)/bw)));var x=L0+i*bw+bw/2;xh.setAttribute('x1',x);xh.setAttribute('x2',x);xh.style.display='';tipOn(e,'<b>'+years[i]+'</b>: '+fmt(cum[i])+' MW heat');});
 hit.addEventListener('mouseleave',function(){xh.style.display='none';tipOff();});
