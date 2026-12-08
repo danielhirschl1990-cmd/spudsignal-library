@@ -370,10 +370,42 @@ class Check:
             except (ValueError, IndexError):
                 pass
 
+    def timeline(self):
+        """The time-lapse (map/timeline/) must match the Operating plants layer of the live map:
+        every plant taken from the map ('mid') must still be there, at the same position.
+        Map plants that are not in the time-lapse only give a warning (new plants are added
+        to the time-lapse after their start year is checked)."""
+        rel = "map/timeline/data.js"
+        if not self.exists(rel):
+            return
+        try:
+            tl = json.loads(self.read(rel).split("=", 1)[1].strip().rstrip(";"))
+            ops = json.loads(self.read("map/testlayers.js").split("=", 1)[1].strip().rstrip(";"))["operating"]
+        except (ValueError, KeyError, IndexError) as e:
+            self.err(f"{rel}: cannot read time-lapse or map data ({e})")
+            return
+        by_id = {o["id"]: o for o in ops}
+        used = set()
+        for t in tl:
+            mid = t.get("mid")
+            if not mid:
+                continue
+            o = by_id.get(mid)
+            if not o:
+                self.err(f"{rel}: '{t.get('n')}' points to map plant {mid}, which is no longer on the map")
+                continue
+            used.add(mid)
+            if abs(o["lat"] - t["lat"]) > 1e-6 or abs(o["lon"] - t["lon"]) > 1e-6:
+                self.err(f"{rel}: '{t.get('n')}' is not at the same position as map plant {mid}")
+        for cc in sorted({t.get("cc", "DE") for t in tl}):
+            missing = [o["name"] for o in ops if o.get("country", "DE") == cc and o["id"] not in used]
+            if missing:
+                self.warnings.append(f"{rel}: {len(missing)} operating plant(s) in {cc} on the map but not in the time-lapse: " + "; ".join(missing))
+
     def run(self):
         for step in (self.forbidden_paths, self.placeholders, self.pages,
                      self.counts, self.map_data, self.links, self.data_files, self.home,
-                     self.freshness):
+                     self.freshness, self.timeline):
             step()
         return self.errors
 
