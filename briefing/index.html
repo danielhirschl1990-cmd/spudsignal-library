@@ -41,6 +41,7 @@ main.ss-main{padding-top:4px}.ss-head-plain{margin-top:0}html,body{max-width:100
 .chip{display:inline-block;font-size:11px;font-weight:bold;letter-spacing:.04em;text-transform:uppercase;border-radius:4px;padding:2px 7px;border:1.4px solid var(--navy);white-space:nowrap}
 .chip.ex{background:var(--navy);color:#fff}.chip.te{background:#F2C230}.chip.pr{background:#fff}
 .dp .meta{margin:4px 0 8px;font-size:12.5px;color:#4a6072}
+.dp .flag{display:inline-block;margin:0 0 8px;font-size:12px;font-weight:bold;border:1.4px dashed #8FA3B5;border-radius:4px;padding:2px 8px;color:#4a6072;background:#fff}
 .dp .sl{margin:0 0 8px;font-size:14.5px;line-height:1.5}
 .dp .sh{margin:0;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#4a6072}
 .dp ul{margin:3px 0 8px;padding-left:18px;font-size:12.5px;line-height:1.45}.dp ul a{color:var(--navy);overflow-wrap:anywhere}
@@ -105,11 +106,13 @@ function doc(){
  var ps=sel.map(function(id){return all.filter(function(p){return p.id===id})[0]}).filter(Boolean);
  if(!ps.length){$('doc').innerHTML='<p class="dempty">Select projects above to build the briefing.</p>';return}
  var h='<table class="run"><thead><tr><td><p class="drun"><b>SpudSignal</b> project briefing · '+today()+' · spudsignal.com</p></td></tr></thead><tbody><tr><td>';
- h+='<div class="dcov"><div><div class="br"><img src="/map/logo-v3-dark.png" alt="" width="28" height="28">SpudSignal</div><p class="k">Project briefing</p><h2>Deep geothermal: '+ps.length+' selected project'+(ps.length>1?'s':'')+'</h2><p class="st">As of '+today()+'. Built from public sources, each entry checked against its primary source.</p></div><div class="dqr">'+$('bfqr').innerHTML+'Live map and updates: spudsignal.com</div></div>';
+ h+='<div class="dcov"><div><div class="br"><img src="/map/logo-v3-dark.png" alt="" width="28" height="28">SpudSignal</div><p class="k">Project briefing</p><h2>Deep geothermal: '+ps.length+' selected project'+(ps.length>1?'s':'')+'</h2><p class="st">As of '+today()+'. Built from public sources. Each entry shows its sources and the date it was last checked.</p></div><div class="dqr">'+$('bfqr').innerHTML+'Live map and updates: spudsignal.com</div></div>';
  h+='<div class="dbody"><ol class="dtoc">'+ps.map(function(p){return '<li>'+esc(p.name)+' ('+esc(cn(p))+')</li>'}).join('')+'</ol>';
  ps.forEach(function(p,i){var ss=srcs(p),ck=fd(p.checked),ch=fd(p.changed);
   h+='<section class="dp"><div class="top"><h3><span class="num">'+(i+1)+'</span>'+esc(p.name)+'</h3>'+chip(p)+'</div>';
   h+='<p class="meta">'+esc(cn(p))+(ck?' · Last checked at source: '+ck:'')+(ch?' · Status changed: '+ch:'')+'</p>';
+  var fl=[];if(p.status_open||p.status_label)fl.push(p.status_label||'Status open, not verified');if(p.paused_chip)fl.push(p.paused_chip);
+  if(fl.length)h+='<p class="flag">'+fl.map(esc).join(' · ')+'</p>';
   h+='<p class="sl">'+esc(p.status_line)+'</p>';
   if(ss.length)h+='<p class="sh">Sources</p><ul>'+ss.map(function(s){return '<li><a href="'+esc(s.url)+'" rel="noopener">'+esc(s.name||s.url)+'</a><span class="u">'+esc(s.url)+'</span></li>'}).join('')+'</ul>';
   if(p.page&&p.page.charAt(0)==='/')h+='<p class="pg">Full entry with updates: <a href="https://spudsignal.com'+esc(p.page)+'?utm_source=briefing&amp;utm_medium=pdf">spudsignal.com'+esc(p.page)+'</a></p>';
