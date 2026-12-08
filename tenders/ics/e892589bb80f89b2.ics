@@ -25,7 +25,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:e892589bb80f89b2@library.spudsignal.com
 SEQUENCE:1
-DTSTAMP:20261202T071735Z
+DTSTAMP:20261207T192153Z
 LAST-MODIFIED:20261202T071735Z
 SUMMARY:[Check source] Deadline: Wykonanie otworów geotermalnych Kutno GT
  -1 i Kutno GT-2\, dla Inwestycji pn.: BUDOWA CIEPŁOWNI GEOTERMALNEJ W KU
@@ -33,12 +33,12 @@ SUMMARY:[Check source] Deadline: Wykonanie otworów geotermalnych Kutno GT
 DTSTART;TZID=Europe/Warsaw:20261215T100000
 DTEND;TZID=Europe/Warsaw:20261215T103000
 DESCRIPTION:Source: TED 836256-2026 (orig. 801779-2026). Published by sour
- ce: 02 Dec 2026 · Last checked by SpudSignal: 02 Dec 2026. Deadlines can
+ ce: 02 Dec 2026 · Last checked by SpudSignal: 07 Dec 2026. Deadlines can
   change through corrigenda. This calendar entry does NOT update itself. F
- or automatic updates\, subscribe to the feed: https://library.spudsignal.
- com/tenders/deadlines.ics. Only the original notice is binding: https://t
- ed.europa.eu/en/notice/-/detail/836256-2026. No guarantee of completeness
-  or accuracy. As published: 15 Dec 2026\, 10:00 CET.
+ or automatic updates\, subscribe to the feed: https://spudsignal.com/tend
+ ers/deadlines.ics. Only the original notice is binding: https://ted.europ
+ a.eu/en/notice/-/detail/836256-2026. No guarantee of completeness or accu
+ racy. As published: 15 Dec 2026\, 10:00 CET.
 URL:https://ted.europa.eu/en/notice/-/detail/836256-2026
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
