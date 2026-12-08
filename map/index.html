@@ -175,7 +175,7 @@ return {s,html:`<svg width="${s}" height="${s}"><circle cx="${s/2}" cy="${s/2}" 
 const layer=window.SSLAYER=window.L.markerClusterGroup({maxClusterRadius:35,spiderfyOnMaxZoom:true,showCoverageOnHover:false,iconCreateFunction:c=>{const cnt={};c.getAllChildMarkers().forEach(k=>cnt[k.options.sstype]=(cnt[k.options.sstype]||0)+1);const d=donut(cnt,c.getChildCount());return window.L.divIcon({html:d.html,className:'',iconSize:[d.s,d.s]})}}).addTo(m);
 
 const TL=window.SS_TEST||{active:[],operating:[]};window.SSTEST_MARKERS={};
-/* "changed" = ISO date on which the status line of an entry last changed after a check at the source (not the same as "checked") */
+/* "changed" = ISO date on which an entry went live or its status line last changed after a check at the source (not the same as "checked"); "change_kind":"new" marks entries that went live on that date */
 const CHG_DAYS=30;function chgRecent(x){if(!x.changed)return false;const d=new Date(x.changed+'T00:00:00');return d<=TODAY&&(TODAY-d)/864e5<=CHG_DAYS}
 const CHG_N=TL.active.concat(TL.operating).filter(chgRecent).length;if(!CHG_N)on.chg=0;
 const HEXP="12,1.6 21.2,6.9 21.2,17.1 12,22.4 2.8,17.1 2.8,6.9";
@@ -195,7 +195,7 @@ function moreSrc(p){const xs=p.sources||[];if(!xs.length)return '';return `<deta
 function tblock(p){let h=`<b class="hd">${esc(p.name)}</b><div class="st">${esc(p.stage)}${p.status_open&&p.status_label?` <span class="chip">${esc(p.status_label)}</span>`:''}</div>`;
  if(p.paused_chip)h+=`<div><span class="chip paused">${esc(p.paused_chip)}</span></div>`;
  if(p.status_line)h+=`<div class="sl">${esc(p.status_line)}</div>`;
- if(p.changed)h+=`<div class="upd">Updated ${licDate(p.changed)}</div>`;
+ if(p.changed)h+=`<div class="upd">${p.change_kind==='new'?'New on the map':'Status updated'} · ${licDate(p.changed)}</div>`;
  if(p.source_url)h+=`<div class="src">Source: <a href="${esc(p.source_url)}" target="_blank" rel="noopener">${esc(p.source_name||p.source_url)}</a></div>`;
  if(p.page)h+=`<div class="pbtn"><a href="${esc(p.page)}"><b>Project page</b> <span aria-hidden="true">→</span></a></div>`;h+=moreSrc(p);if(p.location_note)h+=`<div class="ln">${esc(p.location_note)}</div>`;return h}
 const MONS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -240,7 +240,7 @@ document.getElementById('types').innerHTML=Object.keys(C).map(t=>`<label><input 
 {const tc=testCounts();document.getElementById('types').insertAdjacentHTML('beforeend',`<label><input type="checkbox" checked data-t="active">${hexS('outline',16,false,false)}${LBT.active} <span>(${tc.active})</span></label>`+`<label><input type="checkbox" data-t="operating">${opS(16,false)}${LBT.operating} <span>(${tc.operating})</span></label>`+`<label><input type="checkbox"${on.licence?' checked':''} data-t="licence">${licS(16)}${LBT.licence} <span>(${LIC.length})</span></label>`);}
 document.querySelectorAll('[data-t]').forEach(i=>i.onchange=()=>{on[i.dataset.t]=i.checked?1:0;draw()});
 /* switch only appears when at least one entry changed in the last 30 days */
-if(CHG_N){document.getElementById('types').insertAdjacentHTML('afterend',`<div id="chgbox"><h3>Changes</h3><label><input type="checkbox" id="chg"${on.chg?' checked':''}>Changed in the last ${CHG_DAYS} days <span>(${CHG_N})</span></label><p class="audnote">Projects and plants whose status changed after a check at the source. Other pins are hidden while this is on.</p></div>`);document.getElementById('chg').onchange=e=>{on.chg=e.target.checked?1:0;draw()}}
+if(CHG_N){document.getElementById('types').insertAdjacentHTML('afterend',`<div id="chgbox"><h3>Changes</h3><label><input type="checkbox" id="chg"${on.chg?' checked':''}>Changed in the last ${CHG_DAYS} days <span>(${CHG_N})</span></label><p class="audnote">Projects and plants that are new on the map or whose status changed after a check at the source. Each pin says which. Other pins are hidden while this is on.</p></div>`);document.getElementById('chg').onchange=e=>{on.chg=e.target.checked?1:0;draw()}}
 const ce=document.getElementById('ctys');ce.innerHTML='<button class="on" data-c="*">All</button>'+ctys.map(c=>`<button data-c="${c}" title="${c}">${CN[c]||c}</button>`).join('');
 ce.onclick=e=>{const c=e.target.dataset.c;if(!c)return;if(c=='*')sel=new Set(ctys);else sel=new Set([c]);ce.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.c==c));draw()};
 function paintAud(){document.getElementById("aud-all").setAttribute("aria-pressed",audSel.length?"false":"true");document.querySelectorAll("#audrow [data-v]").forEach(b=>b.setAttribute("aria-pressed",audSel.includes(b.dataset.v)?"true":"false"));}
