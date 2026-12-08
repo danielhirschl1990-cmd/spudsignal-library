@@ -84,7 +84,7 @@ body.has-appnav,main.ss-main,.bf{padding:0!important;margin:0!important;max-widt
 <ul class="bflist" id="bflist" aria-label="Projects"><li class="bfnone">Loading projects.</li></ul>
 <fieldset class="bfmode"><legend>Format</legend><label><input type="radio" name="bfm" value="full" checked> <b>Full</b> <span>status, check date and every source</span></label><label><input type="radio" name="bfm" value="short"> <b>Short</b> <span>the essentials, one main source per project</span></label></fieldset>
 <div class="bfact"><span class="cnt" id="bfcnt" aria-live="polite">0 of 15 selected</span><button class="bfbtn" id="bfgo" type="button" disabled>Save as PDF</button><button class="bfbtn sec" id="bfclr" type="button">Clear</button></div><p class="bfhint">Opens the print dialog. Choose "Save as PDF" as the printer. On a phone, use Share in the print view, then save to Files. The limit is 15 projects per briefing.</p>
-<div class="bfwarn" id="bfwarn" hidden role="status"><p><b>This browser did not open the print dialog.</b> Browsers inside apps (LinkedIn, mail and chat apps) often block it. Open this page in Safari or Chrome and try again. Your selection is kept in the link.</p><button class="bfbtn sec" id="bfcopy" type="button">Copy link</button></div>
+<div class="bfwarn" id="bfwarn" hidden role="status"><p><b>This browser did not open the print dialog.</b> Browsers inside apps (LinkedIn, mail and chat apps) and pages started from the home screen often block it. Open this page in Safari or Chrome and try again. Your selection is kept in the link.</p><button class="bfbtn sec" id="bfshare" type="button" hidden>Share or open link</button> <button class="bfbtn sec" id="bfcopy" type="button">Copy link</button></div>
 </div>
 <h2 class="bfprev">Preview</h2>
 <div id="doc"><p class="dempty">Select projects above to build the briefing.</p></div>
@@ -151,6 +151,7 @@ $('bfgo').addEventListener('click',function(){if(!sel.length)return;try{if(windo
  var opened=false,on=function(){opened=true};window.addEventListener('beforeprint',on,{once:true});$('bfwarn').hidden=true;
  try{window.print()}catch(e){}
  setTimeout(function(){window.removeEventListener('beforeprint',on);if(!opened){$('bfwarn').hidden=false;$('bfwarn').scrollIntoView({block:'nearest'})}},1500)});
+if(navigator.share){$('bfshare').hidden=false;$('bfshare').addEventListener('click',function(){navigator.share({title:'SpudSignal briefing',url:location.href}).catch(function(){})})}
 $('bfcopy').addEventListener('click',function(){var b=this,u=location.href;function ok(){b.textContent='Link copied'}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(ok,function(){});else{var i=document.createElement('input');i.value=u;document.body.appendChild(i);i.select();try{document.execCommand('copy');ok()}catch(e){}i.remove()}});
 load();draw();
 })();
