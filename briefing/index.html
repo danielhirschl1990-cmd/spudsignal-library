@@ -13,6 +13,8 @@ main.ss-main{padding-top:4px}.ss-head-plain{margin-top:0}html,body{max-width:100
 .bflist input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:var(--navy)}
 .bflist .n{font-weight:bold;color:var(--navy)}.bflist .m{display:block;color:#4a6072;font-size:12.5px}
 .bflist li.off label{cursor:not-allowed;opacity:.5}
+.bfmode{border:0;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}.bfmode legend{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#4a6072;padding:0;margin:0 0 5px}
+.bfmode label{flex:1 1 240px;display:flex;gap:8px;align-items:baseline;background:#fff;border:1px solid var(--gb);border-radius:8px;padding:9px 12px;font-size:14px;cursor:pointer;color:var(--navy)}.bfmode label:has(input:checked){border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}.bfmode input{accent-color:var(--navy);margin:0;flex:none}.bfmode span{color:#4a6072;font-size:12.5px}
 .bfnone{padding:14px;color:#4a6072;font-size:14px}
 .bfact{position:sticky;bottom:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:#F4F6F8;padding:10px 0;margin:8px 0 0}
 .bfact .cnt{font-weight:bold;color:var(--navy);font-size:15px}.bfact .cnt.full{color:#a34a05}
@@ -49,12 +51,19 @@ main.ss-main{padding-top:4px}.ss-head-plain{margin-top:0}html,body{max-width:100
 .dp .pg{font-size:12.5px;margin:0 0 6px}.dp .pg a{color:var(--navy);font-weight:bold}
 .dend{break-inside:avoid;margin-top:18px;border-left:4px solid var(--orange);background:#F4F6F8;padding:12px 14px;border-radius:0 6px 6px 0;font-size:13px;line-height:1.5}
 .dend b{font-size:14.5px}.dend p{margin:0 0 6px}.dend p:last-child{margin:0;color:#4a6072;font-size:11.5px}
+#doc.short .dcov{padding:14px 20px 12px;align-items:center}#doc.short .dcov .k{margin:8px 0 2px}#doc.short .dcov h2{font-size:20px}#doc.short .dcov .st{margin:4px 0 0;font-size:11.5px}
+#doc.short .dqr{width:64px;font-size:8.5px}#doc.short .dqr svg{width:64px;height:64px;margin-bottom:3px}
+#doc.short .dbody{padding:2px 20px 14px}#doc.short .dp{padding:7px 0 0;margin-top:7px}#doc.short .dp:first-child{border-top:0}
+#doc.short .dp h3{font-size:12.5px}#doc.short .chip{font-size:8.5px;padding:1px 5px}#doc.short .dp .flag{font-size:9.5px;margin:2px 0 0;padding:0 5px}
+#doc.short .dp .sl{font-size:10.5px;line-height:1.38;margin:2px 0 2px}#doc.short .dp .src{font-size:9.5px;line-height:1.35;margin:0;color:#4a6072}#doc.short .dp .src a{color:var(--navy)}
+#doc.short .dend{margin-top:10px;padding:7px 10px;font-size:9.5px;line-height:1.4}#doc.short .dend b{font-size:10.5px}#doc.short .dend p{margin:0 0 3px}#doc.short .dend p:last-child{font-size:8.5px}
 .dempty{padding:26px 28px;color:#4a6072;font-size:14.5px}
 @media(max-width:600px){.dcov{padding:20px 16px 18px;flex-direction:column}.dcov h2{font-size:23px}.dbody{padding:4px 16px 18px}.dtoc{columns:1}.bflist{max-height:320px}.bfact{padding:8px 0}}
 @media(max-width:760px){.bfact{bottom:calc(64px + env(safe-area-inset-bottom,0px));flex-wrap:nowrap;gap:8px}.bfact .cnt{font-size:13.5px;flex:1 1 auto}.bfbtn{padding:10px 14px;font-size:14px;white-space:nowrap}}
 .drun+*{margin-top:0}
 @page{size:A4;margin:14mm 14mm 14mm}
 @media print{
+#doc.short .drun{margin-bottom:6px}
 html,body{background:#fff!important;overflow:visible!important}
 .appnav,.skip,.ss-head,.subtabs,.bfpick,.bfprev,footer.ss-foot{display:none!important}
 body.has-appnav,main.ss-main,.bf{padding:0!important;margin:0!important;max-width:none!important}
@@ -72,6 +81,7 @@ body.has-appnav,main.ss-main,.bf{padding:0!important;margin:0!important;max-widt
 <p class="lead">Pick up to 15 projects from the SpudSignal map and save them as one document: current status, last check date and every source, ready to print or send. Free, no sign-up.</p>
 <div class="bfbar"><input id="bfq" type="search" placeholder="Search project or operator" aria-label="Search projects"><select id="bfc" aria-label="Country"><option value="">All countries</option></select><select id="bfs" aria-label="Stage"><option value="">All stages</option></select></div>
 <ul class="bflist" id="bflist" aria-label="Projects"><li class="bfnone">Loading projects.</li></ul>
+<fieldset class="bfmode"><legend>Format</legend><label><input type="radio" name="bfm" value="full" checked> <b>Full</b> <span>status, check date and every source</span></label><label><input type="radio" name="bfm" value="short"> <b>Short</b> <span>the essentials, one main source per project</span></label></fieldset>
 <div class="bfact"><span class="cnt" id="bfcnt" aria-live="polite">0 of 15 selected</span><button class="bfbtn" id="bfgo" type="button" disabled>Save as PDF</button><button class="bfbtn sec" id="bfclr" type="button">Clear</button></div><p class="bfhint">Opens the print dialog. Choose "Save as PDF" as the printer. The limit is 15 projects per briefing.</p>
 </div>
 <h2 class="bfprev">Preview</h2>
@@ -85,7 +95,7 @@ body.has-appnav,main.ss-main,.bf{padding:0!important;margin:0!important;max-widt
 var MAX=15,CN={DE:'Germany',AT:'Austria',CH:'Switzerland',NL:'Netherlands',FR:'France',PL:'Poland',HU:'Hungary',HR:'Croatia',BE:'Belgium',IT:'Italy',GB:'United Kingdom',DK:'Denmark'};
 var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 var all=((window.SS_TEST||{}).active||[]).slice().sort(function(a,b){return (CN[a.country]||a.country||'').localeCompare(CN[b.country]||b.country||'')||a.name.localeCompare(b.name)});
-var sel=[],$=function(i){return document.getElementById(i)};
+var sel=[],mode='full',$=function(i){return document.getElementById(i)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function fd(iso){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(iso||'');return m?(+m[3])+' '+MON[+m[2]-1]+' '+m[1]:''}
 function today(){var d=new Date();return d.getDate()+' '+MON[d.getMonth()]+' '+d.getFullYear()}
@@ -104,11 +114,15 @@ function list(){
 }
 function doc(){
  var ps=sel.map(function(id){return all.filter(function(p){return p.id===id})[0]}).filter(Boolean);
- if(!ps.length){$('doc').innerHTML='<p class="dempty">Select projects above to build the briefing.</p>';return}
+ if(!ps.length){$('doc').className='';$('doc').innerHTML='<p class="dempty">Select projects above to build the briefing.</p>';return}
  var h='<table class="run"><thead><tr><td><p class="drun"><b>SpudSignal</b> project briefing · '+today()+' · spudsignal.com</p></td></tr></thead><tbody><tr><td>';
  h+='<div class="dcov"><div><div class="br"><img src="/map/logo-v3-dark.png" alt="" width="28" height="28">SpudSignal</div><p class="k">Project briefing</p><h2>Deep geothermal: '+ps.length+' selected project'+(ps.length>1?'s':'')+'</h2><p class="st">As of '+today()+'. Built from public sources. Each entry shows its sources and the date it was last checked.</p></div><div class="dqr">'+$('bfqr').innerHTML+'Live map and updates: spudsignal.com</div></div>';
- h+='<div class="dbody"><ol class="dtoc">'+ps.map(function(p){return '<li>'+esc(p.name)+' ('+esc(cn(p))+')</li>'}).join('')+'</ol>';
+ h+='<div class="dbody">';if(mode==='full')h+='<ol class="dtoc">'+ps.map(function(p){return '<li>'+esc(p.name)+' ('+esc(cn(p))+')</li>'}).join('')+'</ol>';
  ps.forEach(function(p,i){var ss=srcs(p),ck=fd(p.checked),ch=fd(p.changed);
+  if(mode==='short'){var f=[];if(p.status_open||p.status_label)f.push(p.status_label||'Status open, not verified');if(p.paused_chip)f.push(p.paused_chip);
+   h+='<section class="dp"><div class="top"><h3><span class="num">'+(i+1)+'</span>'+esc(p.name)+' <span style="font-weight:normal;color:#4a6072">· '+esc(cn(p))+'</span></h3>'+chip(p)+'</div>';
+   if(f.length)h+='<p class="flag">'+f.map(esc).join(' · ')+'</p>';
+   h+='<p class="sl">'+esc(p.status_line)+'</p><p class="src">'+(ss.length?'Source: <a href="'+esc(ss[0].url)+'" rel="noopener">'+esc(ss[0].name||ss[0].url)+'</a>'+(ss.length>1?' and '+(ss.length-1)+' more':'')+' · ':'')+(ck?'Checked '+ck+' · ':'')+(p.page&&p.page.charAt(0)==='/'?'<a href="https://spudsignal.com'+esc(p.page)+'?utm_source=briefing&amp;utm_medium=pdf">spudsignal.com'+esc(p.page)+'</a>':'')+'</p></section>';return}
   h+='<section class="dp"><div class="top"><h3><span class="num">'+(i+1)+'</span>'+esc(p.name)+'</h3>'+chip(p)+'</div>';
   h+='<p class="meta">'+esc(cn(p))+(ck?' · Last checked at source: '+ck:'')+(ch?' · Status changed: '+ch:'')+'</p>';
   var fl=[];if(p.status_open||p.status_label)fl.push(p.status_label||'Status open, not verified');if(p.paused_chip)fl.push(p.paused_chip);
@@ -119,15 +133,16 @@ function doc(){
   h+='</section>'});
  h+='<div class="dend"><p><b>This briefing is a snapshot.</b> Project status changes week by week. SpudSignal tracks deep geothermal projects, tenders and licences in Europe and sends what changed every Monday, free: <a href="https://spudsignal.com/?utm_source=briefing&amp;utm_medium=pdf">spudsignal.com</a></p><p>Free to use with credit and a link to spudsignal.com. Commercial reuse needs permission, see spudsignal.com/terms. Entries are provided for information only, without guarantee of completeness or accuracy. The original document is authoritative.</p></div>';
  h+='</div></td></tr></tbody></table>';
- $('doc').innerHTML=h;
+ $('doc').innerHTML=h;$('doc').className=mode==='short'?'short':'';
 }
 function draw(){list();doc()}
 opts('bfc',uniq('country').sort(function(a,b){return (CN[a]||a).localeCompare(CN[b]||b)}),function(v){return CN[v]||v});
 opts('bfs',['In tender','In execution','In preparation'].filter(function(s){return uniq('stage').indexOf(s)>-1}));
 $('bflist').addEventListener('change',function(e){var id=e.target.value,i=sel.indexOf(id);if(e.target.checked){if(i<0&&sel.length<MAX)sel.push(id)}else if(i>-1)sel.splice(i,1);draw()});
 ['bfq','bfc','bfs'].forEach(function(i){$(i).addEventListener('input',list)});
+[].forEach.call(document.getElementsByName('bfm'),function(r){r.addEventListener('change',function(){if(r.checked){mode=r.value;doc()}})});
 $('bfclr').addEventListener('click',function(){sel=[];draw()});
-$('bfgo').addEventListener('click',function(){if(!sel.length)return;try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'briefing-pdf',title:'Briefing PDF, '+sel.length+' projects',event:true})}catch(e){}window.print()});
+$('bfgo').addEventListener('click',function(){if(!sel.length)return;try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'briefing-pdf',title:'Briefing PDF '+mode+', '+sel.length+' projects',event:true})}catch(e){}window.print()});
 draw();
 })();
 </script>
