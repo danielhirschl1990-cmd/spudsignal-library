@@ -7,7 +7,7 @@ var NAVY='#0F2A3D', ORANGE='#E97828', GREY='#8A9AA8';
 var fmt=function(v){return (Math.round(v*10)/10).toLocaleString('en-GB');};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
 var TYPE={heat:'Heat plant',chp:'Heat and power plant',power:'Power plant',deep_bhe:'Deep borehole heat exchanger'};
-var isPow=function(x){return x.t==='chp'||x.t==='power';};
+var powOn=function(x,y){return !!(x.p&&x.ps&&x.ps<=y&&!(x.pe&&y>=x.pe));};
 var shut=function(x){return x.st==='shut_down';};
 var gone=function(x,y){return x.e?y>=x.e:(shut(x)&&y>=Y1);};
 
@@ -20,7 +20,8 @@ var m=L.map('tlmap',{scrollWheelZoom:false,zoomSnap:0.25}).setView([50.6,10.4],5
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(m);
 var b=L.latLngBounds(D.map(function(x){return [x.lat,x.lon];}));m.fitBounds(b.pad(0.15));
 function info(x){
-  var cap=[];if(x.h!=null)cap.push(fmt(x.h)+' MW heat');if(x.p!=null)cap.push(fmt(x.p)+' MW power');
+  var cap=[];if(x.h!=null)cap.push(fmt(x.h)+' MW heat');
+  if(x.p!=null){cap.push(x.ps?fmt(x.p)+' MW power (gross), since '+x.ps+(x.pe?', shut down '+x.pe:''):'Former power unit '+fmt(x.p)+' MW'+(x.pe?', dismantled '+x.pe:''));}
   var st=x.e?'Shut down in '+x.e:(shut(x)?'Shut down (year not published)':'');
   return '<b>'+esc(x.n)+'</b><br>'+esc(TYPE[x.t]||'')+', '+esc(x.s)+'<br>In operation since '+x.y+(cap.length?'<br>'+cap.join(', '):'')+(st?'<br>'+st:'')+(x.c?'<br><i>'+esc(x.c)+'</i>':'')+(x.u?'<br><a href="'+esc(x.u)+'" target="_blank" rel="noopener">Source'+(x.sn?': '+esc(x.sn):'')+'</a>':'');
 }
@@ -34,7 +35,7 @@ D.forEach(function(x){
 });
 function style(x,y){
   var off=gone(x,y);
-  var c=isPow(x)?ORANGE:NAVY;
+  var c=powOn(x,y)?ORANGE:NAVY;
   if(off)return {color:GREY,fillColor:'#fff',fillOpacity:1,radius:5};
   return {color:x.y===y?'#fff':c,fillColor:c,fillOpacity:0.9,radius:x.y===y?8:6};
 }
@@ -46,7 +47,7 @@ function show(y){
     if(x.y<=y){
       if(!m.hasLayer(x._m))x._m.addTo(m);
       x._m.setStyle(style(x,y));x._m.setRadius(style(x,y).radius);
-      if(!gone(x,y)){n++;h+=x.h||0;p+=x.p||0;}
+      if(!gone(x,y)){n++;h+=x.h||0;}if(powOn(x,y))p+=x.p;
       if(x.y===y)nw.push(x.n.replace(/\s*\(.*$/,''));
     }else if(m.hasLayer(x._m))m.removeLayer(x._m);
   });
@@ -102,7 +103,7 @@ hit.addEventListener('mousemove',function(e){var r=svg.getBoundingClientRect();v
 hit.addEventListener('mouseleave',function(){xh.style.display='none';tipOff();});
 
 /* by state */
-var S={};D.forEach(function(x){var o=S[x.s]||(S[x.s]={n:0,h:0,p:0,first:x.y});o.n++;o.h+=x.h||0;o.p+=x.p||0;o.first=Math.min(o.first,x.y);});
+var S={};D.forEach(function(x){var o=S[x.s]||(S[x.s]={n:0,h:0,p:0,first:x.y});o.n++;o.h+=x.h||0;if(powOn(x,Y1))o.p+=x.p;o.first=Math.min(o.first,x.y);});
 var keys=Object.keys(S).sort(function(a,c){return S[c].n-S[a].n||S[c].h-S[a].h;});var mx=S[keys[0]].n;
 var t2='<table class="tl-t"><thead><tr><th>State</th><th class="n">Plants</th><th class="barc" aria-hidden="true"></th><th class="n">MW heat</th><th class="n">MW power</th><th class="n">First</th></tr></thead><tbody>';
 keys.forEach(function(k){var o=S[k];t2+='<tr><td>'+esc(k)+'</td><td class="n">'+o.n+'</td><td class="barc" aria-hidden="true"><span style="width:'+(100*o.n/mx)+'%"></span></td><td class="n">'+(o.h?fmt(o.h):'')+'</td><td class="n">'+(o.p?fmt(o.p):'')+'</td><td class="n">'+o.first+'</td></tr>';});

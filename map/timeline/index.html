@@ -27,18 +27,19 @@ details summary{cursor:pointer;color:var(--navy);font-weight:600;font-size:14px;
 <section class="tl-card" aria-labelledby="h-map"><h2 id="h-map">Time-lapse</h2><p class="sub2">Plants by year of commissioning.</p>
 <div id="tlmap" role="region" aria-label="Map of deep geothermal plants in Germany"></div>
 <div class="tl-ctl"><button id="play" type="button">Play</button><span class="tl-year" id="yr" aria-live="polite"></span><input type="range" id="sl" aria-label="Year"></div>
-<div class="tl-stats"><span><b id="s-n"></b> plants</span><span><b id="s-h"></b> MW heat</span><span><b id="s-p"></b> MW power</span></div>
+<div class="tl-stats"><span><b id="s-n"></b> plants</span><span><b id="s-h"></b> MW heat</span><span><b id="s-p"></b> MW power (gross)</span></div>
 <div class="tl-new" id="s-new"></div>
-<div class="tl-leg"><span><i style="background:#0F2A3D"></i>Heat</span><span><i style="background:#E97828"></i>Power, or heat and power</span><span><i style="background:#fff;border:2px solid #8A9AA8"></i>Shut down</span></div>
+<div class="tl-leg"><span><i style="background:#0F2A3D"></i>Heat</span><span><i style="background:#E97828"></i>Also makes power</span><span><i style="background:#fff;border:2px solid #8A9AA8"></i>Shut down</span></div>
 </section>
 <section class="tl-card" aria-labelledby="h-y"><h2 id="h-y">New plants per year</h2><p class="sub2">Listed plants by year of commissioning.</p><div id="c-y"></div>
 <details><summary>Show as table</summary><div id="t-y"></div></details></section>
 <section class="tl-card" aria-labelledby="h-c"><h2 id="h-c">Heat capacity over time</h2><p class="sub2">Sum of the current heat capacity of listed plants, by year of commissioning, in MW. Plants without a published heat figure count as zero.</p><div id="c-c"></div></section>
-<section class="tl-card" aria-labelledby="h-s"><h2 id="h-s">By state</h2><p class="sub2">Listed plants per federal state, with the sum of their published capacity.</p><div id="t-s"></div></section>
+<section class="tl-card" aria-labelledby="h-s"><h2 id="h-s">By state</h2><p class="sub2">Listed plants per federal state, with the sum of their published capacity. Power counts only units in operation today.</p><div id="t-s"></div></section>
 <section class="tl-card" aria-labelledby="h-m"><h2 id="h-m">How this list is made</h2><ul class="tl-note">
 <li>Scope: plants that use heat from 400 m depth or more, so hydrothermal doublets, power plants and deep borehole heat exchangers. Thermal baths that only use the water for bathing are not included.</li>
 <li>Each entry has a public source for its year of commissioning: the operator, the state parliament, the Marktstammdatenregister or a research publication. Every entry was checked twice, in two separate runs. Where sources give different years, the entry says so.</li>
-<li>Capacity is the latest published figure, not the capacity in the year shown. Empty means no figure was published. Sums are sums of the listed plants, not official national totals.</li>
+<li>Heat capacity is the latest published figure, not the capacity in the year shown. Power is the gross capacity in the Marktstammdatenregister and counts from the year the power unit started, until it was shut down. Empty means no figure was published. Sums are sums of the listed plants, not official national totals.</li>
+<li>Cross-check: for 2023 our list gives about 413 MW heat and 11 plants with power. Official statistics for 2023 give about 410 MW heat and 11 plants with power, with 51.6 MW net and 57 MW gross (<a href="https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/62_2025_cc_bf.pdf" target="_blank" rel="noopener">UBA Texte 62/2025</a>).</li>
 <li>The list is not complete yet. Missing a plant? <a href="/answers/">Tell us</a>.</li>
 <li>Last checked: 8 Dec 2026. Map data &copy; OpenStreetMap contributors.</li></ul>
 <p class="tl-note"><a href="/map/">Back to the live map</a> &nbsp;·&nbsp; <a href="https://spudsignal.beehiiv.com/subscribe?utm_source=timeline&amp;utm_medium=page">What changed on the map, every Monday in your inbox.</a></p></section>
