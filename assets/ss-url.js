@@ -1,3 +1,6 @@
+/* goatcounter:start (cookieless visitor count, Dec 2026; added by goatcounter_setup.py, do not edit by hand) */
+(function(){if(document.querySelector('script[data-goatcounter]'))return;var s=document.createElement('script');s.async=true;s.setAttribute('data-goatcounter','https://spudsignal.goatcounter.com/count');s.src='//gc.zgo.at/count.js';(document.head||document.documentElement).appendChild(s);})();
+/* goatcounter:end */
 /* Library Tabs v2 prototype: filters in the URL (?aud=…&country=…&q=…), carried between Library / Tenders / Map.
    Without JS nothing happens: tab links stay plain, every page shows everything (as live). */
 (function(){
