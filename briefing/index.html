@@ -22,6 +22,7 @@ main.ss-main{padding-top:4px}.ss-head-plain{margin-top:0}html,body{max-width:100
 .bfbtn:hover,.bfbtn:focus-visible{background:var(--navy)}.bfbtn[disabled]{background:#B9C4CE;cursor:not-allowed}
 .bfbtn.sec{background:#fff;color:var(--navy);border:1px solid var(--gb);font-weight:normal}
 .bfhint{font-size:12.5px;color:#4a6072;margin:0}
+.bfwarn{margin:10px 0 0;background:#fff;border:1px solid var(--gb);border-left:4px solid var(--orange);border-radius:0 8px 8px 0;padding:10px 14px;font-size:14px;line-height:1.45;color:var(--navy)}.bfwarn p{margin:0 0 8px}
 .bfprev{font-size:17px;margin:26px 0 10px;padding-bottom:5px;border-bottom:2px solid var(--orange)}
 /* the document */
 #doc{background:#fff;border:1px solid var(--gb);border-radius:8px;overflow:hidden;color:var(--navy);-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -72,7 +73,7 @@ body.has-appnav,main.ss-main,.bf{padding:0!important;margin:0!important;max-widt
 .drun b{color:var(--navy)}
 .dbody{padding:4px 0 0}.dcov{padding:22px 22px 18px}
 .dp ul a{text-decoration:none}
-.bfhint{display:none}
+.bfhint,.bfwarn{display:none!important}
 }
 </style></head><body class="has-appnav"><a class="skip" href="#content">Skip to content</a><nav class="appnav" aria-label="Main"><a class="ab" href="/"><img src="/map/logo-v3-dark.png" alt="" width="32" height="32"><b>SpudSignal</b></a><div class="al"><a class="tab" href="/map/" data-carry="/map/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Map</span></a><a class="tab" href="/tenders/" data-carry="/tenders/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></svg><span>Tenders</span></a><a class="tab" href="/projects/" data-carry="/projects/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10"/><path d="M7 13h10"/><path d="M7 17h6"/></svg><span>Projects</span></a><a class="tab" href="/issues/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Issues</span></a><a class="tab" href="/library/" data-carry="/library/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M8 7h7"/><path d="M8 11h7"/></svg><span>Library</span></a></div><a class="wn" href="/whats-new/"><span>What’s new</span><span class="vtag" data-version>Update 3.0</span></a><a class="sub" href="https://spudsignal.beehiiv.com/subscribe?utm_source=briefing&amp;utm_medium=nav">Subscribe</a></nav>
 <main class="ss-main"><article class="bf"><header class="ss-head ss-head-plain"><p class="k">SpudSignal · Analysis</p><h1 id="content" tabindex="-1">Build your briefing</h1></header>
@@ -82,7 +83,8 @@ body.has-appnav,main.ss-main,.bf{padding:0!important;margin:0!important;max-widt
 <div class="bfbar"><input id="bfq" type="search" placeholder="Search project or operator" aria-label="Search projects"><select id="bfc" aria-label="Country"><option value="">All countries</option></select><select id="bfs" aria-label="Stage"><option value="">All stages</option></select></div>
 <ul class="bflist" id="bflist" aria-label="Projects"><li class="bfnone">Loading projects.</li></ul>
 <fieldset class="bfmode"><legend>Format</legend><label><input type="radio" name="bfm" value="full" checked> <b>Full</b> <span>status, check date and every source</span></label><label><input type="radio" name="bfm" value="short"> <b>Short</b> <span>the essentials, one main source per project</span></label></fieldset>
-<div class="bfact"><span class="cnt" id="bfcnt" aria-live="polite">0 of 15 selected</span><button class="bfbtn" id="bfgo" type="button" disabled>Save as PDF</button><button class="bfbtn sec" id="bfclr" type="button">Clear</button></div><p class="bfhint">Opens the print dialog. Choose "Save as PDF" as the printer. The limit is 15 projects per briefing.</p>
+<div class="bfact"><span class="cnt" id="bfcnt" aria-live="polite">0 of 15 selected</span><button class="bfbtn" id="bfgo" type="button" disabled>Save as PDF</button><button class="bfbtn sec" id="bfclr" type="button">Clear</button></div><p class="bfhint">Opens the print dialog. Choose "Save as PDF" as the printer. On a phone, use Share in the print view, then save to Files. The limit is 15 projects per briefing.</p>
+<div class="bfwarn" id="bfwarn" hidden role="status"><p><b>This browser did not open the print dialog.</b> Browsers inside apps (LinkedIn, mail and chat apps) often block it. Open this page in Safari or Chrome and try again. Your selection is kept in the link.</p><button class="bfbtn sec" id="bfcopy" type="button">Copy link</button></div>
 </div>
 <h2 class="bfprev">Preview</h2>
 <div id="doc"><p class="dempty">Select projects above to build the briefing.</p></div>
@@ -135,15 +137,22 @@ function doc(){
  h+='</div></td></tr></tbody></table>';
  $('doc').innerHTML=h;$('doc').className=mode==='short'?'short':'';
 }
-function draw(){list();doc()}
+function save(){try{history.replaceState(null,'',sel.length?'#p='+sel.join(',')+(mode==='short'?'&f=short':''):location.pathname+location.search)}catch(e){}}
+function load(){var m=/[#&]p=([^&]*)/.exec(location.hash);if(m)decodeURIComponent(m[1]).split(',').forEach(function(id){if(sel.length<MAX&&sel.indexOf(id)<0&&all.some(function(p){return p.id===id}))sel.push(id)});
+ if(/[#&]f=short/.test(location.hash)){mode='short';[].forEach.call(document.getElementsByName('bfm'),function(r){r.checked=r.value==='short'})}}
+function draw(){list();doc();save()}
 opts('bfc',uniq('country').sort(function(a,b){return (CN[a]||a).localeCompare(CN[b]||b)}),function(v){return CN[v]||v});
 opts('bfs',['In tender','In execution','In preparation'].filter(function(s){return uniq('stage').indexOf(s)>-1}));
 $('bflist').addEventListener('change',function(e){var id=e.target.value,i=sel.indexOf(id);if(e.target.checked){if(i<0&&sel.length<MAX)sel.push(id)}else if(i>-1)sel.splice(i,1);draw()});
 ['bfq','bfc','bfs'].forEach(function(i){$(i).addEventListener('input',list)});
-[].forEach.call(document.getElementsByName('bfm'),function(r){r.addEventListener('change',function(){if(r.checked){mode=r.value;doc()}})});
+[].forEach.call(document.getElementsByName('bfm'),function(r){r.addEventListener('change',function(){if(r.checked){mode=r.value;doc();save()}})});
 $('bfclr').addEventListener('click',function(){sel=[];draw()});
-$('bfgo').addEventListener('click',function(){if(!sel.length)return;try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'briefing-pdf',title:'Briefing PDF '+mode+', '+sel.length+' projects',event:true})}catch(e){}window.print()});
-draw();
+$('bfgo').addEventListener('click',function(){if(!sel.length)return;try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'briefing-pdf',title:'Briefing PDF '+mode+', '+sel.length+' projects',event:true})}catch(e){}
+ var opened=false,on=function(){opened=true};window.addEventListener('beforeprint',on,{once:true});$('bfwarn').hidden=true;
+ try{window.print()}catch(e){}
+ setTimeout(function(){window.removeEventListener('beforeprint',on);if(!opened){$('bfwarn').hidden=false;$('bfwarn').scrollIntoView({block:'nearest'})}},1500)});
+$('bfcopy').addEventListener('click',function(){var b=this,u=location.href;function ok(){b.textContent='Link copied'}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(ok,function(){});else{var i=document.createElement('input');i.value=u;document.body.appendChild(i);i.select();try{document.execCommand('copy');ok()}catch(e){}i.remove()}});
+load();draw();
 })();
 </script>
 <footer class="ss-foot" data-ss-footer data-hotfix="live-368155e"><p>SpudSignal is a neutral, independent briefing on European geothermal news, weekly since September 2026. All documents are linked to their original publishers. Liability: entries are provided for information only, without guarantee of completeness or accuracy; the original document is authoritative.</p><p class="ss-links"><a href="/impressum/">Impressum &amp; disclaimer</a> &nbsp;·&nbsp; <a href="/terms/">Terms of use</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/tenders/#about-data">About &amp; Sources</a> &nbsp;·&nbsp; <a class="vtag2" href="/whats-new/">What’s new: Update 3.0</a> &nbsp;·&nbsp; <a href="https://spudsignal.beehiiv.com/subscribe">Subscribe free</a></p></footer></main></body></html>
