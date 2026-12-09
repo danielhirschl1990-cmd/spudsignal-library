@@ -231,7 +231,6 @@ section.feed .feedmini .btn1.sm{position:static!important;flex:none;white-space:
 article.is img.hero{padding:0;border:0;background:none;box-sizing:border-box;margin:0 0 14px;border-radius:var(--radius)}
 main.ss-main:has(>article.is)>.crumb{max-width:760px;margin-left:auto;margin-right:auto}
 main.ss-main:has(>article.pj)>.crumb{max-width:860px;margin-left:auto;margin-right:auto}
-.ss-maphead .sscta[data-cta="desktop"]{display:none}
 @media(max-width:760px){main.ss-main>.crumb{margin:6px 0 4px}}
 /* calendar box: room around the subscribe button, 2026-12-02 */
 section.feed:not(.compact) .feedmini{display:flex!important;flex-direction:column;align-items:flex-start;gap:14px;margin:0 0 14px}
