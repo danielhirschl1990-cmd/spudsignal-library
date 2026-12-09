@@ -1,0 +1,1435 @@
+{
+ "active": [
+  {
+   "id": "PL-P01",
+   "name": "Września GT-1 exploration well",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Symbolic launch of the trial geothermal well Września GT-1 of about 1,460 m; start of drilling works scheduled for Q3 2026, completion in February 2027 (NFOŚiGW, 11 Sep 2026).",
+   "source_name": "NFOŚiGW (gov.pl), 11 Sep 2026",
+   "source_url": "https://www.gov.pl/web/nfosigw/od-odwiertu-badawczego-do-bezemisyjnego-ciepla",
+   "sources": [
+    {
+     "name": "Ministry of Climate and Environment (English version), 11 Sep 2026",
+     "url": "https://www.gov.pl/web/climate/wielkopolska-is-implementing-five-geothermal-research-projects-with-nfosigw-funding"
+    },
+    {
+     "name": "Ministry of Climate and Environment, 21 Oct 2024 (funding agreement)",
+     "url": "https://www.gov.pl/web/klimat/wsparcie-inwestycji-samorzadow-w-geotermie"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.325,
+   "lon": 17.565,
+   "page": "/projects/wrzesnia-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P02",
+   "name": "Kruszwica GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Works tender for the geothermal well Kruszwica GT-1, designed depth 3,290 m; deadline for tenders 29 May 2026 (TED, 7 May 2026). Outcome of the tender not verified.",
+   "source_name": "TED notice 314278-2026, 7 May 2026",
+   "source_url": "https://ted.europa.eu/en/notice/314278-2026/pdf",
+   "sources": [
+    {
+     "name": "NFOŚiGW (gov.pl), 22 Oct 2024",
+     "url": "https://www.gov.pl/web/nfosigw/inwestycje-w-odwierty-geotermalne-i-gospodarke-wodno-sciekowa"
+    },
+    {
+     "name": "Ministry of Climate and Environment, 21 Oct 2024",
+     "url": "https://www.gov.pl/web/klimat/wsparcie-inwestycji-samorzadow-w-geotermie"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.677,
+   "lon": 18.329,
+   "page": "/projects/kruszwica-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P03",
+   "name": "Kalisz GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "Drilling of the exploration and appraisal well Kalisz GT-1, depth about 1,700 m, awarded; completion of the research work planned for August 2027 (PIG-PIB).",
+   "source_name": "PIG-PIB geothermal news",
+   "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16917-kalisz-rozpoczyna-projekt-geotermalny-powstanie-odwiert-kalisz-gt-1.html",
+   "sources": [
+    {
+     "name": "Ministry of Climate and Environment (gov.pl), 21 Oct 2024",
+     "url": "https://www.gov.pl/web/klimat/wsparcie-inwestycji-samorzadow-w-geotermie"
+    },
+    {
+     "name": "NFOŚiGW (gov.pl), 22 Oct 2024",
+     "url": "https://www.gov.pl/web/nfosigw/inwestycje-w-odwierty-geotermalne-i-gospodarke-wodno-sciekowa"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 51.762,
+   "lon": 18.091,
+   "page": "/projects/kalisz-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P04",
+   "name": "Kazimierz Biskupi GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Funding agreement for trial geothermal drilling signed on 21 Oct 2024 (Ministry of Climate and Environment).",
+   "source_name": "Ministry of Climate and Environment (gov.pl), 21 Oct 2024",
+   "source_url": "https://www.gov.pl/web/klimat/wsparcie-inwestycji-samorzadow-w-geotermie",
+   "sources": [
+    {
+     "name": "NFOŚiGW (gov.pl), 22 Oct 2024",
+     "url": "https://www.gov.pl/web/nfosigw/inwestycje-w-odwierty-geotermalne-i-gospodarke-wodno-sciekowa"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.312,
+   "lon": 18.165,
+   "page": "/projects/kazimierz-biskupi-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P05",
+   "name": "Włocławek GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Funding agreement for the well, stage I of decarbonising the city district heating system, signed on 21 Oct 2024; NFOŚiGW grant PLN 20 million (Ministry of Climate and Environment, NFOŚiGW).",
+   "source_name": "Ministry of Climate and Environment (gov.pl), 21 Oct 2024",
+   "source_url": "https://www.gov.pl/web/klimat/wsparcie-inwestycji-samorzadow-w-geotermie",
+   "sources": [
+    {
+     "name": "NFOŚiGW (gov.pl), 22 Oct 2024",
+     "url": "https://www.gov.pl/web/nfosigw/inwestycje-w-odwierty-geotermalne-i-gospodarke-wodno-sciekowa"
+    },
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.648,
+   "lon": 19.068,
+   "page": "/projects/wloclawek-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P06",
+   "name": "Barlinek GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Funding agreement for trial geothermal drilling signed on 21 Oct 2024 (Ministry of Climate and Environment).",
+   "source_name": "Ministry of Climate and Environment (gov.pl), 21 Oct 2024",
+   "source_url": "https://www.gov.pl/web/klimat/wsparcie-inwestycji-samorzadow-w-geotermie",
+   "sources": [
+    {
+     "name": "NFOŚiGW (gov.pl), 22 Oct 2024",
+     "url": "https://www.gov.pl/web/nfosigw/inwestycje-w-odwierty-geotermalne-i-gospodarke-wodno-sciekowa"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.995,
+   "lon": 15.219,
+   "page": "/projects/barlinek-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P07",
+   "name": "Police GT-1: heating use after a completed exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "Completed tests of the well Police GT-1 confirmed the possibility of use, 66.3 °C, 221 m³/h; the municipality is seeking external co-financing for the further development; at least two injection wells are needed (Gmina Police, 18 Nov 2026).",
+   "source_name": "Gmina Police, 18 Nov 2026",
+   "source_url": "https://www.police.pl/informacje/aktualnosci/1919-wody-geotermalne-w-policach-wyniki-badan-potwierdzaja-ich-potencjal.html",
+   "sources": [
+    {
+     "name": "PIG-PIB geothermal news",
+     "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17428-police-rozpoznane-wody-termalne-moga-zasilac-lokalne-cieplownictwo.html"
+    },
+    {
+     "name": "NFOŚiGW (gov.pl), 22 Oct 2024",
+     "url": "https://www.gov.pl/web/nfosigw/inwestycje-w-odwierty-geotermalne-i-gospodarke-wodno-sciekowa"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 53.552,
+   "lon": 14.571,
+   "page": "/projects/police-gt-1-heating-use-after-a-completed-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P08",
+   "name": "Brzesko GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "NFOŚiGW funding agreement signed on 30 Sep 2024; a public procurement is to select the drilling company; results expected at the latest in October 2026 (Gmina Brzesko, 5 Feb 2025).",
+   "source_name": "Gmina Brzesko, 5 Feb 2025",
+   "source_url": "https://www.brzesko.pl/aktualnosc/87862,geotermia-w-brzesku-coraz-blizej-do-odwiertu",
+   "sources": [
+    {
+     "name": "Gmina Brzesko, 30 Sep 2024 (funding agreement)",
+     "url": "https://www.brzesko.pl/aktualnosc/87633,geotermia-w-brzesku-umowa-podpisana"
+    },
+    {
+     "name": "NFOŚiGW (gov.pl), 3 Oct 2024",
+     "url": "https://www.gov.pl/web/nfosigw/kompleksowe-wsparcie-geotermii"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 49.969,
+   "lon": 20.606,
+   "page": "/projects/brzesko-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P10",
+   "name": "Grójec GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "NFOŚiGW funding agreement signed on 21 Nov 2024; exploration and appraisal well Grójec GT-1 of about 2,200 m (contract engineer project page). Drilling status not verified.",
+   "source_name": "NFOŚiGW (gov.pl), 21 Nov 2024",
+   "source_url": "https://www.gov.pl/web/nfosigw/poszukiwanie-wod-termalnych-z-dofinansowaniem-nfosigw",
+   "sources": [
+    {
+     "name": "Multiconsult Polska (contract engineer), page metadata 6 Mar 2026",
+     "url": "https://multiconsult-polska.com/project/nadzor-nad-wykonaniem-otworu-poszukiwawczego-w-grojcu"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 51.865,
+   "lon": 20.867,
+   "page": "/projects/grojec-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P11",
+   "name": "Jabłonna GT-1 exploration well",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "The well Jabłonna GT-1 officially started on 12 March 2026; planned depth up to 1,850 metres (Gmina Jabłonna, 13 Mar 2026).",
+   "source_name": "Gmina Jabłonna, 13 Mar 2026",
+   "source_url": "https://www.jablonna.pl/aktualnosci/2279/",
+   "sources": [
+    {
+     "name": "PIG-PIB geothermal news",
+     "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16933-gmina-jablonna-zainaugurowala-wiercenie-otworu-jablonna-gt-1.html"
+    },
+    {
+     "name": "NFOŚiGW (gov.pl), 21 Nov 2024",
+     "url": "https://www.gov.pl/web/nfosigw/poszukiwanie-wod-termalnych-z-dofinansowaniem-nfosigw"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.379,
+   "lon": 20.918,
+   "page": "/projects/jablonna-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P12",
+   "name": "Koluszki GT-1 exploration well",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "The well Koluszki GT-1 reached 1,595 metres; preparation for casing and geophysical tests under way; the project is to be settled by February 2026 (Łódzkie Voivodeship, 7 Jan 2026). Test results not found.",
+   "source_name": "Łódzkie Voivodeship (lodzkie.pl), 7 Jan 2026",
+   "source_url": "https://www.lodzkie.pl/strona-glowna/aktualnosci/cieplo-z-glebi-ziemi-odwiert-geotermalny-w-koluszkach-zakonczony-teraz-czas-na-wyniki-badan",
+   "sources": [
+    {
+     "name": "PIG-PIB geothermal news",
+     "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16804-zakonczono-pierwszy-odwiert-geotermalny-w-koluszkach-miasto-czeka-na-wyniki-badan.html"
+    },
+    {
+     "name": "NFOŚiGW (gov.pl), 21 Nov 2024",
+     "url": "https://www.gov.pl/web/nfosigw/poszukiwanie-wod-termalnych-z-dofinansowaniem-nfosigw"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 51.744,
+   "lon": 19.819,
+   "page": "/projects/koluszki-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P13",
+   "name": "Łopuszno GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "NFOŚiGW funding agreement signed on 21 Nov 2024 (NFOŚiGW).",
+   "source_name": "NFOŚiGW (gov.pl), 21 Nov 2024",
+   "source_url": "https://www.gov.pl/web/nfosigw/poszukiwanie-wod-termalnych-z-dofinansowaniem-nfosigw",
+   "sources": [
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 50.949,
+   "lon": 20.251,
+   "page": "/projects/lopuszno-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P14",
+   "name": "Moszczenica GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "NFOŚiGW funding agreement signed on 21 Nov 2024 (NFOŚiGW).",
+   "source_name": "NFOŚiGW (gov.pl), 21 Nov 2024",
+   "source_url": "https://www.gov.pl/web/nfosigw/poszukiwanie-wod-termalnych-z-dofinansowaniem-nfosigw",
+   "sources": [
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 51.499,
+   "lon": 19.722,
+   "page": "/projects/moszczenica-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P15",
+   "name": "Serock GT-1 exploration well (Wierzbica)",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "Drilling of the well Serock GT-1 in Wierzbica has begun; depth about 1,670 m, water of about 40 to 44 °C expected (PIG-PIB).",
+   "source_name": "PIG-PIB geothermal news",
+   "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17055-geotermia-w-serocku-rozpoczeto-wiercenie-otworu-serock-gt-1.html",
+   "sources": [
+    {
+     "name": "NFOŚiGW (gov.pl), 21 Nov 2024",
+     "url": "https://www.gov.pl/web/nfosigw/poszukiwanie-wod-termalnych-z-dofinansowaniem-nfosigw"
+    },
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.51,
+   "lon": 21.069,
+   "page": "/projects/serock-gt-1-exploration-well-wierzbica/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P16",
+   "name": "Zielonki-Parcela GT-1 exploration well (Stare Babice)",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Tender for the exploration and appraisal well Zielonki Parcela GT-1, designed depth 2,000 m; deadline for tenders 3 November 2026 (Gmina Stare Babice, 19 Oct 2026). Outcome not verified.",
+   "source_name": "Gmina Stare Babice, 19 Oct 2026",
+   "source_url": "https://stare-babice.pl/ogloszono-przetarg-na-wykonanie-otworu-poszukiwawczo-rozpoznawczego-wod-termalnych-w-zielonkach-parceli/",
+   "sources": [
+    {
+     "name": "NFOŚiGW (gov.pl), 21 Nov 2024",
+     "url": "https://www.gov.pl/web/nfosigw/poszukiwanie-wod-termalnych-z-dofinansowaniem-nfosigw"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.255,
+   "lon": 20.836,
+   "page": "/projects/zielonki-parcela-gt-1-exploration-well-stare-babice/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P17",
+   "name": "Strzelce Krajeńskie GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "NFOŚiGW funding agreement signed on 21 Nov 2024 (NFOŚiGW).",
+   "source_name": "NFOŚiGW (gov.pl), 21 Nov 2024",
+   "source_url": "https://www.gov.pl/web/nfosigw/poszukiwanie-wod-termalnych-z-dofinansowaniem-nfosigw",
+   "sources": [
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.877,
+   "lon": 15.53,
+   "page": "/projects/strzelce-krajenskie-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P18",
+   "name": "Szczecin GT-2 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Well Szczecin GT-2 of about 1,950 metres at ul. Dąbska; physical start of drilling planned for the turn of the year; final contract deadline 3 December 2026 (City of Szczecin).",
+   "source_name": "City of Szczecin (wiadomosci.szczecin.eu)",
+   "source_url": "https://wiadomosci.szczecin.eu/artykul/inwestycje/odwiert-geotermalny-w-szczecinie-prawie-2-kilometry-w-glab-ziemi",
+   "sources": [
+    {
+     "name": "Ministry of Climate and Environment, 21 Oct 2024",
+     "url": "https://www.gov.pl/web/klimat/wsparcie-inwestycji-samorzadow-w-geotermie"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 53.4285,
+   "lon": 14.5528,
+   "page": "/projects/szczecin-gt-2-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P19",
+   "name": "Myślibórz GT-1 exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Listed among the projects of the second call with a signed NFOŚiGW agreement, status June 2025 (Ministry and NFOŚiGW authors, Przegląd Geologiczny, 2025).",
+   "source_name": "Przegląd Geologiczny 73(8), 2025",
+   "source_url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a",
+   "sources": [
+    {
+     "name": "Ministry of Climate and Environment, 21 Oct 2024",
+     "url": "https://www.gov.pl/web/klimat/wsparcie-inwestycji-samorzadow-w-geotermie"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.924,
+   "lon": 14.867,
+   "page": "/projects/mysliborz-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P20",
+   "name": "Narol GT-1 exploration well (Lipie)",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Listed among the projects of the second call with a signed NFOŚiGW agreement, status June 2025 (Ministry and NFOŚiGW authors, Przegląd Geologiczny, 2025).",
+   "source_name": "Przegląd Geologiczny 73(8), 2025",
+   "source_url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a",
+   "sources": [],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 50.351,
+   "lon": 23.327,
+   "page": "/projects/narol-gt-1-exploration-well-lipie/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P21",
+   "name": "Nowy Dwór Mazowiecki GT-1 exploration well",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "Drilling of the exploration and appraisal well Nowy Dwór Mazowiecki GT-1 started in July 2026; depth 2,070 m; contractual completion 19 February 2027 (City of Nowy Dwór Mazowiecki).",
+   "source_name": "City of Nowy Dwór Mazowiecki, project page",
+   "source_url": "https://www.nowydwormaz.pl/1256,zadania-realizowane-z-budzetu-panstwa-lub-z-panstwowych-funduszy-celowych?tresc=34900",
+   "sources": [
+    {
+     "name": "NFOŚiGW press release, 24 Nov 2023",
+     "url": "https://www.gov.pl/attachment/f88c2507-3f73-4bb4-92a7-3724a29e0372"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.43,
+   "lon": 20.717,
+   "page": "/projects/nowy-dwor-mazowiecki-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P22",
+   "name": "Nysa GT-1 exploration well (Skorochów)",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Drilling contract signed; the well is to go more than 2 kilometres deep and is to start in spring 2026 (Gmina Nysa, 12 Dec 2025). Start of drilling not verified.",
+   "source_name": "Gmina Nysa, 12 Dec 2025",
+   "source_url": "https://nysa.eu/pl/aktualnosci/nysa-moze-miec-bardzo-bogate-zloza-wod-geotermalnych-odwiert-ruszy-wiosna-2026r.html",
+   "sources": [
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 50.474,
+   "lon": 17.334,
+   "page": "/projects/nysa-gt-1-exploration-well-skorochow/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P23",
+   "name": "Legnickie Pole GT-1 exploration well",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Inauguration of the geothermal well on 13 March 2026 (Gmina Legnickie Pole); planned depth about 2,000 m (PIG-PIB).",
+   "source_name": "Gmina Legnickie Pole, 13 Mar 2026",
+   "source_url": "https://legnickiepole.pl/odwiert-geotermalny-to-szansa-na-wykorzystanie-naturalnego-potencjalu/",
+   "sources": [
+    {
+     "name": "PIG-PIB geothermal news",
+     "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16979-inauguracja-odwiertu-poszukiwawczo-rozpoznawczego-w-legnickim-polu.html"
+    },
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 51.146,
+   "lon": 16.243,
+   "page": "/projects/legnickie-pole-gt-1-exploration-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P24",
+   "name": "Jelenia Góra: thermal water exploration at ul. Cieplicka",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Listed among the projects with a signed NFOŚiGW agreement and a contract engineer selected, status June 2025 (Ministry and NFOŚiGW authors, Przegląd Geologiczny, 2025).",
+   "source_name": "Przegląd Geologiczny 73(8), 2025",
+   "source_url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a",
+   "sources": [],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 50.904,
+   "lon": 15.734,
+   "page": "/projects/jelenia-gora-thermal-water-exploration-at-ul-cieplicka/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P25",
+   "name": "Kraków GT-1 exploration well (Nowa Huta)",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Funding agreement for the research geothermal well GT-1 in Kraków Nowa Huta signed on 2 December 2024; planned depth up to 1,820 m (City of Kraków).",
+   "source_name": "City of Kraków (krakow.pl), 2 Dec 2024",
+   "source_url": "https://www.krakow.pl/aktualnosci/289474,2163,komunikat,umowa_na_dofinansowanie_badawczego_odwiertu_geotermalnego_gt-1_w_krakowie_podpisana.html",
+   "sources": [
+    {
+     "name": "NFOŚiGW press release, 24 Nov 2023",
+     "url": "https://www.gov.pl/attachment/f88c2507-3f73-4bb4-92a7-3724a29e0372"
+    },
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 50.0647,
+   "lon": 19.945,
+   "page": "/projects/krakow-gt-1-exploration-well-nowa-huta/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P26",
+   "name": "Radoszyce GT-1 exploration well (Antoniów)",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "At about 1,470 m water close to 40 °C was found; results so far indicate insufficient yield; analyses will define the further scope of work, including possible stimulation (PIG-PIB).",
+   "source_name": "PIG-PIB geothermal news",
+   "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17345-wody-termalne-w-radoszycach-trwaja-prace-nad-zwiekszeniem-wydajnosci-ujecia.html",
+   "sources": [
+    {
+     "name": "Gmina Radoszyce, 27 Apr 2026",
+     "url": "https://www.radoszyce.pl/asp/pl_start.asp?akcja=artykul&artykul=3344&menu=75&schemat=2&sub=0&subsub=0&typ=13"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 51.073,
+   "lon": 20.258,
+   "page": "/projects/radoszyce-gt-1-exploration-well-antoniow/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P27",
+   "name": "Trzebnica: Jadwiga T-1 geothermal well",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "The well Jadwiga T-1 reached the target depth of 3,000 metres; test pumping planned for about a month after early October, site reclamation at the turn of November and December (Gmina Trzebnica, 22 Sep 2026).",
+   "source_name": "Gmina Trzebnica, 22 Sep 2026",
+   "source_url": "https://trzebnica.pl/7986/trzebnica-siega-po-energie-z-glebi-ziemi.html",
+   "sources": [
+    {
+     "name": "Ministry of Climate and Environment, 11 May 2022",
+     "url": "https://www.gov.pl/web/klimat/250-mln-zl-na-rozwoj-geotermii-w-polskich-gminach"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 51.31,
+   "lon": 17.063,
+   "page": "/projects/trzebnica-jadwiga-t-1-geothermal-well/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P28",
+   "name": "Geotermia Podhalańska: new well Bańska PGP-7",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "Drilling of the new directional well Bańska PGP-7 finished, vertical depth nearly 3.6 km; next step is the hydrogeological documentation (PIG-PIB).",
+   "source_name": "PIG-PIB geothermal news",
+   "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17346-nowy-otwor-geotermalny-na-podhalu-zakonczono-wiercenie-banska-pgp-7.html",
+   "sources": [
+    {
+     "name": "NFOŚiGW (gov.pl), 26 Sep 2023",
+     "url": "https://www.gov.pl/web/nfosigw/nfosigw-przekaze-ponad-52-mln-zl-geotermii-podhalanskiej-na-rozbudowe-systemu-geotermalnego-oraz-budowe-przylaczy-i-sieci-cieplowniczych"
+    },
+    {
+     "name": "PIG-PIB geothermal news list",
+     "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci.html"
+    }
+   ],
+   "location_note": "Location approximate (municipality level; pin at Banska Nizna)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 49.4,
+   "lon": 20.02,
+   "page": "/projects/geotermia-podhalanska-new-well-banska-pgp-7/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P29",
+   "name": "Szaflary: deep well Bańska PGP-4 and geothermal heat network",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "Drilling of Bańska PGP-4 ended at about 6,100 m (Przegląd Geologiczny, 2025); contract for the 5.4 km heat main signed on 11 Dec 2024, completion in November 2026 (Gmina Szaflary).",
+   "source_name": "Przegląd Geologiczny 73(8), 2025",
+   "source_url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a",
+   "sources": [
+    {
+     "name": "Sejm subcommittee transcript, 19 Mar 2025",
+     "url": "https://api.sejm.gov.pl/sejm/term10/committees/ESK03S/sittings/16/pdf"
+    },
+    {
+     "name": "PIG-PIB geothermal news",
+     "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16764-geotermia-w-szaflarach-zaskakujaceparametry-i-mozliwosci-wykorzystania.html"
+    },
+    {
+     "name": "Gmina Szaflary, 13 Dec 2024",
+     "url": "https://szaflary.pl/rozpoczyna-sie-budowa-magistrali-geotermalnej-w-szaflarach/"
+    },
+    {
+     "name": "Gmina Szaflary, 4 Aug 2026",
+     "url": "https://szaflary.pl/przelomowy-krok-dla-geotermii-w-szaflarach-umowy-na-budowe-sieci-i-nadzor-podpisane/"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 49.427,
+   "lon": 20.027,
+   "page": "/projects/szaflary-deep-well-banska-pgp-4-and-geothermal-heat-network/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P30",
+   "name": "Turek geothermal heating plant",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Investment includes the well Turek GT-2, the heating plant and a pipeline, 3.5 MWt; in July 2026 the final payment requests were filed and the documentation is being verified (Ministry of Climate and Environment, 27 Nov 2026).",
+   "source_name": "Ministry of Climate and Environment (gov.pl), 27 Nov 2026",
+   "source_url": "https://www.gov.pl/web/klimat/ponad-73-mln-zl-na-czystsze-cieplo-z-energii-geotermalnej-w-turku",
+   "sources": [
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.015,
+   "lon": 18.5,
+   "page": "/projects/turek-geothermal-heating-plant/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P31",
+   "name": "Sochaczew geothermal heating plant",
+   "stage": "In execution",
+   "pin_fill": "full",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "More than 50 percent of the network stage carried out, completion deadline 31 December 2026; two absorption heat pumps of 2.5 MWt each (City of Sochaczew, 14 Jul 2026).",
+   "source_name": "City of Sochaczew, 14 Jul 2026",
+   "source_url": "https://sochaczew.pl/aktualnosci/pompy-ciepla-i-kotly-juz-w-cieplowni-geotermalnej.html",
+   "sources": [
+    {
+     "name": "PIG-PIB geothermal news",
+     "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16944-projekt-geotermalny-w-sochaczewie-kolejny-etap-inwestycji.html"
+    },
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.229,
+   "lon": 20.238,
+   "page": "/projects/sochaczew-geothermal-heating-plant/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P32",
+   "name": "Poznań: geothermal heat for the district heating network (Veolia / Innargi)",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "Seismic survey started on 11 March 2025; current plans assume that geothermal energy may feed the network in 2029 (Veolia, 11 Mar 2025).",
+   "source_name": "Veolia Polska press centre, 11 Mar 2025",
+   "source_url": "https://centrumprasowe.veolia.pl/398051-kluczowy-krok-dla-wykorzystania-energii-geotermalnej-w-systemie-cieplowniczym-poznania",
+   "sources": [
+    {
+     "name": "Innargi project page Poznań",
+     "url": "https://innargi.com/pl/project/poznan-pl/"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.406,
+   "lon": 16.925,
+   "page": "/projects/poznan-geothermal-heat-for-the-district-heating-network-veol/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P33",
+   "name": "Łódź: geothermal heat for the district heating network (Veolia / Innargi)",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Seismic surveys from 11 August 2025; results of the potential analysis are not equivalent to a decision to carry out the project (Innargi, 1 Aug 2025).",
+   "source_name": "Innargi, 1 Aug 2025",
+   "source_url": "https://innargi.com/pl/badania-sejsmiczne-pozwola-ocenic-potencjal-wykorzystania-energii-geotermalnej-dla-cieplownictwa-w-lodzi/",
+   "sources": [],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 51.759,
+   "lon": 19.456,
+   "page": "/projects/lodz-geothermal-heat-for-the-district-heating-network-veolia/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P34",
+   "name": "Konin: additional injection well for the geothermal heating plant",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "Seismic surveys completed to locate a planned third well, an additional injection well; next step is an analysis of financing options (PIG-PIB).",
+   "source_name": "PIG-PIB geothermal news",
+   "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17056-konin-analizuje-warunki-geologiczne-dla-drugiego-otworu-chlonnego.html",
+   "sources": [
+    {
+     "name": "Ministry of Climate and Environment (English version), 27 Oct 2025",
+     "url": "https://www.gov.pl/web/climate/geothermal-heating-plant-in-konin-is-open"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.223,
+   "lon": 18.251,
+   "page": "/projects/konin-additional-injection-well-for-the-geothermal-heating-p/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P35",
+   "name": "Kutno geothermal heating plant",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": false,
+   "status_label": null,
+   "status_line": "Heating plant with two wells, 6.4 MW, to be connected to the city district heating system (gov.pl, 4 Nov 2026); contract engineer contract concluded on 13 May 2026 (TED).",
+   "source_name": "Fundusz Modernizacyjny (gov.pl), 4 Nov 2026",
+   "source_url": "https://www.gov.pl/web/funduszmodernizacyjny/geotermia-dla-kutna-dzieki-srodkom-z-nfosigw-powstanie-nowoczesna-cieplownia-wykorzystujaca-energie-z-wnetrza-ziemi",
+   "sources": [
+    {
+     "name": "TED notice 360853-2026, 27 May 2026",
+     "url": "https://ted.europa.eu/en/notice/360853-2026/pdf"
+    },
+    {
+     "name": "City of Kutno, 17 Jun 2021",
+     "url": "https://um.kutno.pl/aktualnosc/kutno-moze-skorzystac-z-geotermii"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.231,
+   "lon": 19.364,
+   "page": "/projects/kutno-geothermal-heating-plant/",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-P36",
+   "name": "Gniezno GT-1: heating use after a completed exploration well",
+   "stage": "In preparation",
+   "pin_fill": "outline",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "Well Gniezno GT-1 completed at 2,252 m, 75.5 °C at 195 m³/h; the full system with a further injection well will involve a multi-year investment process (PIG-PIB).",
+   "source_name": "PIG-PIB geothermal news",
+   "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16642-zakonczono-prace-nad-odwiertem-geotermalnym-gniezno-gt-1.html",
+   "sources": [
+    {
+     "name": "PIG-PIB balance of thermal waters and geothermal energy as of 31.12.2025",
+     "url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf"
+    },
+    {
+     "name": "Przegląd Geologiczny 73(8), 2025",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "active",
+   "country": "PL",
+   "lat": 52.535,
+   "lon": 17.583,
+   "page": "/projects/gniezno-gt-1-heating-use-after-a-completed-exploration-well/",
+   "checked": "2026-12-09"
+  }
+ ],
+ "operating": [
+  {
+   "id": "PL-O01",
+   "name": "Geotermia Podhalańska: Bańska Niżna geothermal heating plant (Podhale)",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": null,
+   "status_label": null,
+   "status_line": "Geothermal heating plant started in 2001 with three production wells and two injection wells (NIK); the PIG-PIB balance as of 31 Dec 2025 lists extraction from all three production wells in 2025.",
+   "source_name": "PIG-PIB balance as of 31 Dec 2025 (published 2026)",
+   "source_url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf",
+   "sources": [
+    {
+     "name": "PEC Geotermia Podhalańska S.A., history page",
+     "url": "https://www.geotermia.pl/historia.html"
+    },
+    {
+     "name": "NIK post-audit statement P/21/067, PEC Geotermia Podhalańska S.A.",
+     "url": "https://nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lkr~p_21_067_202107141213301626257610~id0~01,typ,kj.pdf"
+    },
+    {
+     "name": "Ministry of Climate and Environment, Specyfikacja techniczna (mapping of renewable energy), Tabela 1 Cieplownie Geotermalne w Polsce, 4 Dec 2024, update 10 Feb 2025",
+     "url": "https://www.gov.pl/attachment/ea69f7e2-e22f-40e5-bf6b-571f8da1174c"
+    },
+    {
+     "name": "Przegląd Geologiczny vol. 69 no. 9 (2021), B. Kepinska, Tab. 1",
+     "url": "https://geojournals.pgi.gov.pl/pg/article/download/33241/24384/53916"
+    },
+    {
+     "name": "PIG-PIB news, 1 Dec 2026",
+     "url": "https://www.pgi.gov.pl/aktualnosci/display/17589-rozwoj-geotermii-w-polsce-jak-wody-termalne-moga-zasilac-miejskie-sieci-cieplownicze.html"
+    },
+    {
+     "name": "Ministry of Climate and Environment, answer to interpellation no. 413 (DGK-WD-I.050.1.2024.MSo), 31 Jan 2024",
+     "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTD22JGA/i00413-o1_2.pdf"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 49.4,
+   "lon": 20.02,
+   "shares_pin_with": null,
+   "pipeline_at_site": "PL-P28",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-O02",
+   "name": "Geotermia Pyrzyce: geothermal-gas heating plant",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": null,
+   "status_label": null,
+   "status_line": "URE approved the 20th heat tariff of Geotermia Pyrzyce on 6 Mar 2026; tariff groups are supplied from a geothermal-gas heating plant (URE decision).",
+   "source_name": "URE decision, 6 Mar 2026",
+   "source_url": "https://bip.ure.gov.pl/download/3/20584/GeotermiaPyrzyce.pdf",
+   "sources": [
+    {
+     "name": "Geotermia Pyrzyce Sp. z o.o., heating system page",
+     "url": "https://geotermia-pyrzyce.pl/asp/system-cieplowniczy,27,,1"
+    },
+    {
+     "name": "NIK post-audit statement P/21/067, Geotermia Pyrzyce Sp. z o.o., 28 Jun 2021",
+     "url": "https://nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lsz~p_21_067_202107141213301626257610~id0~01,typ,kj.pdf"
+    },
+    {
+     "name": "PIG-PIB, Bilans i zagospodarowanie zasobów złóż wód termalnych oraz energii geotermalnej w Polsce wg stanu na 31.12.2025 r.",
+     "url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf"
+    },
+    {
+     "name": "Ministry of Climate and Environment, Specyfikacja techniczna (mapping of renewable energy), Tabela 1 Cieplownie Geotermalne w Polsce, 4 Dec 2024, update 10 Feb 2025",
+     "url": "https://www.gov.pl/attachment/ea69f7e2-e22f-40e5-bf6b-571f8da1174c"
+    },
+    {
+     "name": "Przegląd Geologiczny vol. 69 no. 9 (2021), B. Kepinska, Tab. 1",
+     "url": "https://geojournals.pgi.gov.pl/pg/article/download/33241/24384/53916"
+    },
+    {
+     "name": "Sejm subcommittee transcript, 19 Mar 2025",
+     "url": "https://api.sejm.gov.pl/sejm/term10/committees/ESK03S/sittings/16/pdf"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 53.146,
+   "lon": 14.892,
+   "shares_pin_with": null,
+   "pipeline_at_site": null,
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-O03",
+   "name": "Geotermia Mazowiecka: geothermal plant Mszczonów",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": null,
+   "status_label": null,
+   "status_line": "Gas-geothermal heating plant handed over in 2000; water at 42 °C from a depth of 1,700 metres (operator, 19 Nov 2020). The PIG-PIB balance as of 31 Dec 2025 reports extraction from Mszczonów GT-1 in 2025.",
+   "source_name": "URE decision, 27 May 2025",
+   "source_url": "https://bip.ure.gov.pl/download/3/19653/GeotermiaMazowiecka.pdf",
+   "sources": [
+    {
+     "name": "Geotermia Mazowiecka S.A., Zakład Geotermalny Mszczonów, 19 Nov 2020",
+     "url": "https://geotermia.com.pl/aktualnosci/zaklad-geotermalny-mszczonow/"
+    },
+    {
+     "name": "Geotermia Mazowiecka S.A., Historia Firmy, 23 Nov 2020",
+     "url": "https://geotermia.com.pl/aktualnosci/historia-firmy/"
+    },
+    {
+     "name": "Geotermia Mazowiecka S.A., management report for 2024, 31 Mar 2025",
+     "url": "https://mszczonow.esesja.pl/zalaczniki/351468/6-sprawozdanie-zarzadu-2024-geotermia-mazowiecka-sa__3350529.pdf"
+    },
+    {
+     "name": "PIG-PIB, Bilans i zagospodarowanie zasobów złóż wód termalnych oraz energii geotermalnej w Polsce wg stanu na 31.12.2025 r.",
+     "url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf"
+    },
+    {
+     "name": "Ministry of Climate and Environment, Specyfikacja techniczna (mapping of renewable energy), Tabela 1 Cieplownie Geotermalne w Polsce, 4 Dec 2024, update 10 Feb 2025",
+     "url": "https://www.gov.pl/attachment/ea69f7e2-e22f-40e5-bf6b-571f8da1174c"
+    },
+    {
+     "name": "PIG-PIB news, 1 Dec 2026",
+     "url": "https://www.pgi.gov.pl/aktualnosci/display/17589-rozwoj-geotermii-w-polsce-jak-wody-termalne-moga-zasilac-miejskie-sieci-cieplownicze.html"
+    },
+    {
+     "name": "Ministry of Climate and Environment, answer to interpellation no. 413 (DGK-WD-I.050.1.2024.MSo), 31 Jan 2024",
+     "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTD22JGA/i00413-o1_2.pdf"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 51.974,
+   "lon": 20.521,
+   "shares_pin_with": null,
+   "pipeline_at_site": null,
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-O04",
+   "name": "Geotermia Uniejów: geothermal heating plant",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": null,
+   "status_label": null,
+   "status_line": "The heating plant with a total capacity of 7.4 MW supplies heat to about 80% of buildings in Uniejów (operator); the PIG-PIB balance as of 31 Dec 2025 reports extraction from the Uniejów I deposit in 2025.",
+   "source_name": "Geotermia Uniejów Sp. z o.o.",
+   "source_url": "https://geotermia-uniejow.pl/energetyka",
+   "sources": [
+    {
+     "name": "Town of Uniejów, Energia geotermalna",
+     "url": "https://uniejow.pl/energia-geotermalna/"
+    },
+    {
+     "name": "Geotermia Uniejów Sp. z o.o., O nas",
+     "url": "https://geotermia-uniejow.pl/o-nas"
+    },
+    {
+     "name": "PIG-PIB, Bilans i zagospodarowanie zasobów złóż wód termalnych oraz energii geotermalnej w Polsce wg stanu na 31.12.2025 r.",
+     "url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf"
+    },
+    {
+     "name": "Ministry of Climate and Environment, Specyfikacja techniczna (mapping of renewable energy), Tabela 1 Cieplownie Geotermalne w Polsce, 4 Dec 2024, update 10 Feb 2025",
+     "url": "https://www.gov.pl/attachment/ea69f7e2-e22f-40e5-bf6b-571f8da1174c"
+    },
+    {
+     "name": "Przegląd Geologiczny vol. 69 no. 9 (2021), B. Kepinska, Tab. 1",
+     "url": "https://geojournals.pgi.gov.pl/pg/article/download/33241/24384/53916"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 51.974,
+   "lon": 18.793,
+   "shares_pin_with": null,
+   "pipeline_at_site": null,
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-O05",
+   "name": "G-Term Energy: geothermal heating plant Stargard",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": true,
+   "status_label": "Status open, not verified",
+   "status_line": "The URE tariff decision for PEC Stargard of 16 Dec 2025 names a geothermal source owned by G-TERM Energy as one of two heat sources; the PIG-PIB balance lists extraction from Stargard GT-6 in 2025.",
+   "source_name": "PIG-PIB balance as of 31 Dec 2025 (published 2026)",
+   "source_url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf",
+   "sources": [
+    {
+     "name": "URE decision OSZ.OSZ-2.4210.1.17.2025.EŻ (PEC Stargard), 16 Dec 2025",
+     "url": "https://bip.ure.gov.pl/download/3/20317/PECStargard.pdf"
+    },
+    {
+     "name": "NIK post-audit statement P/21/067, G-Term Energy Sp. z o.o., Aug 2021",
+     "url": "https://nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lsz~p_21_067_202107141213301626257610~id1~01,typ,kj.pdf"
+    },
+    {
+     "name": "PEC Stargard, System ciepłowniczy",
+     "url": "https://pec.stargard.pl/pec/system-cieplowniczy/"
+    },
+    {
+     "name": "Sejm subcommittee transcript, 19 Mar 2025",
+     "url": "https://api.sejm.gov.pl/sejm/term10/committees/ESK03S/sittings/16/pdf"
+    },
+    {
+     "name": "Ministry of Climate and Environment, Specyfikacja techniczna (mapping of renewable energy), Tabela 1 Cieplownie Geotermalne w Polsce, 4 Dec 2024, update 10 Feb 2025",
+     "url": "https://www.gov.pl/attachment/ea69f7e2-e22f-40e5-bf6b-571f8da1174c"
+    },
+    {
+     "name": "Przegląd Geologiczny vol. 69 no. 9 (2021), B. Kepinska, Tab. 1",
+     "url": "https://geojournals.pgi.gov.pl/pg/article/download/33241/24384/53916"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 53.336,
+   "lon": 15.05,
+   "shares_pin_with": null,
+   "pipeline_at_site": null,
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-O06",
+   "name": "Geotermia Poddębice: geothermal heating plant",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": null,
+   "status_label": null,
+   "status_line": "URE approved the heat tariff of Geotermia Poddębice on 4 Mar 2026 (URE decision); well Poddębice GT-2, depth 2,101 m, outflow temperature 71 °C (operator, 10 Dec 2020).",
+   "source_name": "URE decision, 4 Mar 2026",
+   "source_url": "https://bip.ure.gov.pl/download/3/20570/GeotermiaPoddebice.pdf",
+   "sources": [
+    {
+     "name": "Geotermia Poddębice Sp. z o.o., 10 Dec 2020",
+     "url": "https://geotermia.poddebice.pl/podwojny-jubileusz-geotermii-poddebice/"
+    },
+    {
+     "name": "Geotermia Poddębice Sp. z o.o., O spółce",
+     "url": "https://geotermia.poddebice.pl/o-spolce/"
+    },
+    {
+     "name": "PIG-PIB, Bilans i zagospodarowanie zasobów złóż wód termalnych oraz energii geotermalnej w Polsce wg stanu na 31.12.2025 r.",
+     "url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf"
+    },
+    {
+     "name": "Ministry of Climate and Environment, Specyfikacja techniczna (mapping of renewable energy), Tabela 1 Cieplownie Geotermalne w Polsce, 4 Dec 2024, update 10 Feb 2025",
+     "url": "https://www.gov.pl/attachment/ea69f7e2-e22f-40e5-bf6b-571f8da1174c"
+    },
+    {
+     "name": "Przegląd Geologiczny vol. 69 no. 9 (2021), B. Kepinska, Tab. 1",
+     "url": "https://geojournals.pgi.gov.pl/pg/article/download/33241/24384/53916"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 51.893,
+   "lon": 18.956,
+   "shares_pin_with": null,
+   "pipeline_at_site": null,
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-O07",
+   "name": "Geotermia Toruń: geothermal heating plant",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": null,
+   "status_label": null,
+   "status_line": "The geothermal heating plant was opened on 12 Oct 2022; geothermal heat is to make up about 8 percent of the district heating system managed by PGE Toruń (City of Toruń, 12 Oct 2022).",
+   "source_name": "City of Toruń, 12 Oct 2022",
+   "source_url": "https://torun.pl/pl/aktualnosc/otwarcie-cieplowni-geotermalnej",
+   "sources": [
+    {
+     "name": "Ministry of Climate and Environment, 12 Oct 2022",
+     "url": "https://www.gov.pl/web/klimat/minister-anna-moskwa-na-otwarciu-cieplowni-geotermalnej-w-toruniu"
+    },
+    {
+     "name": "URE decision OPO.ZT.4210.2.2025.ASz1, 30 Sep 2025",
+     "url": "https://bip.ure.gov.pl/download/3/20025/GeotermiaTorun.pdf"
+    },
+    {
+     "name": "PIG-PIB, Bilans i zagospodarowanie zasobów złóż wód termalnych oraz energii geotermalnej w Polsce wg stanu na 31.12.2025 r.",
+     "url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf"
+    },
+    {
+     "name": "Ministry of Climate and Environment, Specyfikacja techniczna (mapping of renewable energy), Tabela 1 Cieplownie Geotermalne w Polsce, 4 Dec 2024, update 10 Feb 2025",
+     "url": "https://www.gov.pl/attachment/ea69f7e2-e22f-40e5-bf6b-571f8da1174c"
+    },
+    {
+     "name": "PIG-PIB news, 1 Dec 2026",
+     "url": "https://www.pgi.gov.pl/aktualnosci/display/17589-rozwoj-geotermii-w-polsce-jak-wody-termalne-moga-zasilac-miejskie-sieci-cieplownicze.html"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 53.014,
+   "lon": 18.598,
+   "shares_pin_with": null,
+   "pipeline_at_site": null,
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-O08",
+   "name": "Geotermia Koło: geothermal heating plant",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": null,
+   "status_label": null,
+   "status_line": "Opened in March 2024 with two wells, water temperature above 90 °C (City of Koło, 2 Mar 2024); the company reports 62,949.60 GJ of heat from geothermal sources for 2025 (operator, 4 Feb 2026).",
+   "source_name": "Geotermia Koło Sp. z o.o., page updated 4 Feb 2026",
+   "source_url": "https://geotermiakolo.pl/strona/2/informacje-ogolne",
+   "sources": [
+    {
+     "name": "Ministry of Climate and Environment, 1 Mar 2024",
+     "url": "https://www.gov.pl/web/klimat/otwarcie-cieplowni-geotermalnej-w-kole"
+    },
+    {
+     "name": "City of Koło, 2 Mar 2024",
+     "url": "https://www.kolo.pl/wiadomosc/11422/ciepownia-geotermalna-w-kole-oficjalnie-otwarta"
+    },
+    {
+     "name": "PIG-PIB, Geotermia w Kole oficjalnie otwarta",
+     "url": "https://www.pgi.gov.pl/geotermia/14936-geotermia-w-kole-oficjalnie-otwarta.html"
+    },
+    {
+     "name": "Geotermia Koło Sp. z o.o., management report for 2023, 14 Jun 2024",
+     "url": "https://bip.kolo.pl/attachments/download/16320"
+    },
+    {
+     "name": "Przegląd Geologiczny vol. 73 no. 8 (2025), MKiŚ and NFOŚiGW summary 2023 to 2024",
+     "url": "https://www.gov.pl/attachment/f9125fc2-2013-42f6-860d-2a88964c574a"
+    },
+    {
+     "name": "PIG-PIB, Bilans i zagospodarowanie zasobów złóż wód termalnych oraz energii geotermalnej w Polsce wg stanu na 31.12.2025 r.",
+     "url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf"
+    },
+    {
+     "name": "Ministry of Climate and Environment, Specyfikacja techniczna (mapping of renewable energy), Tabela 1 Cieplownie Geotermalne w Polsce, 4 Dec 2024, update 10 Feb 2025",
+     "url": "https://www.gov.pl/attachment/ea69f7e2-e22f-40e5-bf6b-571f8da1174c"
+    },
+    {
+     "name": "Sejm subcommittee transcript, 19 Mar 2025",
+     "url": "https://api.sejm.gov.pl/sejm/term10/committees/ESK03S/sittings/16/pdf"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 52.2,
+   "lon": 18.638,
+   "shares_pin_with": null,
+   "pipeline_at_site": null,
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-O09",
+   "name": "PEC Sieradz: geothermal-biomass heating plant",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": null,
+   "status_label": null,
+   "status_line": "Geothermal-biomass heating plant with production well Sieradz GT-1 and injection well Sieradz GT-2 (operator, Oct 2024); the PIG-PIB balance as of 31 Dec 2025 reports extraction from Sieradz GT-1 in 2025.",
+   "source_name": "PEC Sieradz presentation at PIG-PIB forum, Oct 2024",
+   "source_url": "https://www.pgi.gov.pl/dokumenty-pig-pib-all/aktualnosci-2024/2-forum-nowe-perspektywy-rozwoju-geotermii-w-polsce/10559-geotermia-sieradz.html",
+   "sources": [
+    {
+     "name": "City of Sieradz, 19 Apr 2024",
+     "url": "https://sieradz.eu/energia-plynaca-z-ziemi"
+    },
+    {
+     "name": "Sejm subcommittee transcript, 19 Mar 2025",
+     "url": "https://api.sejm.gov.pl/sejm/term10/committees/ESK03S/sittings/16/pdf"
+    },
+    {
+     "name": "PIG-PIB, Bilans i zagospodarowanie zasobów złóż wód termalnych oraz energii geotermalnej w Polsce wg stanu na 31.12.2025 r.",
+     "url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf"
+    },
+    {
+     "name": "Ministry of Climate and Environment, Specyfikacja techniczna (mapping of renewable energy), Tabela 1 Cieplownie Geotermalne w Polsce, 4 Dec 2024, update 10 Feb 2025",
+     "url": "https://www.gov.pl/attachment/ea69f7e2-e22f-40e5-bf6b-571f8da1174c"
+    },
+    {
+     "name": "PIG-PIB news, 1 Dec 2026",
+     "url": "https://www.pgi.gov.pl/aktualnosci/display/17589-rozwoj-geotermii-w-polsce-jak-wody-termalne-moga-zasilac-miejskie-sieci-cieplownicze.html"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 51.596,
+   "lon": 18.73,
+   "shares_pin_with": null,
+   "pipeline_at_site": null,
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "PL-O10",
+   "name": "MPEC-Konin: geothermal heating plant",
+   "stage": "Operating",
+   "pin_fill": "grey",
+   "status_open": null,
+   "status_label": null,
+   "status_line": "Officially opened as the tenth geothermal heating plant in Poland (MPEC-Konin, 27 Oct 2025); geothermal water above 90 °C, design capacity 8.1 MW (City of Konin, 27 Oct 2025).",
+   "source_name": "MPEC-Konin Sp. z o.o., 27 Oct 2025",
+   "source_url": "https://mpec.konin.pl/aktualnosci/cieplownia-geotermalna-w-koninie-otwarta/",
+   "sources": [
+    {
+     "name": "City of Konin, 27 Oct 2025",
+     "url": "https://www.konin.pl/index.php/jeden-news-1432/cieplownia-geotermalna-oddana-do-uzytku.html"
+    },
+    {
+     "name": "Ministry of Climate and Environment, 27 Oct 2025",
+     "url": "https://www.gov.pl/web/climate/geothermal-heating-plant-in-konin-is-open"
+    },
+    {
+     "name": "NFOŚiGW, 28 Oct 2025",
+     "url": "https://www.gov.pl/web/nfosigw/uroczyste-otwarcie-cieplowni-geotermalnej-w-Koninie"
+    },
+    {
+     "name": "PIG-PIB, Bilans i zagospodarowanie zasobów złóż wód termalnych oraz energii geotermalnej w Polsce wg stanu na 31.12.2025 r.",
+     "url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf"
+    },
+    {
+     "name": "PIG-PIB news, 1 Dec 2026",
+     "url": "https://www.pgi.gov.pl/aktualnosci/display/17589-rozwoj-geotermii-w-polsce-jak-wody-termalne-moga-zasilac-miejskie-sieci-cieplownicze.html"
+    }
+   ],
+   "location_note": "Location approximate (municipality level)",
+   "paused_chip": null,
+   "approx": true,
+   "kind": "operating",
+   "country": "PL",
+   "lat": 52.223,
+   "lon": 18.251,
+   "shares_pin_with": null,
+   "pipeline_at_site": "PL-P34",
+   "checked": "2026-12-09"
+  }
+ ]
+}
