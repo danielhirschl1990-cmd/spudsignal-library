@@ -1,0 +1,178 @@
+<!doctype html><html data-ss-tabs="2.0" lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build your briefing | SpudSignal</title><meta name="description" content="Pick up to 15 deep geothermal projects from the SpudSignal map and save them as one sourced briefing document. Free, no sign-up."><link rel="canonical" href="https://spudsignal.com/briefing/"><meta property="og:title" content="Build your briefing | SpudSignal"><meta property="og:description" content="Pick up to 15 deep geothermal projects from the SpudSignal map and save them as one sourced briefing document. Free, no sign-up."><meta property="og:url" content="https://spudsignal.com/briefing/"><meta property="og:type" content="website"><meta property="og:site_name" content="SpudSignal"><meta property="og:image" content="https://spudsignal.com/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/spudsignal.css"><script src="/assets/ss-url.js" defer></script><style>:root{--navy:#0F2A3D;--orange:#E97828;--gb:#C8D2DC}
+main.ss-main{padding-top:4px}.ss-head-plain{margin-top:0}html,body{max-width:100%;overflow-x:hidden}
+.bf{max-width:860px}
+.subtabs{display:flex;gap:4px;border-bottom:1px solid var(--gb);margin:0 0 16px;overflow-x:auto}.subtabs a{padding:10px 16px;font-weight:600;color:#4a6072;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}.subtabs a[aria-current=page]{color:var(--navy);border-bottom-color:var(--navy)}.subtabs a:hover{color:var(--navy)}.bf .lead{font-size:15.5px;line-height:1.55;margin:6px 0 14px}
+.bfbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.bfbar input,.bfbar select{font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--gb);border-radius:8px;background:#fff;color:var(--navy);min-height:42px}
+.bfbar input{flex:1 1 220px;min-width:0}
+.bflist{background:#fff;border:1px solid var(--gb);border-radius:8px;max-height:380px;overflow:auto;margin:0;padding:0;list-style:none}
+.bflist li{border-bottom:1px solid #E6EBF0}.bflist li:last-child{border-bottom:0}
+.bflist label{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;cursor:pointer;font-size:14.5px;line-height:1.35}
+.bflist input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:var(--navy)}
+.bflist .n{font-weight:bold;color:var(--navy)}.bflist .m{display:block;color:#4a6072;font-size:12.5px}
+.bflist li.off label{cursor:not-allowed;opacity:.5}
+.bfmode{border:0;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}.bfmode legend{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#4a6072;padding:0;margin:0 0 5px}
+.bfmode label{flex:1 1 240px;display:flex;gap:8px;align-items:baseline;background:#fff;border:1px solid var(--gb);border-radius:8px;padding:9px 12px;font-size:14px;cursor:pointer;color:var(--navy)}.bfmode label:has(input:checked){border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}.bfmode input{accent-color:var(--navy);margin:0;flex:none}.bfmode span{color:#4a6072;font-size:12.5px}
+.bfnone{padding:14px;color:#4a6072;font-size:14px}
+.bfact{position:sticky;bottom:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:#F4F6F8;padding:10px 0;margin:8px 0 0}
+.bfact .cnt{font-weight:bold;color:var(--navy);font-size:15px}.bfact .cnt.full{color:#a34a05}
+.bfbtn{font:inherit;font-size:15px;font-weight:bold;border:0;border-radius:20px;padding:10px 20px;background:var(--orange);color:#fff;cursor:pointer;min-height:42px}
+.bfbtn:hover,.bfbtn:focus-visible{background:var(--navy)}.bfbtn[disabled]{background:#B9C4CE;cursor:not-allowed}
+.bfbtn.sec{background:#fff;color:var(--navy);border:1px solid var(--gb);font-weight:normal}
+.bfhint{font-size:12.5px;color:#4a6072;margin:0}
+.bfwarn{margin:10px 0 0;background:#fff;border:1px solid var(--gb);border-left:4px solid var(--orange);border-radius:0 8px 8px 0;padding:10px 14px;font-size:14px;line-height:1.45;color:var(--navy)}.bfwarn p{margin:0 0 8px}.bfwarn a.bfbtn{display:inline-flex;align-items:center;box-sizing:border-box;line-height:1.2;text-decoration:none}
+.bfprev{font-size:17px;margin:26px 0 10px;padding-bottom:5px;border-bottom:2px solid var(--orange)}
+/* the document */
+#doc{background:#fff;border:1px solid var(--gb);border-radius:8px;overflow:hidden;color:var(--navy);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#doc table.run{width:100%;border-collapse:collapse}#doc table.run td{padding:0}
+.drun{display:none}
+.dcov{background:var(--navy);color:#fff;padding:26px 28px 22px;display:flex;gap:20px;align-items:flex-start;justify-content:space-between;border-bottom:5px solid var(--orange)}
+.dcov .br{display:flex;align-items:center;gap:9px;font-weight:bold;font-size:15px;letter-spacing:.02em}.dcov .br img{width:28px;height:28px}
+.dcov .k{margin:20px 0 4px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#F4B27E}
+.dcov h2{margin:0;border:0;padding:0;font-size:28px;line-height:1.15;color:#fff}
+.dcov .st{margin:10px 0 0;font-size:14px;line-height:1.45;color:#D5DEE6}
+.dqr{flex:none;width:112px;text-align:center;font-size:10.5px;line-height:1.3;color:#D5DEE6}
+.dqr svg{display:block;width:112px;height:112px;border-radius:6px;margin:0 0 5px}
+.dbody{padding:8px 28px 22px}
+.dtoc{margin:14px 0 4px;padding:0 0 0 20px;font-size:13.5px;line-height:1.5;columns:2;column-gap:28px}.dtoc li{break-inside:avoid}
+.dp{break-inside:avoid;page-break-inside:avoid;border-top:1px solid var(--gb);padding:16px 0 4px;margin-top:14px}
+.dp .top{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.dp h3{margin:0;font-size:18px;line-height:1.25;color:var(--navy)}
+.dp .num{color:var(--orange);margin-right:6px}
+.chip{display:inline-block;font-size:11px;font-weight:bold;letter-spacing:.04em;text-transform:uppercase;border-radius:4px;padding:2px 7px;border:1.4px solid var(--navy);white-space:nowrap}
+.chip.ex{background:var(--navy);color:#fff}.chip.te{background:#F2C230}.chip.pr{background:#fff}
+.dp .meta{margin:4px 0 8px;font-size:12.5px;color:#4a6072}
+.dp .flag{display:inline-block;margin:0 0 8px;font-size:12px;font-weight:bold;border:1.4px dashed #8FA3B5;border-radius:4px;padding:2px 8px;color:#4a6072;background:#fff}
+.dp .sl{margin:0 0 8px;font-size:14.5px;line-height:1.5}
+.dp .sh{margin:0;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#4a6072}
+.dp ul{margin:3px 0 8px;padding-left:18px;font-size:12.5px;line-height:1.45}.dp ul a{color:var(--navy);overflow-wrap:anywhere}
+.dp .u{display:block;color:#4a6072;font-size:11px;overflow-wrap:anywhere}
+.dp .pg{font-size:12.5px;margin:0 0 6px}.dp .pg a{color:var(--navy);font-weight:bold}
+.dend{break-inside:avoid;margin-top:18px;border-left:4px solid var(--orange);background:#F4F6F8;padding:12px 14px;border-radius:0 6px 6px 0;font-size:13px;line-height:1.5}
+.dend b{font-size:14.5px}.dend p{margin:0 0 6px}.dend p:last-child{margin:0;color:#4a6072;font-size:11.5px}
+#doc.short .dcov{padding:14px 20px 12px;align-items:center}#doc.short .dcov .k{margin:8px 0 2px}#doc.short .dcov h2{font-size:20px}#doc.short .dcov .st{margin:4px 0 0;font-size:11.5px}
+#doc.short .dqr{width:64px;font-size:8.5px}#doc.short .dqr svg{width:64px;height:64px;margin-bottom:3px}
+#doc.short .dbody{padding:2px 20px 14px}#doc.short .dp{padding:7px 0 0;margin-top:7px}#doc.short .dp:first-child{border-top:0}
+#doc.short .dp h3{font-size:12.5px}#doc.short .chip{font-size:8.5px;padding:1px 5px}#doc.short .dp .flag{font-size:9.5px;margin:2px 0 0;padding:0 5px}
+#doc.short .dp .sl{font-size:10.5px;line-height:1.38;margin:2px 0 2px}#doc.short .dp .src{font-size:9.5px;line-height:1.35;margin:0;color:#4a6072}#doc.short .dp .src a{color:var(--navy)}
+#doc.short .dend{margin-top:10px;padding:7px 10px;font-size:9.5px;line-height:1.4}#doc.short .dend b{font-size:10.5px}#doc.short .dend p{margin:0 0 3px}#doc.short .dend p:last-child{font-size:8.5px}
+.dempty{padding:26px 28px;color:#4a6072;font-size:14.5px}
+@media(max-width:600px){.dcov{padding:20px 16px 18px;flex-direction:column}.dcov h2{font-size:23px}.dbody{padding:4px 16px 18px}.dtoc{columns:1}.bflist{max-height:320px}.bfact{padding:8px 0}}
+@media(max-width:760px){.bfact{bottom:calc(64px + env(safe-area-inset-bottom,0px));flex-wrap:nowrap;gap:8px}.bfact .cnt{font-size:13.5px;flex:1 1 auto}.bfbtn{padding:10px 14px;font-size:14px;white-space:nowrap}}
+.drun+*{margin-top:0}
+@page{size:A4;margin:14mm 14mm 14mm}
+@media print{
+#doc.short .drun{margin-bottom:6px}
+html,body{background:#fff!important;overflow:visible!important}
+.appnav,.skip,.ss-head,.subtabs,.bfpick,.bfprev,footer.ss-foot{display:none!important}
+body.has-appnav,main.ss-main,.bf{padding:0!important;margin:0!important;max-width:none!important}
+#doc{border:0;border-radius:0;overflow:visible}
+.drun{display:block;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#4a6072;padding:0 0 6px;border-bottom:1px solid var(--gb);margin:0 0 10px}
+.drun b{color:var(--navy)}
+.dbody{padding:4px 0 0}.dcov{padding:22px 22px 18px}
+.dp ul a{text-decoration:none}
+.bfhint,.bfwarn{display:none!important}
+}
+</style></head><body class="has-appnav"><a class="skip" href="#content">Skip to content</a><nav class="appnav" aria-label="Main"><a class="ab" href="/"><img src="/map/logo-v3-dark.png" alt="" width="32" height="32"><b>SpudSignal</b></a><div class="al"><a class="tab" href="/map/" data-carry="/map/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Map</span></a><a class="tab" href="/tenders/" data-carry="/tenders/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></svg><span>Tenders</span></a><a class="tab" href="/projects/" data-carry="/projects/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10"/><path d="M7 13h10"/><path d="M7 17h6"/></svg><span>Projects</span></a><a class="tab" href="/issues/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>Issues</span></a><a class="tab" href="/library/" data-carry="/library/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M8 7h7"/><path d="M8 11h7"/></svg><span>Library</span></a></div><a class="wn" href="/whats-new/"><span>What’s new</span><span class="vtag" data-version>Update 3.0</span></a><a class="sub" href="https://spudsignal.beehiiv.com/subscribe?utm_source=briefing&amp;utm_medium=nav">Subscribe</a></nav>
+<main class="ss-main"><article class="bf"><header class="ss-head ss-head-plain"><p class="k">SpudSignal · Analysis</p><h1 id="content" tabindex="-1">Build your briefing</h1></header>
+<nav class="subtabs" aria-label="Analysis sections"><a href="/analysis/">History</a><a href="/briefing/" aria-current="page">Briefing</a></nav>
+<div class="bfpick">
+<p class="lead">Pick up to 15 projects from the SpudSignal map and save them as one document: current status, last check date and every source, ready to print or send. Free, no sign-up.</p>
+<div class="bfbar"><input id="bfq" type="search" placeholder="Search project or operator" aria-label="Search projects"><select id="bfc" aria-label="Country"><option value="">All countries</option></select><select id="bfs" aria-label="Stage"><option value="">All stages</option></select></div>
+<ul class="bflist" id="bflist" aria-label="Projects"><li class="bfnone">Loading projects.</li></ul>
+<fieldset class="bfmode"><legend>Format</legend><label><input type="radio" name="bfm" value="full" checked> <b>Full</b> <span>status, check date and every source</span></label><label><input type="radio" name="bfm" value="short"> <b>Short</b> <span>the essentials, one main source per project</span></label></fieldset>
+<div class="bfact"><span class="cnt" id="bfcnt" aria-live="polite">0 of 15 selected</span><button class="bfbtn" id="bfgo" type="button" disabled>Download PDF</button><button class="bfbtn sec" id="bfclr" type="button">Clear</button></div><p class="bfhint">Creates the PDF on your device, nothing is uploaded. The limit is 15 projects per briefing.</p>
+<div class="bfwarn" id="bfready" hidden role="status"><p><b>Your briefing is ready.</b> <span id="bfmeta"></span></p><a class="bfbtn" id="bfopen" href="#" download>Open PDF</a></div>
+<div class="bfwarn" id="bfwarn" hidden role="status"><p><b>The PDF could not be created in this browser.</b> Open this page in Safari or Chrome and try again. Your selection is kept in the link.</p><button class="bfbtn sec" id="bfshare" type="button" hidden>Share or open link</button> <button class="bfbtn sec" id="bfcopy" type="button">Copy link</button></div>
+</div>
+<h2 class="bfprev">Preview</h2>
+<div id="doc"><p class="dempty">Select projects above to build the briefing.</p></div>
+<noscript><p>This page needs JavaScript. All projects are also on the <a href="/projects/">project list</a>.</p></noscript>
+</article>
+<template id="bfqr"><svg role="img" aria-label="QR code: spudsignal.com/map" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" class="segno"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#0f2a3d" d="M2 2.5h7m4 0h1m2 0h1m1 0h5m2 0h1m2 0h7m-33 1h1m5 0h1m3 0h2m1 0h1m1 0h2m3 0h2m4 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h2m2 0h2m2 0h6m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m4 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m5 0h5m2 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h3m3 0h3m3 0h2m2 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h4m3 0h1m3 0h5m-24 1h1m1 0h5m2 0h3m1 0h7m2 0h1m3 0h5m-31 1h1m7 0h1m3 0h1m3 0h1m1 0h3m2 0h1m2 0h2m1 0h2m1 0h1m-33 1h4m1 0h2m1 0h2m2 0h1m2 0h2m3 0h1m1 0h1m1 0h3m1 0h1m1 0h2m-31 1h1m1 0h3m3 0h3m4 0h1m2 0h1m1 0h1m3 0h1m2 0h5m-33 1h5m1 0h1m2 0h1m2 0h1m3 0h2m2 0h1m1 0h1m1 0h2m2 0h2m-29 1h5m2 0h1m1 0h1m5 0h3m1 0h2m1 0h1m2 0h2m1 0h1m1 0h2m-33 1h3m1 0h3m1 0h1m2 0h7m2 0h1m1 0h1m2 0h2m2 0h1m1 0h1m-30 1h1m2 0h1m2 0h2m2 0h1m1 0h3m3 0h3m2 0h2m2 0h2m-31 1h7m1 0h1m2 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h2m1 0h3m2 0h1m-32 1h3m4 0h1m5 0h1m3 0h4m1 0h1m1 0h3m1 0h4m-32 1h6m1 0h1m1 0h1m1 0h5m5 0h1m4 0h2m1 0h2m-30 1h1m1 0h2m1 0h1m3 0h2m1 0h1m1 0h1m1 0h5m3 0h7m-33 1h3m3 0h1m1 0h2m1 0h2m3 0h2m1 0h1m4 0h2m1 0h3m1 0h2m-33 1h6m8 0h1m2 0h4m2 0h1m1 0h2m2 0h2m1 0h1m-33 1h1m3 0h1m1 0h1m3 0h7m5 0h1m5 0h4m-32 1h1m3 0h2m1 0h2m4 0h4m3 0h2m2 0h4m1 0h3m-32 1h1m1 0h5m3 0h1m6 0h1m4 0h8m1 0h2m-25 1h2m1 0h1m5 0h3m1 0h1m1 0h2m3 0h1m1 0h2m-32 1h7m3 0h4m1 0h1m2 0h1m3 0h3m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h1m3 0h2m1 0h1m4 0h2m1 0h2m3 0h4m-32 1h1m1 0h3m1 0h1m1 0h1m5 0h2m1 0h1m1 0h2m1 0h1m1 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m2 0h4m1 0h2m2 0h1m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h3m1 0h1m1 0h2m2 0h4m-28 1h1m5 0h1m2 0h3m3 0h2m3 0h3m5 0h3m-31 1h7m1 0h4m1 0h5m4 0h3m1 0h2m3 0h1"/></svg></template>
+<script src="/map/testlayers.js"></script>
+<script src="/assets/briefing-pdf.js"></script>
+<script>
+(function(){
+var MAX=15,CN={DE:'Germany',AT:'Austria',CH:'Switzerland',NL:'Netherlands',FR:'France',PL:'Poland',HU:'Hungary',HR:'Croatia',BE:'Belgium',IT:'Italy',GB:'United Kingdom',DK:'Denmark'};
+var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var all=((window.SS_TEST||{}).active||[]).slice().sort(function(a,b){return (CN[a.country]||a.country||'').localeCompare(CN[b.country]||b.country||'')||a.name.localeCompare(b.name)});
+var sel=[],mode='full',$=function(i){return document.getElementById(i)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function fd(iso){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(iso||'');return m?(+m[3])+' '+MON[+m[2]-1]+' '+m[1]:''}
+function today(){var d=new Date();return d.getDate()+' '+MON[d.getMonth()]+' '+d.getFullYear()}
+function cn(p){return CN[p.country]||p.country||''}
+function chip(p){var c=p.stage==='In execution'?'ex':p.stage==='In tender'?'te':'pr';return '<span class="chip '+c+'">'+esc(p.stage)+'</span>'}
+function srcs(p){var out=[],seen={};[{name:p.source_name,url:p.source_url}].concat(p.sources||[]).forEach(function(s){if(!s||!/^https?:\/\//.test(s.url||'')||seen[s.url])return;seen[s.url]=1;out.push(s)});return out}
+function opts(id,vals,lab){var el=$(id);vals.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=lab?lab(v):v;el.appendChild(o)})}
+function uniq(k){var s={};all.forEach(function(p){if(p[k])s[p[k]]=1});return Object.keys(s)}
+function list(){
+ var q=$('bfq').value.trim().toLowerCase(),c=$('bfc').value,s=$('bfs').value,full=sel.length>=MAX;
+ var rows=all.filter(function(p){return(!c||p.country===c)&&(!s||p.stage===s)&&(!q||(p.name+' '+(p.source_name||'')+' '+cn(p)).toLowerCase().indexOf(q)>-1)});
+ $('bflist').innerHTML=rows.length?rows.map(function(p){var on=sel.indexOf(p.id)>-1,off=full&&!on;
+  return '<li'+(off?' class="off"':'')+'><label><input type="checkbox" value="'+esc(p.id)+'"'+(on?' checked':'')+(off?' disabled':'')+'><span><span class="n">'+esc(p.name)+'</span><span class="m">'+esc(cn(p))+' · '+esc(p.stage)+'</span></span></label></li>'}).join(''):'<li class="bfnone">No project matches these filters.</li>';
+ var cnt=$('bfcnt');cnt.textContent=sel.length+' of '+MAX+' selected'+(full?'. Limit reached.':'');cnt.className='cnt'+(full?' full':'');
+ $('bfgo').disabled=!sel.length;
+}
+function picked(){return sel.map(function(id){return all.filter(function(p){return p.id===id})[0]}).filter(Boolean)}
+function doc(){
+ var ps=picked();if(ps.length&&window.SSBriefingPDF)window.SSBriefingPDF.load().catch(function(){});if($('bfready'))$('bfready').hidden=true;
+ if(!ps.length){$('doc').className='';$('doc').innerHTML='<p class="dempty">Select projects above to build the briefing.</p>';return}
+ var h='<table class="run"><thead><tr><td><p class="drun"><b>SpudSignal</b> project briefing · '+today()+' · spudsignal.com</p></td></tr></thead><tbody><tr><td>';
+ h+='<div class="dcov"><div><div class="br"><img src="/map/logo-v3-dark.png" alt="" width="28" height="28">SpudSignal</div><p class="k">Project briefing</p><h2>Deep geothermal: '+ps.length+' selected project'+(ps.length>1?'s':'')+'</h2><p class="st">As of '+today()+'. Built from public sources. Each entry shows its sources and the date it was last checked.</p></div><div class="dqr">'+$('bfqr').innerHTML+'Live map and updates: spudsignal.com</div></div>';
+ h+='<div class="dbody">';if(mode==='full')h+='<ol class="dtoc">'+ps.map(function(p){return '<li>'+esc(p.name)+' ('+esc(cn(p))+')</li>'}).join('')+'</ol>';
+ ps.forEach(function(p,i){var ss=srcs(p),ck=fd(p.checked),ch=fd(p.changed);
+  if(mode==='short'){var f=[];if(p.status_open||p.status_label)f.push(p.status_label||'Status open, not verified');if(p.paused_chip)f.push(p.paused_chip);
+   h+='<section class="dp"><div class="top"><h3><span class="num">'+(i+1)+'</span>'+esc(p.name)+' <span style="font-weight:normal;color:#4a6072">· '+esc(cn(p))+'</span></h3>'+chip(p)+'</div>';
+   if(f.length)h+='<p class="flag">'+f.map(esc).join(' · ')+'</p>';
+   h+='<p class="sl">'+esc(p.status_line)+'</p><p class="src">'+(ss.length?'Source: <a href="'+esc(ss[0].url)+'" rel="noopener">'+esc(ss[0].name||ss[0].url)+'</a>'+(ss.length>1?' and '+(ss.length-1)+' more':'')+' · ':'')+(ck?'Checked '+ck+' · ':'')+(p.page&&p.page.charAt(0)==='/'?'<a href="https://spudsignal.com'+esc(p.page)+'?utm_source=briefing&amp;utm_medium=pdf">spudsignal.com'+esc(p.page)+'</a>':'')+'</p></section>';return}
+  h+='<section class="dp"><div class="top"><h3><span class="num">'+(i+1)+'</span>'+esc(p.name)+'</h3>'+chip(p)+'</div>';
+  h+='<p class="meta">'+esc(cn(p))+(ck?' · Last checked at source: '+ck:'')+(ch?' · Status changed: '+ch:'')+'</p>';
+  var fl=[];if(p.status_open||p.status_label)fl.push(p.status_label||'Status open, not verified');if(p.paused_chip)fl.push(p.paused_chip);
+  if(fl.length)h+='<p class="flag">'+fl.map(esc).join(' · ')+'</p>';
+  h+='<p class="sl">'+esc(p.status_line)+'</p>';
+  if(ss.length)h+='<p class="sh">Sources</p><ul>'+ss.map(function(s){return '<li><a href="'+esc(s.url)+'" rel="noopener">'+esc(s.name||s.url)+'</a><span class="u">'+esc(s.url)+'</span></li>'}).join('')+'</ul>';
+  if(p.page&&p.page.charAt(0)==='/')h+='<p class="pg">Full entry with updates: <a href="https://spudsignal.com'+esc(p.page)+'?utm_source=briefing&amp;utm_medium=pdf">spudsignal.com'+esc(p.page)+'</a></p>';
+  h+='</section>'});
+ h+='<div class="dend"><p><b>This briefing is a snapshot.</b> Project status changes week by week. SpudSignal tracks deep geothermal projects, tenders and licences in Europe and sends what changed every Monday, free: <a href="https://spudsignal.com/?utm_source=briefing&amp;utm_medium=pdf">spudsignal.com</a></p><p>Free to use with credit and a link to spudsignal.com. Commercial reuse needs permission, see spudsignal.com/terms. Entries are provided for information only, without guarantee of completeness or accuracy. The original document is authoritative.</p></div>';
+ h+='</div></td></tr></tbody></table>';
+ $('doc').innerHTML=h;$('doc').className=mode==='short'?'short':'';
+}
+function save(){try{history.replaceState(null,'',sel.length?'#p='+sel.join(',')+(mode==='short'?'&f=short':''):location.pathname+location.search)}catch(e){}}
+function load(){var m=/[#&]p=([^&]*)/.exec(location.hash);if(m)decodeURIComponent(m[1]).split(',').forEach(function(id){if(sel.length<MAX&&sel.indexOf(id)<0&&all.some(function(p){return p.id===id}))sel.push(id)});
+ if(/[#&]f=short/.test(location.hash)){mode='short';[].forEach.call(document.getElementsByName('bfm'),function(r){r.checked=r.value==='short'})}}
+function draw(){list();doc();save()}
+opts('bfc',uniq('country').sort(function(a,b){return (CN[a]||a).localeCompare(CN[b]||b)}),function(v){return CN[v]||v});
+opts('bfs',['In tender','In execution','In preparation'].filter(function(s){return uniq('stage').indexOf(s)>-1}));
+$('bflist').addEventListener('change',function(e){var id=e.target.value,i=sel.indexOf(id);if(e.target.checked){if(i<0&&sel.length<MAX)sel.push(id)}else if(i>-1)sel.splice(i,1);draw()});
+['bfq','bfc','bfs'].forEach(function(i){$(i).addEventListener('input',list)});
+[].forEach.call(document.getElementsByName('bfm'),function(r){r.addEventListener('change',function(){if(r.checked){mode=r.value;doc();save()}})});
+$('bfclr').addEventListener('click',function(){sel=[];draw()});
+var busy=false,lastUrl=null;
+/* fetch the PDF library and fonts while the reader is still choosing, so the first download starts at once */
+if(window.SSBriefingPDF)(window.requestIdleCallback||function(f){setTimeout(f,1500)})(function(){window.SSBriefingPDF.load().catch(function(){})});
+function count(kind){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'briefing-pdf',title:'Briefing PDF '+mode+', '+sel.length+' projects'+(kind?', '+kind:''),event:true})}catch(e){}}
+function fail(){$('bfready').hidden=true;$('bfwarn').hidden=false;$('bfwarn').scrollIntoView({block:'nearest'})}
+$('bfgo').addEventListener('click',function(){if(!sel.length||busy)return;var btn=this,ps=picked();busy=true;btn.textContent='Building PDF…';btn.setAttribute('aria-busy','true');$('bfwarn').hidden=true;
+ var slow=setTimeout(function(){$('bfcnt').textContent='Preparing your PDF, the first one can take a few seconds.'},1200);
+ function done(){clearTimeout(slow);busy=false;btn.textContent='Download PDF';btn.removeAttribute('aria-busy');$('bfcnt').textContent=sel.length+' of '+MAX+' selected'+(sel.length>=MAX?'. Limit reached.':'')}
+ if(!window.SSBriefingPDF){done();fail();return}
+ window.SSBriefingPDF.build(ps,mode,{date:today(),cn:cn,fd:fd,srcs:srcs,end1:'This briefing is a snapshot. Project status changes week by week. SpudSignal tracks deep geothermal projects, tenders and licences in Europe and sends what changed every Monday, free: spudsignal.com',end2:'Free to use with credit and a link to spudsignal.com. Commercial reuse needs permission, see spudsignal.com/terms. Entries are provided for information only, without guarantee of completeness or accuracy. The original document is authoritative.'}).then(function(blob){
+  var d=new Date(),name='spudsignal-briefing-'+d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)+(mode==='short'?'-short':'')+'.pdf';
+  if(lastUrl)URL.revokeObjectURL(lastUrl);lastUrl=URL.createObjectURL(blob);
+  var a=$('bfopen');a.href=lastUrl;a.download=name;$('bfmeta').textContent=ps.length+' project'+(ps.length>1?'s':'')+', '+(mode==='short'?'short':'full')+' format, '+Math.max(1,Math.round(blob.size/1024))+' KB.';$('bfready').hidden=false;
+  count();done();
+  var file=null;try{file=new File([blob],name,{type:'application/pdf'})}catch(e){}
+  var touch=window.matchMedia&&window.matchMedia('(pointer:coarse)').matches;
+  if(touch&&file&&navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:'SpudSignal briefing'}).catch(function(){$('bfready').scrollIntoView({block:'nearest'})})}
+  else if(!touch){var l=document.createElement('a');l.href=lastUrl;l.download=name;document.body.appendChild(l);l.click();l.remove()}
+  else $('bfready').scrollIntoView({block:'nearest'});
+ }).catch(function(){done();count('failed');fail()})});
+if(navigator.share){$('bfshare').hidden=false;$('bfshare').addEventListener('click',function(){navigator.share({title:'SpudSignal briefing',url:location.href}).catch(function(){})})}
+$('bfcopy').addEventListener('click',function(){var b=this,u=location.href;function ok(){b.textContent='Link copied'}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(ok,function(){});else{var i=document.createElement('input');i.value=u;document.body.appendChild(i);i.select();try{document.execCommand('copy');ok()}catch(e){}i.remove()}});
+load();draw();
+})();
+</script>
+<footer class="ss-foot" data-ss-footer data-hotfix="live-368155e"><p>SpudSignal is a neutral, independent briefing on European geothermal news, weekly since September 2026. All documents are linked to their original publishers. Liability: entries are provided for information only, without guarantee of completeness or accuracy; the original document is authoritative.</p><p class="ss-links"><a href="/impressum/">Impressum &amp; disclaimer</a> &nbsp;·&nbsp; <a href="/terms/">Terms of use</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/tenders/#about-data">About &amp; Sources</a> &nbsp;·&nbsp; <a class="vtag2" href="/whats-new/">What’s new: Update 3.0</a> &nbsp;·&nbsp; <a href="https://spudsignal.beehiiv.com/subscribe">Subscribe free</a></p></footer></main></body></html>

@@ -3,9 +3,27 @@
   <url><loc>https://spudsignal.com/</loc></url>
   <url><loc>https://spudsignal.com/library/</loc></url>
   <url><loc>https://spudsignal.com/map/</loc></url>
+  <url><loc>https://spudsignal.com/analysis/</loc></url>
+  <url><loc>https://spudsignal.com/briefing/</loc></url>
   <url><loc>https://spudsignal.com/projects/</loc></url>
   <url><loc>https://spudsignal.com/answers/</loc></url>
   <url><loc>https://spudsignal.com/tenders/</loc></url>
+
+  <url><loc>https://spudsignal.com/issues/</loc></url>
+  <url><loc>https://spudsignal.com/issues/10/</loc></url>
+  <url><loc>https://spudsignal.com/issues/9/</loc></url>
+  <url><loc>https://spudsignal.com/issues/8/</loc></url>
+  <url><loc>https://spudsignal.com/issues/7/</loc></url>
+  <url><loc>https://spudsignal.com/issues/6/</loc></url>
+  <url><loc>https://spudsignal.com/issues/5/</loc></url>
+  <url><loc>https://spudsignal.com/issues/4/</loc></url>
+  <url><loc>https://spudsignal.com/issues/3/</loc></url>
+  <url><loc>https://spudsignal.com/issues/2/</loc></url>
+  <url><loc>https://spudsignal.com/issues/1/</loc></url>
+  <url><loc>https://spudsignal.com/impressum/</loc></url>
+  <url><loc>https://spudsignal.com/privacy/</loc></url>
+
+  <url><loc>https://spudsignal.com/terms/</loc></url>
 
   <url><loc>https://spudsignal.com/projects/geothermie-graefelfing-2-doublets/</loc></url>
   <url><loc>https://spudsignal.com/projects/amperland-thermalwaerme-geothermie-geiselbullach/</loc></url>
@@ -20,8 +38,11 @@
   <url><loc>https://spudsignal.com/projects/waldkraiburg-2nd-doublet/</loc></url>
   <url><loc>https://spudsignal.com/projects/geothermie-karlsfeld-nord-gt1gt4/</loc></url>
   <url><loc>https://spudsignal.com/projects/erdwaerme-herrsching-gt1-gt2/</loc></url>
+  <url><loc>https://spudsignal.com/projects/erdwaerme-chiemgau-geothermie-palling/</loc></url>
   <url><loc>https://spudsignal.com/projects/erdwaerme-alz-fernhub-gt1gt4/</loc></url>
   <url><loc>https://spudsignal.com/projects/swm-geothermie-vorhaben-pasinger-heuweg/</loc></url>
+  <url><loc>https://spudsignal.com/projects/zukunftswaerme-m-west-project-germering-puchheim/</loc></url>
+  <url><loc>https://spudsignal.com/projects/swu-geothermie-neu-ulm-senden-eavor-loop/</loc></url>
   <url><loc>https://spudsignal.com/projects/waermewerk-woerth-daimler-truck-site/</loc></url>
   <url><loc>https://spudsignal.com/projects/vulcan-lionheart-schleidberg-well-site/</loc></url>
   <url><loc>https://spudsignal.com/projects/vulcan-lionheart-trappelberg-well-site/</loc></url>
@@ -31,41 +52,42 @@
   <url><loc>https://spudsignal.com/projects/deutsche-erdwaerme-graben-neudorf/</loc></url>
   <url><loc>https://spudsignal.com/projects/geopfalz-rhein-pfalz-neuhofen/</loc></url>
   <url><loc>https://spudsignal.com/projects/vulcan-landau-plant-expansion-eutzinger-strasse/</loc></url>
+  <url><loc>https://spudsignal.com/projects/swk-stadtwerke-kaiserslautern-pfaelzer-waerme/</loc></url>
   <url><loc>https://spudsignal.com/projects/weisweiler-r1/</loc></url>
   <url><loc>https://spudsignal.com/projects/stadtwerke-duisburg-exploration-well-duisburg/</loc></url>
   <url><loc>https://spudsignal.com/projects/stadtwerke-duesseldorf-exploration-well/</loc></url>
   <url><loc>https://spudsignal.com/projects/stadtwerke-muenster-heat-plant-stadthafen-site/</loc></url>
-  <url><loc>https://spudsignal.com/projects/zukunftswaerme-m-west-project-germering-puchheim/</loc></url>
-  <url><loc>https://spudsignal.com/projects/swu-geothermie-neu-ulm-senden-eavor-loop/</loc></url>
   <url><loc>https://spudsignal.com/projects/stawag-exploration-aachen-region/</loc></url>
   <url><loc>https://spudsignal.com/projects/ewp-potsdam-plant-at-heizkraftwerk-sued/</loc></url>
   <url><loc>https://spudsignal.com/projects/stadtwerke-neuruppin-district-heating/</loc></url>
   <url><loc>https://spudsignal.com/projects/stadtwerke-prenzlau-doublet/</loc></url>
+  <url><loc>https://spudsignal.com/projects/stadtwerke-premnitz-doublet-for-district-heating/</loc></url>
+  <url><loc>https://spudsignal.com/projects/bew-exploration-well-at-heizkraftwerk-marzahn/</loc></url>
   <url><loc>https://spudsignal.com/projects/werftquartier-bremerhaven-probe/</loc></url>
   <url><loc>https://spudsignal.com/projects/hamburger-energiewerke-geothermie-wilhelmsburg/</loc></url>
   <url><loc>https://spudsignal.com/projects/neubrandenburger-stadtwerke-heat-plant/</loc></url>
   <url><loc>https://spudsignal.com/projects/usedomer-geothermie-karlshagen-peenemuende/</loc></url>
+  <url><loc>https://spudsignal.com/projects/stadtwerke-parchim-doublet-ziegendorfer-chaussee/</loc></url>
   <url><loc>https://spudsignal.com/projects/heidegeo-munster-reuse-of-former-gas-wells/</loc></url>
   <url><loc>https://spudsignal.com/projects/stadtwerke-husum-heat/</loc></url>
   <url><loc>https://spudsignal.com/projects/stadtwerke-erfurt-exploration/</loc></url>
-  <url><loc>https://spudsignal.com/projects/bew-exploration-well-at-heizkraftwerk-marzahn/</loc></url>
-  <url><loc>https://spudsignal.com/projects/stadtwerke-parchim-doublet-ziegendorfer-chaussee/</loc></url>
-  <url><loc>https://spudsignal.com/projects/stadtwerke-premnitz-doublet-for-district-heating/</loc></url>
-  <url><loc>https://spudsignal.com/projects/swk-stadtwerke-kaiserslautern-pfaelzer-waerme/</loc></url>
-  <url><loc>https://spudsignal.com/impressum/</loc></url>
-  <url><loc>https://spudsignal.com/privacy/</loc></url>
-  <url><loc>https://spudsignal.com/terms/</loc></url>
+  <url><loc>https://spudsignal.com/projects/deeep-aspern-hydros-seestadt/</loc></url>
+  <url><loc>https://spudsignal.com/projects/evn-waerme-achau-and-zwoelfaxing/</loc></url>
+  <url><loc>https://spudsignal.com/projects/omv-tiefenkraft-exploration-well-petersdorf-2/</loc></url>
+  <url><loc>https://spudsignal.com/projects/neudau-geothermal-wells-gt1-gt2/</loc></url>
+  <url><loc>https://spudsignal.com/projects/sig-geothermies-satigny-2-3-doublet/</loc></url>
+  <url><loc>https://spudsignal.com/projects/geo-energie-jura-haute-sorne-pilot-project/</loc></url>
+  <url><loc>https://spudsignal.com/projects/hvc-wippolderlaan-start-licence-wateringen-i/</loc></url>
+  <url><loc>https://spudsignal.com/projects/hvc-alton-start-licence-heerhugowaard-i/</loc></url>
+  <url><loc>https://spudsignal.com/projects/kampen-ii-next-to-kampen-i-koekoekspolder/</loc></url>
+  <url><loc>https://spudsignal.com/projects/geothermie-plukmade-start-licence-made-i/</loc></url>
+  <url><loc>https://spudsignal.com/projects/ede-i-test-well-maanderdijk/</loc></url>
+  <url><loc>https://spudsignal.com/projects/bleiswijk-iii-deeper-doublet-vdb-gt-09-10/</loc></url>
+  <url><loc>https://spudsignal.com/projects/mining-site-aw-a-h-verweijweg-four-deep-wells/</loc></url>
+  <url><loc>https://spudsignal.com/projects/ebn-leeuwarden-mining-site-aw-leeuwarden-nobelwe/</loc></url>
+  <url><loc>https://spudsignal.com/projects/bleiswijk-geothermie-2-vdb-gt-5-and-6/</loc></url>
+  <url><loc>https://spudsignal.com/projects/zoetermeer-i-vdb-gt-7-and-8-a-h-verweijweg/</loc></url>
+  <url><loc>https://spudsignal.com/projects/mijnwater-kerkrade-i-heat-source-krd-gt-01/</loc></url>
 
-  <url><loc>https://spudsignal.com/issues/</loc></url>
   <url><loc>https://spudsignal.com/issues/11/</loc></url>
-  <url><loc>https://spudsignal.com/issues/10/</loc></url>
-  <url><loc>https://spudsignal.com/issues/9/</loc></url>
-  <url><loc>https://spudsignal.com/issues/8/</loc></url>
-  <url><loc>https://spudsignal.com/issues/7/</loc></url>
-  <url><loc>https://spudsignal.com/issues/6/</loc></url>
-  <url><loc>https://spudsignal.com/issues/5/</loc></url>
-  <url><loc>https://spudsignal.com/issues/4/</loc></url>
-  <url><loc>https://spudsignal.com/issues/3/</loc></url>
-  <url><loc>https://spudsignal.com/issues/2/</loc></url>
-  <url><loc>https://spudsignal.com/issues/1/</loc></url>
 </urlset>
