@@ -68,7 +68,7 @@
    "status_open": true,
    "status_label": "Status open, not verified",
    "status_line": "Drilling of the exploration and appraisal well Kalisz GT-1, depth about 1,700 m, awarded; completion of the research work planned for August 2027 (PIG-PIB).",
-   "source_name": "PIG-PIB geothermal news",
+   "source_name": "PIG-PIB geothermal news (undated)",
    "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16917-kalisz-rozpoczyna-projekt-geotermalny-powstanie-odwiert-kalisz-gt-1.html",
    "sources": [
     {
@@ -184,7 +184,7 @@
    "source_url": "https://www.police.pl/informacje/aktualnosci/1919-wody-geotermalne-w-policach-wyniki-badan-potwierdzaja-ich-potencjal.html",
    "sources": [
     {
-     "name": "PIG-PIB geothermal news",
+     "name": "PIG-PIB geothermal news (undated)",
      "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17428-police-rozpoznane-wody-termalne-moga-zasilac-lokalne-cieplownictwo.html"
     },
     {
@@ -270,7 +270,7 @@
    "source_url": "https://www.jablonna.pl/aktualnosci/2279/",
    "sources": [
     {
-     "name": "PIG-PIB geothermal news",
+     "name": "PIG-PIB geothermal news (undated)",
      "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16933-gmina-jablonna-zainaugurowala-wiercenie-otworu-jablonna-gt-1.html"
     },
     {
@@ -300,7 +300,7 @@
    "source_url": "https://www.lodzkie.pl/strona-glowna/aktualnosci/cieplo-z-glebi-ziemi-odwiert-geotermalny-w-koluszkach-zakonczony-teraz-czas-na-wyniki-badan",
    "sources": [
     {
-     "name": "PIG-PIB geothermal news",
+     "name": "PIG-PIB geothermal news (undated)",
      "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16804-zakonczono-pierwszy-odwiert-geotermalny-w-koluszkach-miasto-czeka-na-wyniki-badan.html"
     },
     {
@@ -378,7 +378,7 @@
    "status_open": true,
    "status_label": "Status open, not verified",
    "status_line": "Drilling of the well Serock GT-1 in Wierzbica has begun; depth about 1,670 m, water of about 40 to 44 °C expected (PIG-PIB).",
-   "source_name": "PIG-PIB geothermal news",
+   "source_name": "PIG-PIB geothermal news (undated)",
    "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17055-geotermia-w-serocku-rozpoczeto-wiercenie-otworu-serock-gt-1.html",
    "sources": [
     {
@@ -460,7 +460,7 @@
    "status_open": true,
    "status_label": "Status open, not verified",
    "status_line": "Well Szczecin GT-2 of about 1,950 metres at ul. Dąbska; physical start of drilling planned for the turn of the year; final contract deadline 3 December 2026 (City of Szczecin).",
-   "source_name": "City of Szczecin (wiadomosci.szczecin.eu)",
+   "source_name": "City of Szczecin (wiadomosci.szczecin.eu) (undated)",
    "source_url": "https://wiadomosci.szczecin.eu/artykul/inwestycje/odwiert-geotermalny-w-szczecinie-prawie-2-kilometry-w-glab-ziemi",
    "sources": [
     {
@@ -589,7 +589,7 @@
    "source_url": "https://legnickiepole.pl/odwiert-geotermalny-to-szansa-na-wykorzystanie-naturalnego-potencjalu/",
    "sources": [
     {
-     "name": "PIG-PIB geothermal news",
+     "name": "PIG-PIB geothermal news (undated)",
      "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16979-inauguracja-odwiertu-poszukiwawczo-rozpoznawczego-w-legnickim-polu.html"
     },
     {
@@ -666,7 +666,7 @@
    "status_open": true,
    "status_label": "Status open, not verified",
    "status_line": "At about 1,470 m water close to 40 °C was found; results so far indicate insufficient yield; analyses will define the further scope of work, including possible stimulation (PIG-PIB).",
-   "source_name": "PIG-PIB geothermal news",
+   "source_name": "PIG-PIB geothermal news (undated)",
    "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17345-wody-termalne-w-radoszycach-trwaja-prace-nad-zwiekszeniem-wydajnosci-ujecia.html",
    "sources": [
     {
@@ -718,7 +718,7 @@
    "status_open": true,
    "status_label": "Status open, not verified",
    "status_line": "Drilling of the new directional well Bańska PGP-7 finished, vertical depth nearly 3.6 km; next step is the hydrogeological documentation (PIG-PIB).",
-   "source_name": "PIG-PIB geothermal news",
+   "source_name": "PIG-PIB geothermal news (undated)",
    "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17346-nowy-otwor-geotermalny-na-podhalu-zakonczono-wiercenie-banska-pgp-7.html",
    "sources": [
     {
@@ -752,7 +752,7 @@
      "url": "https://api.sejm.gov.pl/sejm/term10/committees/ESK03S/sittings/16/pdf"
     },
     {
-     "name": "PIG-PIB geothermal news",
+     "name": "PIG-PIB geothermal news (undated)",
      "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16764-geotermia-w-szaflarach-zaskakujaceparametry-i-mozliwosci-wykorzystania.html"
     },
     {
@@ -812,7 +812,7 @@
    "source_url": "https://sochaczew.pl/aktualnosci/pompy-ciepla-i-kotly-juz-w-cieplowni-geotermalnej.html",
    "sources": [
     {
-     "name": "PIG-PIB geothermal news",
+     "name": "PIG-PIB geothermal news (undated)",
      "url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16944-projekt-geotermalny-w-sochaczewie-kolejny-etap-inwestycji.html"
     },
     {
@@ -885,7 +885,7 @@
    "status_open": true,
    "status_label": "Status open, not verified",
    "status_line": "Seismic surveys completed to locate a planned third well, an additional injection well; next step is an analysis of financing options (PIG-PIB).",
-   "source_name": "PIG-PIB geothermal news",
+   "source_name": "PIG-PIB geothermal news (undated)",
    "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/17056-konin-analizuje-warunki-geologiczne-dla-drugiego-otworu-chlonnego.html",
    "sources": [
     {
@@ -941,7 +941,7 @@
    "status_open": true,
    "status_label": "Status open, not verified",
    "status_line": "Well Gniezno GT-1 completed at 2,252 m, 75.5 °C at 195 m³/h; the full system with a further injection well will involve a multi-year investment process (PIG-PIB).",
-   "source_name": "PIG-PIB geothermal news",
+   "source_name": "PIG-PIB geothermal news (undated)",
    "source_url": "https://www.pgi.gov.pl/geotermia/wm-aktualnosci/16642-zakonczono-prace-nad-odwiertem-geotermalnym-gniezno-gt-1.html",
    "sources": [
     {
@@ -977,11 +977,11 @@
    "source_url": "https://www.pgi.gov.pl/images/wody-mineralne/pliki/bilans_energii_geotermalnej_wg_stanu_na_31.12.2025.pdf",
    "sources": [
     {
-     "name": "PEC Geotermia Podhalańska S.A., history page",
+     "name": "PEC Geotermia Podhalańska S.A., history page (undated)",
      "url": "https://www.geotermia.pl/historia.html"
     },
     {
-     "name": "NIK post-audit statement P/21/067, PEC Geotermia Podhalańska S.A.",
+     "name": "NIK post-audit statement P/21/067, PEC Geotermia Podhalańska S.A. (undated)",
      "url": "https://nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lkr~p_21_067_202107141213301626257610~id0~01,typ,kj.pdf"
     },
     {
@@ -1024,7 +1024,7 @@
    "source_url": "https://bip.ure.gov.pl/download/3/20584/GeotermiaPyrzyce.pdf",
    "sources": [
     {
-     "name": "Geotermia Pyrzyce Sp. z o.o., heating system page",
+     "name": "Geotermia Pyrzyce Sp. z o.o., heating system page (undated)",
      "url": "https://geotermia-pyrzyce.pl/asp/system-cieplowniczy,27,,1"
     },
     {
@@ -1118,7 +1118,7 @@
    "status_open": null,
    "status_label": null,
    "status_line": "The heating plant with a total capacity of 7.4 MW supplies heat to about 80% of buildings in Uniejów (operator); the PIG-PIB balance as of 31 Dec 2025 reports extraction from the Uniejów I deposit in 2025.",
-   "source_name": "Geotermia Uniejów Sp. z o.o.",
+   "source_name": "Geotermia Uniejów Sp. z o.o. (undated)",
    "source_url": "https://geotermia-uniejow.pl/energetyka",
    "sources": [
     {
@@ -1126,7 +1126,7 @@
      "url": "https://uniejow.pl/energia-geotermalna/"
     },
     {
-     "name": "Geotermia Uniejów Sp. z o.o., O nas",
+     "name": "Geotermia Uniejów Sp. z o.o., O nas (undated)",
      "url": "https://geotermia-uniejow.pl/o-nas"
     },
     {
@@ -1173,7 +1173,7 @@
      "url": "https://nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lsz~p_21_067_202107141213301626257610~id1~01,typ,kj.pdf"
     },
     {
-     "name": "PEC Stargard, System ciepłowniczy",
+     "name": "PEC Stargard, System ciepłowniczy (undated)",
      "url": "https://pec.stargard.pl/pec/system-cieplowniczy/"
     },
     {
@@ -1216,7 +1216,7 @@
      "url": "https://geotermia.poddebice.pl/podwojny-jubileusz-geotermii-poddebice/"
     },
     {
-     "name": "Geotermia Poddębice Sp. z o.o., O spółce",
+     "name": "Geotermia Poddębice Sp. z o.o., O spółce (undated)",
      "url": "https://geotermia.poddebice.pl/o-spolce/"
     },
     {
@@ -1306,7 +1306,7 @@
      "url": "https://www.kolo.pl/wiadomosc/11422/ciepownia-geotermalna-w-kole-oficjalnie-otwarta"
     },
     {
-     "name": "PIG-PIB, Geotermia w Kole oficjalnie otwarta",
+     "name": "PIG-PIB, Geotermia w Kole oficjalnie otwarta (undated)",
      "url": "https://www.pgi.gov.pl/geotermia/14936-geotermia-w-kole-oficjalnie-otwarta.html"
     },
     {
