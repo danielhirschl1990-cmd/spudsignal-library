@@ -151,10 +151,13 @@ $('bflist').addEventListener('change',function(e){var id=e.target.value,i=sel.in
 [].forEach.call(document.getElementsByName('bfm'),function(r){r.addEventListener('change',function(){if(r.checked){mode=r.value;doc();save()}})});
 $('bfclr').addEventListener('click',function(){sel=[];draw()});
 var busy=false,lastUrl=null;
+/* fetch the PDF library and fonts while the reader is still choosing, so the first download starts at once */
+if(window.SSBriefingPDF)(window.requestIdleCallback||function(f){setTimeout(f,1500)})(function(){window.SSBriefingPDF.load().catch(function(){})});
 function count(kind){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'briefing-pdf',title:'Briefing PDF '+mode+', '+sel.length+' projects'+(kind?', '+kind:''),event:true})}catch(e){}}
 function fail(){$('bfready').hidden=true;$('bfwarn').hidden=false;$('bfwarn').scrollIntoView({block:'nearest'})}
-$('bfgo').addEventListener('click',function(){if(!sel.length||busy)return;var btn=this,ps=picked();busy=true;btn.textContent='Building PDF';$('bfwarn').hidden=true;
- function done(){busy=false;btn.textContent='Download PDF'}
+$('bfgo').addEventListener('click',function(){if(!sel.length||busy)return;var btn=this,ps=picked();busy=true;btn.textContent='Building PDF…';btn.setAttribute('aria-busy','true');$('bfwarn').hidden=true;
+ var slow=setTimeout(function(){$('bfcnt').textContent='Preparing your PDF, the first one can take a few seconds.'},1200);
+ function done(){clearTimeout(slow);busy=false;btn.textContent='Download PDF';btn.removeAttribute('aria-busy');$('bfcnt').textContent=sel.length+' of '+MAX+' selected'+(sel.length>=MAX?'. Limit reached.':'')}
  if(!window.SSBriefingPDF){done();fail();return}
  window.SSBriefingPDF.build(ps,mode,{date:today(),cn:cn,fd:fd,srcs:srcs,end1:'This briefing is a snapshot. Project status changes week by week. SpudSignal tracks deep geothermal projects, tenders and licences in Europe and sends what changed every Monday, free: spudsignal.com',end2:'Free to use with credit and a link to spudsignal.com. Commercial reuse needs permission, see spudsignal.com/terms. Entries are provided for information only, without guarantee of completeness or accuracy. The original document is authoritative.'}).then(function(blob){
   var d=new Date(),name='spudsignal-briefing-'+d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)+(mode==='short'?'-short':'')+'.pdf';
