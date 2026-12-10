@@ -95,7 +95,7 @@ function charts(){
     s+='<rect class="hit" data-y="'+y+'" x="'+x+'" y="'+T0+'" width="'+bw+'" height="'+ph+'"/>';});
   var cy=$('c-y');cy.innerHTML=s+'</svg>';
   cy.querySelectorAll('.hit').forEach(function(r){var y=+r.getAttribute('data-y');
-    r.addEventListener('mousemove',function(e){var l=cnt[y];tipOn(e,'<b>'+y+'</b>: '+l.length+' new'+(l.length?'<br>'+l.map(function(x){return esc(x.n.replace(/\s*\(.*$/,''))+(SEL==='ALL'?' ('+cc(x)+')':'');}).join('<br>'):''));});
+    r.addEventListener('mousemove',function(e){var l=cnt[y];tipOn(e,'<b>'+y+'</b>: '+l.length+' new'+(l.length?'<br>'+l.map(function(x){return esc(x.n.replace(/\s*\(.*$/,''))+(SEL==='ALL'?' ('+esc(CN[cc(x)])+')':'');}).join('<br>'):''));});
     r.addEventListener('mouseleave',tipOff);
     r.addEventListener('click',function(){stop();sl.value=y;show(y);$('tlmap').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});});});
   var t='<table class="tl-t"><thead><tr><th>Year</th><th class="n">New</th><th>Plants</th></tr></thead><tbody>';
@@ -135,7 +135,7 @@ function charts(){
 
 /* country choice */
 var chips=$('cty');
-function select(k,y,keepView){
+function select(k,y){
   stop();SEL=k;
   D=ALL.filter(function(x){return k==='ALL'||cc(x)===k;});
   ALL.forEach(function(x){if(D.indexOf(x)<0&&m.hasLayer(x._m))m.removeLayer(x._m);});
@@ -145,10 +145,10 @@ function select(k,y,keepView){
   var nowN=D.filter(function(x){return !gone(x,Y1);}).length;
   var where=k==='ALL'?'in '+(ORDER.length-1)+' countries':'in '+(k==='NL'?'the ':'')+CN[k];
   $('hstat').textContent=D.length+' plants '+where+' since '+Y0+', '+nowN+' of them in operation today.';
-  $('cap').hidden=k!=='DE';$('capnote').textContent=k==='DE'?"Capacity is today's published figure. Plants without a figure count as zero.":'Capacity sums are shown for Germany only for now.';
+  $('cap').hidden=k!=='DE';$('capnote').textContent=k==='DE'?"Capacity is today's published figure. Plants without a figure count as zero.":'Capacity sums and power units are shown for Germany only for now.';
   $('h-map-sub').textContent=k==='ALL'?'Germany, Austria, Switzerland and the Netherlands':(k==='NL'?'the ':'')+CN[k];
   charts();
-  if(!keepView)m.fitBounds(L.latLngBounds(D.map(function(x){return [x.lat,x.lon];})).pad(k==='ALL'?0.08:0.25),{maxZoom:8});
+  m.fitBounds(L.latLngBounds(D.map(function(x){return [x.lat,x.lon];})).pad(k==='ALL'?0.08:0.25),{maxZoom:8});
   y=y&&y>=Y0&&y<=Y1?y:Y1;sl.value=y;show(y);
 }
 ORDER.forEach(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('data-c',k);b.textContent=k==='ALL'?'All':CN[k];
