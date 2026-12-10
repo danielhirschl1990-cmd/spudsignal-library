@@ -9,7 +9,8 @@ var ORDER=['ALL','DE','AT','CH','NL'];
 var fmt=function(v){return (Math.round(v*10)/10).toLocaleString('en-GB');};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
 var TYPE={heat:'Heat plant',chp:'Heat and power plant',power:'Power plant',deep_bhe:'Deep borehole heat exchanger'};
-var powOn=function(x,y){return !!(x.p&&x.ps&&x.ps<=y&&!(x.pe&&y>=x.pe));};
+/* power counts from the start of the power unit; a unit without a published capacity is marked but adds nothing to the sums */
+var powOn=function(x,y){return !!(x.ps&&x.ps<=y&&!(x.pe&&y>=x.pe));};
 var shut=function(x){return x.st==='shut_down';};
 var gone=function(x,y){return x.e?y>=x.e:shut(x);};
 var cc=function(x){return x.cc||'DE';};
@@ -20,6 +21,7 @@ var m=L.map('tlmap',{scrollWheelZoom:false,zoomSnap:0.25}).setView([50.6,10.4],5
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(m);
 function info(x){
   var cap=[];if(x.h!=null)cap.push(fmt(x.h)+' MW heat');
+  if(x.p==null&&x.ps)cap.push('Power since '+x.ps);
   if(x.p!=null){cap.push(x.ps?fmt(x.p)+' MW power (gross), since '+x.ps+(x.pe?', shut down '+x.pe:''):'Former power unit '+fmt(x.p)+' MW'+(x.pe?', dismantled '+x.pe:''));}
   var st=x.e?'Shut down in '+x.e:(shut(x)?'Shut down (year not published)':'');
   return '<b>'+esc(x.n)+'</b><br>'+esc(TYPE[x.t]||'')+', '+esc(x.s)+(cc(x)!=='DE'?', '+esc(CN[cc(x)]):'')+'<br>In operation since '+x.y+(cap.length?'<br>'+cap.join(', '):'')+(st?'<br>'+st:'')+(x.c?'<br><i>'+esc(x.c)+'</i>':'')+(x.u?'<br><a href="'+esc(x.u)+'" target="_blank" rel="noopener">Source'+(x.sn?': '+esc(x.sn):'')+'</a>':'');
@@ -55,7 +57,7 @@ function show(y){
     if(x.y<=y){
       if(!m.hasLayer(x._m))x._m.addTo(m);
       var st=style(x,y);x._m.setStyle(st);x._m.setRadius(st.radius);
-      if(!gone(x,y)){n++;h+=x.h||0;}if(powOn(x,y))p+=x.p;
+      if(!gone(x,y)){n++;h+=x.h||0;}if(powOn(x,y))p+=x.p||0;
       if(x.y===y)nw.push(x.n.replace(/\s*\(.*$/,''));
     }else if(m.hasLayer(x._m))m.removeLayer(x._m);
   });
@@ -126,7 +128,7 @@ function charts(){
   var t='<table class="tl-t"><thead><tr><th>Country</th><th class="n">Plants</th><th class="n">In operation</th><th class="n">First</th></tr></thead><tbody>';
   ORDER.slice(1).forEach(function(k){var o=C[k];if(o)t+='<tr><td>'+CN[k]+'</td><td class="n">'+o.n+'</td><td class="n">'+o.now+'</td><td class="n">'+o.first+'</td></tr>';});
   $('t-k').innerHTML=t+'</tbody></table>';
-  var S={};ALL.forEach(function(x){if(cc(x)!=='DE')return;var o=S[x.s]||(S[x.s]={n:0,h:0,p:0,first:x.y});o.n++;o.h+=x.h||0;if(powOn(x,CHECKED))o.p+=x.p;o.first=Math.min(o.first,x.y);});
+  var S={};ALL.forEach(function(x){if(cc(x)!=='DE')return;var o=S[x.s]||(S[x.s]={n:0,h:0,p:0,first:x.y});o.n++;o.h+=x.h||0;if(powOn(x,CHECKED))o.p+=x.p||0;o.first=Math.min(o.first,x.y);});
   var keys=Object.keys(S).sort(function(a,c){return S[c].n-S[a].n||S[c].h-S[a].h;});var mx=S[keys[0]].n;
   var t2='<table class="tl-t"><thead><tr><th>State</th><th class="n">Plants</th><th class="barc" aria-hidden="true"></th><th class="n">MW heat</th><th class="n">MW power</th><th class="n">First</th></tr></thead><tbody>';
   keys.forEach(function(k){var o=S[k];t2+='<tr><td>'+esc(k)+'</td><td class="n">'+o.n+'</td><td class="barc" aria-hidden="true"><span style="width:'+(100*o.n/mx)+'%"></span></td><td class="n">'+(o.h?fmt(o.h):'')+'</td><td class="n">'+(o.p?fmt(o.p):'')+'</td><td class="n">'+o.first+'</td></tr>';});
@@ -145,7 +147,7 @@ function select(k,y){
   var nowN=D.filter(function(x){return !gone(x,Y1);}).length;
   var where=k==='ALL'?'in '+(ORDER.length-1)+' countries':'in '+(k==='NL'?'the ':'')+CN[k];
   $('hstat').textContent=D.length+' plants '+where+' since '+Y0+', '+nowN+' of them in operation today.';
-  $('cap').hidden=k!=='DE';$('capnote').textContent=k==='DE'?"Capacity is today's published figure. Plants without a figure count as zero.":'Capacity sums and power units are shown for Germany only for now.';
+  $('cap').hidden=k!=='DE';$('capnote').textContent=k==='DE'?"Capacity is today's published figure. Plants without a figure count as zero.":'Capacity sums are shown for Germany only for now.';
   $('h-map-sub').textContent=k==='ALL'?'Germany, Austria, Switzerland and the Netherlands':(k==='NL'?'the ':'')+CN[k];
   charts();
   m.fitBounds(L.latLngBounds(D.map(function(x){return [x.lat,x.lon];})).pad(k==='ALL'?0.08:0.25),{maxZoom:8});
