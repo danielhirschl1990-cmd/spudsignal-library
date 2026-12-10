@@ -423,7 +423,8 @@ class Check:
             m = tag and re.search(r'href="([^"]+)"', tag.group(0))
             if not m or m.group(1) != loc:
                 self.err(f"{rel}: canonical must be {loc} (is {m.group(1) if m else 'missing'})")
-            if re.search(r'<meta name="robots"[^>]*noindex', head, re.I):
+            robots = [t for t in re.findall(r"<meta\b[^>]*>", head) if re.search(r'name="(robots|googlebot)"', t, re.I)]
+            if any("noindex" in t.lower() for t in robots):
                 self.err(f"{rel}: in sitemap.xml but marked noindex")
             if 'name="description"' not in head:
                 self.warnings.append(f"{rel}: no meta description (Google shows a random text snippet)")
@@ -533,6 +534,8 @@ def selftest():
          lambda r: edit(r, "tenders/index.html", lambda s: s.replace('href="https://spudsignal.com/tenders/"', 'href="https://library.spudsignal.com/tenders/"', 1)), True),
         ("sitemap address pointing to a missing page: must FAIL",
          lambda r: edit(r, "sitemap.xml", lambda s: s.replace("</urlset>", "  <url><loc>https://spudsignal.com/does-not-exist/</loc></url>\n</urlset>")), True),
+        ("start page robots meta (content before name) set to noindex: must FAIL",
+         lambda r: edit(r, "index.html", lambda s: s.replace('content="index,follow" name="robots"', 'content="noindex,follow" name="robots"', 1)), True),
         ("map/data.geojson added: must FAIL",
          lambda r: open(os.path.join(r, "map", "data.geojson"), "w").write("{}"), True),
     ]
