@@ -402,10 +402,37 @@ class Check:
             if missing:
                 self.warnings.append(f"{rel}: {len(missing)} operating plant(s) in {cc} on the map but not in the time-lapse: " + "; ".join(missing))
 
+    # 11. Google: every sitemap address exists, points to itself, may be indexed
+    def sitemap(self):
+        if not self.exists("sitemap.xml"):
+            self.err("sitemap.xml missing")
+            return
+        locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", self.read("sitemap.xml"))
+        if len(locs) != len(set(locs)):
+            self.err("sitemap.xml: same address listed twice")
+        for loc in locs:
+            if not loc.startswith("https://spudsignal.com/") or not loc.endswith("/"):
+                self.err(f"sitemap.xml: {loc}: must start with https://spudsignal.com/ and end with /")
+                continue
+            rel = loc[len("https://spudsignal.com/"):] + "index.html"
+            if not self.exists(rel):
+                self.err(f"sitemap.xml: {loc}: page {rel} does not exist")
+                continue
+            head = self.read(rel).split("</head>", 1)[0]
+            tag = re.search(r'<link\b[^>]*rel="canonical"[^>]*>', head)
+            m = tag and re.search(r'href="([^"]+)"', tag.group(0))
+            if not m or m.group(1) != loc:
+                self.err(f"{rel}: canonical must be {loc} (is {m.group(1) if m else 'missing'})")
+            robots = [t for t in re.findall(r"<meta\b[^>]*>", head) if re.search(r'name="(robots|googlebot)"', t, re.I)]
+            if any("noindex" in t.lower() for t in robots):
+                self.err(f"{rel}: in sitemap.xml but marked noindex")
+            if 'name="description"' not in head:
+                self.warnings.append(f"{rel}: no meta description (Google shows a random text snippet)")
+
     def run(self):
         for step in (self.forbidden_paths, self.placeholders, self.pages,
                      self.counts, self.map_data, self.links, self.data_files, self.home,
-                     self.freshness, self.timeline):
+                     self.freshness, self.timeline, self.sitemap):
             step()
         return self.errors
 
@@ -503,6 +530,12 @@ def selftest():
          lambda r: (os.makedirs(os.path.join(r, "handoff")), open(os.path.join(r, "handoff", "x.md"), "w").write("x")), True),
         ("'set at go-live' placeholder: must FAIL",
          lambda r: edit(r, "whats-new/index.html", lambda s: s.replace("</h1>", "</h1><p>set at go-live</p>", 1)), True),
+        ("sitemap address with wrong canonical: must FAIL",
+         lambda r: edit(r, "tenders/index.html", lambda s: s.replace('href="https://spudsignal.com/tenders/"', 'href="https://library.spudsignal.com/tenders/"', 1)), True),
+        ("sitemap address pointing to a missing page: must FAIL",
+         lambda r: edit(r, "sitemap.xml", lambda s: s.replace("</urlset>", "  <url><loc>https://spudsignal.com/does-not-exist/</loc></url>\n</urlset>")), True),
+        ("start page robots meta (content before name) set to noindex: must FAIL",
+         lambda r: edit(r, "index.html", lambda s: s.replace('content="index,follow" name="robots"', 'content="noindex,follow" name="robots"', 1)), True),
         ("map/data.geojson added: must FAIL",
          lambda r: open(os.path.join(r, "map", "data.geojson"), "w").write("{}"), True),
     ]
