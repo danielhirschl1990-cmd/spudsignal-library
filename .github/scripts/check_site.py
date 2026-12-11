@@ -402,6 +402,41 @@ class Check:
             if missing:
                 self.warnings.append(f"{rel}: {len(missing)} operating plant(s) in {cc} on the map but not in the time-lapse: " + "; ".join(missing))
 
+    def pipeline(self):
+        """The Pipeline tab (analysis/pipeline/) counts the map's active projects in the browser.
+        Only its dated list (analysis/milestones.js) is kept by hand: each entry quotes the map's
+        status line. The page hides an entry whose project left the active layer or whose status
+        line changed, so a stale entry is only a warning: check the date again and update the quote."""
+        rel = "analysis/milestones.js"
+        if not self.exists(rel):
+            return
+        try:
+            raw = self.read(rel)
+            ms = json.loads(raw[raw.index("["):raw.rindex("]") + 1])
+            act = json.loads(self.read("map/testlayers.js").split("=", 1)[1].strip().rstrip(";"))["active"]
+        except (ValueError, KeyError, IndexError) as e:
+            self.err(f"{rel}: cannot read dated list or map data ({e})")
+            return
+        by_id = {a["id"]: a for a in act}
+        seen = set()
+        for e in ms:
+            for k in ("id", "k", "y", "w", "q"):
+                if k not in e:
+                    self.err(f"{rel}: entry {e.get('id', '?')} has no '{k}'")
+            if e.get("k") not in ("drill", "heat"):
+                self.err(f"{rel}: entry {e.get('id')}: kind must be drill or heat")
+            key = (e.get("id"), e.get("k"))
+            if key in seen:
+                self.err(f"{rel}: entry {e.get('id')} ({e.get('k')}) listed twice")
+            seen.add(key)
+            a = by_id.get(e.get("id"))
+            if not a:
+                self.warnings.append(f"{rel}: {e.get('id')} is no longer an active project on the map (hidden on the page)")
+            elif e.get("q", "") not in a.get("status_line", ""):
+                self.warnings.append(f"{rel}: {e.get('id')} ({a['name']}): status line changed, quote not found (hidden on the page); check the date again")
+            elif str(e.get("y")) not in e.get("q", ""):
+                self.err(f"{rel}: {e.get('id')}: the quote must contain the year {e.get('y')}")
+
     # 11. Google: every sitemap address exists, points to itself, may be indexed
     def sitemap(self):
         if not self.exists("sitemap.xml"):
@@ -432,7 +467,7 @@ class Check:
     def run(self):
         for step in (self.forbidden_paths, self.placeholders, self.pages,
                      self.counts, self.map_data, self.links, self.data_files, self.home,
-                     self.freshness, self.timeline, self.sitemap):
+                     self.freshness, self.timeline, self.pipeline, self.sitemap):
             step()
         return self.errors
 
