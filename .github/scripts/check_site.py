@@ -402,6 +402,60 @@ class Check:
             if missing:
                 self.warnings.append(f"{rel}: {len(missing)} operating plant(s) in {cc} on the map but not in the time-lapse: " + "; ".join(missing))
 
+    def pipeline(self):
+        """The Pipeline tab (analysis/pipeline/) counts the map's active projects in the browser.
+        Only its dated list (analysis/milestones.js) is kept by hand: each entry quotes the map's
+        status line. The page hides an entry whose project left the active layer, whose status
+        line changed or whose date passed, so those are only warnings: check the date again and
+        update the entry. New 2027/2028 mentions on the map also warn until listed or skipped."""
+        rel = "analysis/milestones.js"
+        if not self.exists(rel):
+            return
+        try:
+            raw = self.read(rel)
+            dec = json.JSONDecoder()
+            def var(name):
+                k = raw.index(f"window.{name}=") + len(f"window.{name}=")
+                return dec.raw_decode(raw[k:].lstrip())[0]
+            ms = var("SS_PIPE")
+            skip = var("SS_PIPE_SKIP")
+            act = json.loads(self.read("map/testlayers.js").split("=", 1)[1].strip().rstrip(";"))["active"]
+            by_id = {a["id"]: a for a in act}
+        except (ValueError, KeyError, IndexError, TypeError) as e:
+            self.err(f"{rel}: cannot read dated list or map data ({e})")
+            return
+        import datetime
+        month = datetime.date.today().strftime("%Y-%m")
+        seen = set()
+        for e in ms:
+            eid = e.get("id", "?")
+            miss = [k for k in ("id", "k", "y", "o", "u", "w", "q") if k not in e]
+            if miss:
+                self.err(f"{rel}: entry {eid} has no " + ", ".join(miss))
+                continue
+            if e["k"] not in ("drill", "heat"):
+                self.err(f"{rel}: entry {eid}: kind must be drill or heat")
+            if e["y"] not in (2027, 2028):
+                self.err(f"{rel}: entry {eid}: year must be 2027 or 2028 (the page covers these two)")
+            if str(e["y"]) not in e["q"] or str(e["y"]) not in e["w"]:
+                self.err(f"{rel}: entry {eid}: quote and label must both contain the year {e['y']}")
+            if not re.fullmatch(r"\d{4}-\d{2}", str(e["u"])) or not str(e["u"]).startswith(str(e["y"])):
+                self.err(f"{rel}: entry {eid}: u must be a month (YYYY-MM) in {e['y']}")
+            if (eid, e["k"]) in seen:
+                self.err(f"{rel}: entry {eid} ({e['k']}) listed twice")
+            seen.add((eid, e["k"]))
+            a = by_id.get(eid)
+            if not a:
+                self.warnings.append(f"{rel}: {eid} is no longer an active project on the map (hidden on the page)")
+            elif e["q"] not in a.get("status_line", ""):
+                self.warnings.append(f"{rel}: {eid} ({a.get('name')}): status line changed, quote not found (hidden on the page); check the date again")
+            elif month > str(e["u"]):
+                self.warnings.append(f"{rel}: {eid} ({a.get('name')}): date {e['w']} has passed (hidden on the page); check the status")
+        listed = {e.get("id") for e in ms}
+        for a in act:
+            if re.search(r"\b202[78]\b", a.get("status_line", "")) and a["id"] not in listed and a["id"] not in skip:
+                self.warnings.append(f"{rel}: {a['id']} ({a.get('name')}) mentions 2027 or 2028 but is neither listed nor skipped")
+
     # 11. Google: every sitemap address exists, points to itself, may be indexed
     def sitemap(self):
         if not self.exists("sitemap.xml"):
@@ -432,7 +486,7 @@ class Check:
     def run(self):
         for step in (self.forbidden_paths, self.placeholders, self.pages,
                      self.counts, self.map_data, self.links, self.data_files, self.home,
-                     self.freshness, self.timeline, self.sitemap):
+                     self.freshness, self.timeline, self.pipeline, self.sitemap):
             step()
         return self.errors
 
@@ -536,6 +590,10 @@ def selftest():
          lambda r: edit(r, "sitemap.xml", lambda s: s.replace("</urlset>", "  <url><loc>https://spudsignal.com/does-not-exist/</loc></url>\n</urlset>")), True),
         ("start page robots meta (content before name) set to noindex: must FAIL",
          lambda r: edit(r, "index.html", lambda s: s.replace('content="index,follow" name="robots"', 'content="noindex,follow" name="robots"', 1)), True),
+        ("Pipeline dated list: entry for 2029: must FAIL",
+         lambda r: edit(r, "analysis/milestones.js", lambda s: s.replace('"y":2027', '"y":2029', 1)), True),
+        ("Pipeline dated list: quote no longer in the status line: must PASS (warning only, page hides it)",
+         lambda r: edit(r, "analysis/milestones.js", lambda s: s.replace("planned to start in Q1 2027", "planned to start in Q1 2027 selftest", 1)), False),
         ("map/data.geojson added: must FAIL",
          lambda r: open(os.path.join(r, "map", "data.geojson"), "w").write("{}"), True),
     ]
