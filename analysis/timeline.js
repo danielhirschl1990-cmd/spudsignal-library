@@ -46,7 +46,7 @@ var tip=$('tip');
 function tipOn(e,t){tip.innerHTML=t;tip.style.display='block';var r=tip.getBoundingClientRect();var X=Math.min(e.clientX+12,window.innerWidth-r.width-8);tip.style.left=X+'px';tip.style.top=(e.clientY-r.height-10)+'px';}
 function tipOff(){tip.style.display='none';}
 
-var sl=$('sl'),yr=$('yr'),btn=$('play'),SEL='ALL',Y0,Y1,years,cnt,cum,mC,bw;
+var sl=$('sl'),yr=$('yr'),btn=$('play'),SEL='ALL',Y0,Y1,years,cnt,cum,bw;
 var W=760,H=220,L0=34,R0=8,T0=10,B0=24,pw=W-L0-R0,ph=H-T0-B0;
 function axis(max,step){var s='';for(var v=0;v<=max;v+=step){var yy=T0+ph-ph*v/max;s+='<line class="g" x1="'+L0+'" x2="'+(W-R0)+'" y1="'+yy+'" y2="'+yy+'"/><text x="'+(L0-6)+'" y="'+(yy+4)+'" text-anchor="end">'+v+'</text>';}
   years.forEach(function(y,i){if(y%5===0)s+='<text x="'+(L0+i*bw+bw/2)+'" y="'+(H-6)+'" text-anchor="middle">'+y+'</text>';});return s;}
@@ -75,15 +75,31 @@ btn.addEventListener('click',function(){
 });
 sl.addEventListener('input',function(){stop();show(sl.value);});
 
+var LC=[];
 function hl(y){
-  /* the charts grow with the time-lapse: later years fade out, the line stops at the shown year */
+  /* the charts grow with the time-lapse: later years fade out, the lines stop at the shown year */
   $('c-y').querySelectorAll('.bar').forEach(function(p){var b=+p.getAttribute('data-y');p.classList.toggle('on',b===y);p.classList.toggle('fut',b>y);});
-  var c=$('c-c');if(!c.querySelector('#tlcr'))return;
-  var i=Math.max(0,Math.min(years.length-1,y-Y0)),x=L0+i*bw+bw/2,yy=T0+ph-ph*cum[i]/mC;
-  c.querySelector('#tlcr').setAttribute('width',x+1);
-  var dot=c.querySelector('#tldot');dot.setAttribute('cx',x);dot.setAttribute('cy',yy);
-  var lab=c.querySelector('#tllab');lab.textContent=fmt(cum[i])+' MW';
-  var right=x>W-120;lab.setAttribute('x',right?x-8:x+8);lab.setAttribute('y',yy-8);lab.setAttribute('text-anchor',right?'end':'start');
+  var i=Math.max(0,Math.min(years.length-1,y-Y0)),x=L0+i*bw+bw/2;
+  LC.forEach(function(o){
+    var yy=T0+ph-ph*o.v[i]/o.max,c=o.el;
+    c.querySelector('.cr').setAttribute('width',x+1);
+    var dot=c.querySelector('.dot');dot.setAttribute('cx',x);dot.setAttribute('cy',yy);
+    var lab=c.querySelector('.lab');lab.textContent=fmt(o.v[i])+o.unit;
+    var right=x>W-120;lab.setAttribute('x',right?x-8:x+8);lab.setAttribute('y',yy-8);lab.setAttribute('text-anchor',right?'end':'start');
+  });
+}
+/* line chart: lines[0] is the main line (dot and label), further lines are drawn in grey behind it */
+function lineChart(el,key,lines,step,unit,aria,tip){
+  var top=0;lines.forEach(function(l){l.forEach(function(v){top=Math.max(top,v);});});
+  var max=Math.max(step,Math.ceil(top/step)*step);
+  var path=function(v){var d='';years.forEach(function(y,i){d+=(i?'L':'M')+(L0+i*bw+bw/2).toFixed(1)+','+(T0+ph-ph*v[i]/max).toFixed(1);});return d;};
+  var s='<svg class="ch" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+aria+'">'+axis(max,step)+'<defs><clipPath id="clip-'+key+'"><rect class="cr" x="0" y="0" width="'+W+'" height="'+H+'"/></clipPath></defs>';
+  for(var k=lines.length-1;k>=0;k--)s+='<path class="ln'+(k?' ln2':'')+'" clip-path="url(#clip-'+key+')" d="'+path(lines[k])+'"/>';
+  s+='<circle class="dot" r="4" fill="#0F2A3D"/><text class="lab" style="fill:#0F2A3D;font-weight:600"></text><line class="xh" y1="'+T0+'" y2="'+(T0+ph)+'" style="display:none"/><rect class="hit" x="'+L0+'" y="'+T0+'" width="'+pw+'" height="'+ph+'"/></svg>';
+  el.innerHTML=s;LC.push({el:el,v:lines[0],max:max,unit:unit});
+  var hit=el.querySelector('.hit'),xh=el.querySelector('.xh'),svg=el.querySelector('svg');
+  hit.addEventListener('mousemove',function(e){var r=svg.getBoundingClientRect();var px=(e.clientX-r.left)*W/r.width;var i=Math.max(0,Math.min(years.length-1,Math.floor((px-L0)/bw)));var x=L0+i*bw+bw/2;xh.setAttribute('x1',x);xh.setAttribute('x2',x);xh.style.display='';tipOn(e,'<b>'+years[i]+'</b>: '+tip(i));});
+  hit.addEventListener('mouseleave',function(){xh.style.display='none';tipOff();});
 }
 
 /* charts for the selected countries */
@@ -104,22 +120,27 @@ function charts(){
   years.forEach(function(y){if(cnt[y].length)t+='<tr><td>'+y+'</td><td class="n">'+cnt[y].length+'</td><td>'+cnt[y].map(function(x){return esc(x.n)+(SEL==='ALL'?' ('+esc(CN[cc(x)])+')':'');}).join('; ')+'</td></tr>';});
   $('t-y').innerHTML=t+'</tbody></table>';
 
-  /* cumulative heat: published capacity exists for the German plants only */
-  var de=SEL==='DE'||SEL==='ALL',run=0;
-  years.forEach(function(y){cnt[y].forEach(function(x){if(cc(x)==='DE')run+=x.h||0;});cum.push(run);});
-  $('sec-c').hidden=!de;$('sec-s').hidden=!de;
-  var c=$('c-c');c.innerHTML='';$('t-c').innerHTML='';
+  /* plants in operation per year: the selection, and all four countries for comparison */
+  LC=[];
+  var opN=function(list,y){return list.filter(function(x){return x.y<=y&&!gone(x,y);}).length;};
+  var sel=years.map(function(y){return opN(D,y);}),all=years.map(function(y){return opN(ALL,y);});
+  var lines=SEL==='ALL'?[all]:[sel,all],nm=SEL==='ALL'?'All four countries':(SEL==='NL'?'the ':'')+CN[SEL];
+  $('o-leg').innerHTML=SEL==='ALL'?'':'<span><i class="l1"></i>'+esc(CN[SEL])+'</span><span><i class="l2"></i>All four countries</span>';
+  lineChart($('c-o'),'o',lines,10,'','Line chart of plants in operation by year, '+nm,function(i){return SEL==='ALL'?all[i]+' plants':esc(CN[SEL])+' '+sel[i]+', all four countries '+all[i];});
+  var to='<table class="tl-t"><thead><tr><th>Year</th>'+(SEL==='ALL'?'':'<th class="n">'+esc(CN[SEL])+'</th>')+'<th class="n">All four countries</th></tr></thead><tbody>';
+  years.forEach(function(y,i){if(i===0||all[i]!==all[i-1]||sel[i]!==sel[i-1])to+='<tr><td>'+y+'</td>'+(SEL==='ALL'?'':'<td class="n">'+sel[i]+'</td>')+'<td class="n">'+all[i]+'</td></tr>';});
+  $('t-o').innerHTML=to+'</tbody></table>';
+
+  /* cumulative heat: published capacity exists for the German plants only, so this chart shows only in the Germany view */
+  var de=SEL==='DE',run=0;
+  years.forEach(function(y){cnt[y].forEach(function(x){run+=x.h||0;});cum.push(run);});
+  $('sec-c').hidden=!de;$('sec-s').hidden=!(de||SEL==='ALL');
+  $('c-c').innerHTML='';$('t-c').innerHTML='';
   if(!de)return;
-  mC=Math.ceil(run/100)*100;var s2='<svg class="ch" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Line chart of summed heat capacity in Germany by year">'+axis(mC,100);
-  var d='';years.forEach(function(y,i){var x=L0+i*bw+bw/2,yy=T0+ph-ph*cum[i]/mC;d+=(i?'L':'M')+x.toFixed(1)+','+yy.toFixed(1);});
-  s2+='<defs><clipPath id="tlclip"><rect id="tlcr" x="0" y="0" width="'+W+'" height="'+H+'"/></clipPath></defs><path class="ln" clip-path="url(#tlclip)" d="'+d+'"/><circle id="tldot" r="4" fill="#0F2A3D"/><text id="tllab" style="fill:#0F2A3D;font-weight:600"></text><line class="xh" id="xh" y1="'+T0+'" y2="'+(T0+ph)+'" style="display:none"/><rect class="hit" id="ch2" x="'+L0+'" y="'+T0+'" width="'+pw+'" height="'+ph+'"/></svg>';
-  c.innerHTML=s2;
+  lineChart($('c-c'),'c',[cum],100,' MW','Line chart of summed heat capacity in Germany by year',function(i){return fmt(cum[i])+' MW heat';});
   var t3='<table class="tl-t"><thead><tr><th>Year</th><th class="n">Added, MW heat</th><th class="n">Running sum, MW heat</th></tr></thead><tbody>';
-  years.forEach(function(y,i){var a=cnt[y].reduce(function(z,x){return z+(cc(x)==='DE'?x.h||0:0);},0);if(a)t3+='<tr><td>'+y+'</td><td class="n">'+fmt(a)+'</td><td class="n">'+fmt(cum[i])+'</td></tr>';});
+  years.forEach(function(y,i){var a=cnt[y].reduce(function(z,x){return z+(x.h||0);},0);if(a)t3+='<tr><td>'+y+'</td><td class="n">'+fmt(a)+'</td><td class="n">'+fmt(cum[i])+'</td></tr>';});
   $('t-c').innerHTML=t3+'</tbody></table>';
-  var hit=c.querySelector('#ch2'),xh=c.querySelector('#xh'),svg=c.querySelector('svg');
-  hit.addEventListener('mousemove',function(e){var r=svg.getBoundingClientRect();var px=(e.clientX-r.left)*W/r.width;var i=Math.max(0,Math.min(years.length-1,Math.floor((px-L0)/bw)));var x=L0+i*bw+bw/2;xh.setAttribute('x1',x);xh.setAttribute('x2',x);xh.style.display='';tipOn(e,'<b>'+years[i]+'</b>: '+fmt(cum[i])+' MW heat');});
-  hit.addEventListener('mouseleave',function(){xh.style.display='none';tipOff();});
 }
 
 /* by country (all) and by German state */
