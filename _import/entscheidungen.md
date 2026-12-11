@@ -22,3 +22,12 @@ Quelle: hu-operating-checked.json (15) und hu-active-checked.json (14), Nachtlau
 - Lizenzen: keine Ebene für HU (kein Register gelesen, nur Győr-Konzession).
 - Jahre für den Zeitraffer belegt: Miskolc 2013, Tura 2017 (Regierungsdokumente "seit 2017"); übrige offen.
 - changed/change_kind erst am Release-Tag (ca. 23.12.2026).
+
+## Review Fable 5.2 (11.12.2026, PR 115) und Umsetzung
+- Pflichtfund Karte: Länderliste in map/index.html entsteht nur aus nicht abgelaufenen data.js-Pins; HU hat dort nur die Kaba-Ausschreibung (Frist 21.12.2026). Fix: Länder auch aus SS_TEST nehmen.
+- Chip "Status open, not verified" jetzt auch bei O06 Hódmezővásárhely, O07 Makó, O08 Szentes. Regel: Betriebsanlage ohne Quelle von 2025 oder 2026 zum Betrieb bekommt den Chip.
+- O06 Quellenname ohne "és Szolgáltató"; P06 Bescheid CS/Z02 "(undated)"; P03 "drilling" statt "deepening"; P05 "well" statt "borehole/well"; P08 Aktenzeichen 01760-4/2026; O04 ohne TED 299454-2026 (gehört zu O11); Hostnamen klein.
+- P02 Bayer Szilas auf "In preparation" (nur Ankündigung des Bohrstarts, keine belegte Bohrung).
+- Slugs nicht mehr gekürzt (Bestand kürzt auch nicht).
+- Tiefenregel: Ohne belegte Tiefe drin, wenn eine amtliche Liste (SZTFH) oder ein Erkundungsgebiet/Erkundungsbohrung die Tiefengeothermie stützt (O03, O06 bis O08, P08). Ohne solche Stütze raus (P11).
+- Offen für den Release-Tag: /projects/-Einleitung "and Hungary".

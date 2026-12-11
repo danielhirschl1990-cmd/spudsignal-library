@@ -33,8 +33,8 @@
   {
    "id": "HU-P02",
    "name": "Bayer Construct: Szilas liget geothermal wells, Budapest XV",
-   "stage": "In execution",
-   "pin_fill": "full",
+   "stage": "In preparation",
+   "pin_fill": "outline",
    "status_open": true,
    "status_label": "Status open, not verified",
    "status_line": "Bayer Construct informed residents that it starts geothermal deep drilling under the project name 'Szilas liget lakópark' on 19 Jan 2026 (wells SzilasBC-1 and Szilas-BC-2), working 24 hours a day; well Szi-BC-1 expected to be finished on 30 Apr 2026, well Szi-BC-2 around 31 Aug 2026; exploration licence and construction permit for Szi-BC-1 issued by SZTFH (letter of 9 Jan 2026, published by the District XV municipality on 12 Jan 2026). Depth not stated in the source.",
@@ -48,7 +48,7 @@
    "country": "HU",
    "lat": 47.56,
    "lon": 19.13,
-   "page": "/projects/bayer-construct-szilas-liget-geothermal-wells/",
+   "page": "/projects/bayer-construct-szilas-liget-geothermal-wells-budapest-xv/",
    "checked": "2026-12-09"
   },
   {
@@ -58,7 +58,7 @@
    "pin_fill": "outline",
    "status_open": true,
    "status_label": "Status open, not verified",
-   "status_line": "The Zala County Government Office closed the preliminary environmental assessment for the deepening of the Kálócfa-GT-1 geothermal exploration deep well (plot 062 at Kálócfa, Kálócfa geothermal exploration area): no significant environmental impact is expected, an environmental impact assessment is not required; planned depth about 3,844 m, wellhead temperature up to 170 °C, well test with reinjection (decision ZA/KTO/02885-19/2025, timestamped 29 Oct 2025; procedure opened 11 Sep 2025).",
+   "status_line": "The Zala County Government Office closed the preliminary environmental assessment for the drilling of the Kálócfa-GT-1 geothermal exploration deep well (plot 062 at Kálócfa, Kálócfa geothermal exploration area): no significant environmental impact is expected, an environmental impact assessment is not required; planned depth about 3,844 m, wellhead temperature up to 170 °C, well test with reinjection (decision ZA/KTO/02885-19/2025, timestamped 29 Oct 2025; procedure opened 11 Sep 2025).",
    "source_name": "Zala County Government Office, decision ZA/KTO/02885-19/2025, 29 Oct 2025",
    "source_url": "https://kormanyhivatalok.hu/system/files/dokumentum/zala/2025-10/za_kto_02885-19_2025_alairt.pdf",
    "sources": [
@@ -110,7 +110,7 @@
    "pin_fill": "outline",
    "status_open": false,
    "status_label": null,
-   "status_line": "Preliminary environmental assessment of the testing of the planned geothermal exploration borehole/well Szb-GT-1 at Ercsi, plot 0271, is running at the Fejér County Government Office on the application of MOL Upstream Zrt.; the procedure started on 17 Nov 2026, the authority proceeds under the rules of the full procedure, administrative deadline 45 days (notice FE/KTF/12177-2/2026, dated by timestamp only, listed in the document library on 24 Nov 2026). Depth not stated in the notice.",
+   "status_line": "Preliminary environmental assessment of the testing of the planned geothermal exploration well Szb-GT-1 at Ercsi, plot 0271, is running at the Fejér County Government Office on the application of MOL Upstream Zrt.; the procedure started on 17 Nov 2026, the authority proceeds under the rules of the full procedure, administrative deadline 45 days (notice FE/KTF/12177-2/2026, dated by timestamp only, listed in the document library on 24 Nov 2026). Depth not stated in the notice.",
    "source_name": "Fejér County Government Office, notice FE/KTF/12177-2/2026, published 24 Nov 2026",
    "source_url": "https://www.kormanyhivatalok.hu/system/files/dokumentum/fejer/2026-11/fe_ktf_12177_2_2026_honlap_taj_alairt.pdf",
    "sources": [
@@ -126,7 +126,7 @@
    "country": "HU",
    "lat": 47.25,
    "lon": 18.9,
-   "page": "/projects/mol-upstream-szb-gt-1-geothermal-exploration/",
+   "page": "/projects/mol-upstream-szb-gt-1-geothermal-exploration-well-ercsi/",
    "checked": "2026-12-09"
   },
   {
@@ -145,7 +145,7 @@
      "url": "https://ted.europa.eu/en/notice/422805-2026/pdf"
     },
     {
-     "name": "Csongrád-Csanád County Government Office, decision CS/Z02/03702-26/2025 (decision date not visible in the part read)",
+     "name": "Csongrád-Csanád County Government Office, decision CS/Z02/03702-26/2025 (undated)",
      "url": "https://kormanyhivatalok.hu/system/files/dokumentum/csongrad-csanad/2025-06/cs-z02-03702-26-2025.pdf"
     }
    ],
@@ -156,7 +156,7 @@
    "country": "HU",
    "lat": 46.654,
    "lon": 20.257,
-   "page": "/projects/university-of-szeged-geothermal-heat-supply-for/",
+   "page": "/projects/university-of-szeged-geothermal-heat-supply-for-the-szentes-centre/",
    "checked": "2026-12-09"
   },
   {
@@ -177,7 +177,7 @@
    "country": "HU",
    "lat": 47.82,
    "lon": 20.9,
-   "page": "/projects/mezocsat-hydrocarbon-well-mezocsat-1-repurposed/",
+   "page": "/projects/mezocsat-hydrocarbon-well-mezocsat-1-repurposed-for-geothermal-heating/",
    "checked": "2026-12-09"
   },
   {
@@ -187,7 +187,7 @@
    "pin_fill": "outline",
    "status_open": true,
    "status_label": "Status open, not verified",
-   "status_line": "Preliminary environmental assessment for the construction of the exploration wells ZV-B-1 and ZV-T-1 (a production and reinjection well pair) in the Zalaegerszeg geothermal exploration area is running at the Zala County Government Office; the procedure started on 30 Apr 2026, administrative deadline 45 days, comments possible within 21 days of publication (notice ZA/KTO/01760/2026, dated Zalaegerszeg, 6 May 2026). Depth and plots not stated in the notice.",
+   "status_line": "Preliminary environmental assessment for the construction of the exploration wells ZV-B-1 and ZV-T-1 (a production and reinjection well pair) in the Zalaegerszeg geothermal exploration area is running at the Zala County Government Office; the procedure started on 30 Apr 2026, administrative deadline 45 days, comments possible within 21 days of publication (notice ZA/KTO/01760-4/2026, dated Zalaegerszeg, 6 May 2026). Depth and plots not stated in the notice.",
    "source_name": "Zala County Government Office, notice ZA/KTO/01760-4/2026, 6 May 2026",
    "source_url": "https://kormanyhivatalok.hu/system/files/dokumentum/zala/2026-05/za_kto_01760-4_2026.pdf",
    "sources": [],
@@ -198,7 +198,7 @@
    "country": "HU",
    "lat": 46.84,
    "lon": 16.84,
-   "page": "/projects/zalaegerszeg-geothermal-exploration-wells-zv-b-1/",
+   "page": "/projects/zalaegerszeg-geothermal-exploration-wells-zv-b-1-and-zv-t-1/",
    "checked": "2026-12-09"
   },
   {
@@ -245,7 +245,7 @@
    "country": "HU",
    "lat": 46.91,
    "lon": 19.69,
-   "page": "/projects/mercedes-benz-plant-kecskemet-geothermal-well/",
+   "page": "/projects/mercedes-benz-plant-kecskemet-geothermal-well-pair/",
    "checked": "2026-12-09"
   }
  ],
@@ -387,10 +387,6 @@
      "url": "https://njt.jog.gov.hu/jogszabaly/2011-50-20-2W"
     },
     {
-     "name": "TED notice 299454-2026 (University of Szeged, heat energy procurement 2025), published 30 Apr 2026",
-     "url": "https://ted.europa.eu/en/notice/299454-2026/pdf"
-    },
-    {
      "name": "EU Covenant of Mayors, Szeged case page (undated)",
      "url": "https://eu-mayors.ec.europa.eu/node/1492"
     },
@@ -431,7 +427,7 @@
     },
     {
      "name": "SZTFH, Geotermia kisokos 2023 (11 GWh of electricity in 2020)",
-     "url": "https://SZTFH.HU/downloads/foldtan/geotermia_kisokos.pdf"
+     "url": "https://sztfh.hu/downloads/foldtan/geotermia_kisokos.pdf"
     }
    ],
    "location_note": "Location approximate (municipality level)",
@@ -450,14 +446,14 @@
    "name": "Hódmezővásárhely geothermal district heating",
    "stage": "Operating",
    "pin_fill": "grey",
-   "status_open": null,
-   "status_label": null,
+   "status_open": true,
+   "status_label": "Status open, not verified",
    "status_line": "Listed by SZTFH among the 9 settlements with geothermal district heating (Geotermia kisokos 2023); the operator runs 10 wells, of which 2 are reinjection wells, with 80 to 88 °C water for heating (operator presentation, November 2014).",
    "source_name": "SZTFH, Geotermia kisokos 2023",
-   "source_url": "https://SZTFH.HU/downloads/foldtan/geotermia_kisokos.pdf",
+   "source_url": "https://sztfh.hu/downloads/foldtan/geotermia_kisokos.pdf",
    "sources": [
     {
-     "name": "Hódmezővásárhelyi Vagyonkezelő és Szolgáltató ZRt., presentation by the board chairman, November 2014 (hosted by REKK)",
+     "name": "Hódmezővásárhelyi Vagyonkezelő ZRt., presentation by the board chairman, November 2014 (hosted by REKK)",
      "url": "https://rekk.hu/downloads/events/tavho_ws_2015_adok_janos.pdf"
     }
    ],
@@ -477,11 +473,11 @@
    "name": "Makó geothermal district heating",
    "stage": "Operating",
    "pin_fill": "grey",
-   "status_open": null,
-   "status_label": null,
+   "status_open": true,
+   "status_label": "Status open, not verified",
    "status_line": "Listed by SZTFH among the settlements with geothermal district heating (Geotermia kisokos 2023); the city switched from natural gas to geothermal energy by drilling two thermal wells, the system ran in test mode until November 2012 (State Audit Office, 2016).",
    "source_name": "SZTFH, Geotermia kisokos 2023",
-   "source_url": "https://SZTFH.HU/downloads/foldtan/geotermia_kisokos.pdf",
+   "source_url": "https://sztfh.hu/downloads/foldtan/geotermia_kisokos.pdf",
    "sources": [
     {
      "name": "Állami Számvevőszék, report 16035 on Makói Kommunális Nonprofit Kft., 2016",
@@ -504,11 +500,11 @@
    "name": "Szentes geothermal district heating",
    "stage": "Operating",
    "pin_fill": "grey",
-   "status_open": null,
-   "status_label": null,
+   "status_open": true,
+   "status_label": "Status open, not verified",
    "status_line": "Listed by SZTFH among the settlements with geothermal district heating (Geotermia kisokos 2023); named by the National Geothermal Utilisation Concept 2024 as a system that also includes significant agricultural uses.",
    "source_name": "SZTFH, Geotermia kisokos 2023",
-   "source_url": "https://SZTFH.HU/downloads/foldtan/geotermia_kisokos.pdf",
+   "source_url": "https://sztfh.hu/downloads/foldtan/geotermia_kisokos.pdf",
    "sources": [
     {
      "name": "Nemzeti Földhő Hasznosítási Koncepció, 2024",
@@ -539,7 +535,7 @@
    "status_label": null,
    "status_line": "Production wells of 1,200 to 1,700 m depth with 63 to 71 °C, drilled 1987 to 2002, reinjection wells of 1,600 m, system in municipal ownership (municipal presentation, 24 Jan 2024); the State Audit Office describes the service as supplementary heating only and states that reinjection works well (January 2025).",
    "source_name": "Veresegyház municipality presentation at URBACT Info Day, 24 Jan 2024",
-   "source_url": "https://urbAct.eu/sites/default/files/2024-02/UIV%20ITN%20Call_Infonap_20240125_CsF_Veresegyhaz_prezentacio.pdf",
+   "source_url": "https://urbact.eu/sites/default/files/2024-02/UIV%20ITN%20Call_Infonap_20240125_CsF_Veresegyhaz_prezentacio.pdf",
    "sources": [
     {
      "name": "Állami Számvevőszék, geothermal analysis, January 2025",
@@ -650,7 +646,7 @@
    "status_label": "Status open, not verified",
    "status_line": "Listed by SZTFH among the 9 settlements with geothermal district heating (Geotermia kisokos 2023); district heat was supplied partly with heat from a thermal well, and the company provided thermal heat as base energy supply to 10 institutions (State Audit Office report 16189, 2016, audited period 2011 to 2014).",
    "source_name": "SZTFH, Geotermia kisokos 2023",
-   "source_url": "https://SZTFH.HU/downloads/foldtan/geotermia_kisokos.pdf",
+   "source_url": "https://sztfh.hu/downloads/foldtan/geotermia_kisokos.pdf",
    "sources": [
     {
      "name": "Állami Számvevőszék, report 16189 on Csongrádi Közmű Szolgáltató Kft., 2016",
