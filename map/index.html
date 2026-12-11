@@ -151,7 +151,7 @@ const CN={AT:"Austria",CH:"Switzerland",CZ:"Czechia",DE:"Germany",ES:"Spain",FR:
 const CT={active:'#0F2A3D',operating:'#8FA3B5'},LBT={active:'Active projects',operating:'Operating plants',licence:'Exploration licences'};
 const m=Lf();function Lf(){const mm=window.L.map('map',{zoomControl:true,maxZoom:12,zoomSnap:0.25}).setView([49,10],3.75);
 window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(mm);return mm}
-const TODAY=new Date();const F=SS_DATA.features.filter(f=>!f.properties.deadline_iso||new Date(f.properties.deadline_iso)>TODAY),on={project:1,tender:1,funding:1,active:1,operating:0,licence:/[#&]layer=licences/.test(location.hash)?1:0,chg:/[#&]changed(?![a-z])/.test(location.hash)?1:0},ctys=[...new Set(F.map(f=>f.properties.country))].sort();let sel=new Set(ctys);
+const TODAY=new Date();const F=SS_DATA.features.filter(f=>!f.properties.deadline_iso||new Date(f.properties.deadline_iso)>TODAY),on={project:1,tender:1,funding:1,active:1,operating:0,licence:/[#&]layer=licences/.test(location.hash)?1:0,chg:/[#&]changed(?![a-z])/.test(location.hash)?1:0},ctys=[...new Set([...F.map(f=>f.properties.country),...['active','operating'].flatMap(k=>((window.SS_TEST||{})[k]||[]).map(x=>x.country||'DE'))])].sort();let sel=new Set(ctys);
 let audSel=[], byUrl=new Map();
 function normUrl(u){try{u=decodeURIComponent(u||"");}catch(e){}return String(u||"").split("#")[0];}
 function labelsFor(p){const row=byUrl.get(normUrl(p&&p.source_url));if(!row)return [];if(row.status==="reviewed"||row.status==="pending_review")return row.labels||[];return [];}
