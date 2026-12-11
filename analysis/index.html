@@ -32,7 +32,7 @@
 .tl-leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;box-sizing:border-box}
 svg.ch{width:100%;height:auto;display:block;overflow:visible} svg.ch text{font-size:11px;fill:var(--mut)}
 svg.ch .g{stroke:var(--line);stroke-width:1} svg.ch .bar{fill:var(--navy)} svg.ch .bar.on{fill:var(--orange)} svg.ch .bar.fut{opacity:.15}
-svg.ch .ln{fill:none;stroke:var(--navy);stroke-width:2} svg.ch .hit{fill:transparent;cursor:default}
+svg.ch .ln{fill:none;stroke:var(--navy);stroke-width:2} svg.ch .ln2{stroke:#B8C4CE} .tl-leg i.l1,.tl-leg i.l2{width:16px;height:3px;border-radius:2px;vertical-align:3px} .tl-leg i.l1{background:var(--navy)} .tl-leg i.l2{background:#B8C4CE} svg.ch .hit{fill:transparent;cursor:default}
 svg.ch .xh{stroke:var(--mut);stroke-width:1;stroke-dasharray:3 3}
 #tip{position:fixed;pointer-events:none;background:var(--navy);color:#fff;font-size:12px;padding:6px 8px;border-radius:6px;display:none;z-index:2000;max-width:260px}
 table.tl-t{border-collapse:collapse;width:100%;font-size:14px} table.tl-t th,table.tl-t td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)} table.tl-t td.n,table.tl-t th.n{text-align:right;font-variant-numeric:tabular-nums}
@@ -54,6 +54,8 @@ details summary{cursor:pointer;color:var(--navy);font-weight:600;font-size:14px;
 </section>
 <section class="tl-card" aria-labelledby="h-y"><h2 id="h-y">New plants per year</h2><p class="sub2">Listed plants by year of commissioning.</p><div id="c-y"></div>
 <details><summary>Show as table</summary><div id="t-y"></div></details></section>
+<section class="tl-card" aria-labelledby="h-o"><h2 id="h-o">Plants in operation</h2><p class="sub2">Listed plants in operation in each year. <span id="o-sub"></span></p><div class="tl-leg" id="o-leg"></div><div id="c-o"></div>
+<details><summary>Show as table</summary><div id="t-o"></div></details></section>
 <section class="tl-card" id="sec-c" aria-labelledby="h-c"><h2 id="h-c">Germany: today's heat capacity, by year the plant started</h2><p class="sub2">Running sum of today's published heat capacity of the listed plants, placed in the year each plant started, in MW. This is not the capacity that was installed in each year. Plants without a published heat figure count as zero.</p><div id="c-c"></div>
 <details><summary>Show as table</summary><div id="t-c"></div></details></section>
 <section class="tl-card" aria-labelledby="h-k"><h2 id="h-k">By country</h2><p class="sub2">All listed plants per country, with the year of the first one.</p><div id="t-k"></div></section>
