@@ -89,7 +89,7 @@ function hl(y){
   });
 }
 /* line chart: lines[0] is the main line (dot and label), further lines are drawn in grey behind it */
-function lineChart(el,key,lines,step,unit,aria,tip){
+function lineChart(el,key,lines,step,unit,aria,tipFn){
   var top=0;lines.forEach(function(l){l.forEach(function(v){top=Math.max(top,v);});});
   var max=Math.max(step,Math.ceil(top/step)*step);
   var path=function(v){var d='';years.forEach(function(y,i){d+=(i?'L':'M')+(L0+i*bw+bw/2).toFixed(1)+','+(T0+ph-ph*v[i]/max).toFixed(1);});return d;};
@@ -98,7 +98,7 @@ function lineChart(el,key,lines,step,unit,aria,tip){
   s+='<circle class="dot" r="4" fill="#0F2A3D"/><text class="lab" style="fill:#0F2A3D;font-weight:600"></text><line class="xh" y1="'+T0+'" y2="'+(T0+ph)+'" style="display:none"/><rect class="hit" x="'+L0+'" y="'+T0+'" width="'+pw+'" height="'+ph+'"/></svg>';
   el.innerHTML=s;LC.push({el:el,v:lines[0],max:max,unit:unit});
   var hit=el.querySelector('.hit'),xh=el.querySelector('.xh'),svg=el.querySelector('svg');
-  hit.addEventListener('mousemove',function(e){var r=svg.getBoundingClientRect();var px=(e.clientX-r.left)*W/r.width;var i=Math.max(0,Math.min(years.length-1,Math.floor((px-L0)/bw)));var x=L0+i*bw+bw/2;xh.setAttribute('x1',x);xh.setAttribute('x2',x);xh.style.display='';tipOn(e,'<b>'+years[i]+'</b>: '+tip(i));});
+  hit.addEventListener('mousemove',function(e){var r=svg.getBoundingClientRect();var px=(e.clientX-r.left)*W/r.width;var i=Math.max(0,Math.min(years.length-1,Math.floor((px-L0)/bw)));var x=L0+i*bw+bw/2;xh.setAttribute('x1',x);xh.setAttribute('x2',x);xh.style.display='';tipOn(e,'<b>'+years[i]+'</b>: '+tipFn(i));});
   hit.addEventListener('mouseleave',function(){xh.style.display='none';tipOff();});
 }
 
@@ -125,8 +125,9 @@ function charts(){
   var opN=function(list,y){return list.filter(function(x){return x.y<=y&&!gone(x,y);}).length;};
   var sel=years.map(function(y){return opN(D,y);}),all=years.map(function(y){return opN(ALL,y);});
   var lines=SEL==='ALL'?[all]:[sel,all],nm=SEL==='ALL'?'All four countries':(SEL==='NL'?'the ':'')+CN[SEL];
+  $('o-sub').textContent=SEL==='ALL'?'Choose a country above to compare it with all four.':'';
   $('o-leg').innerHTML=SEL==='ALL'?'':'<span><i class="l1"></i>'+esc(CN[SEL])+'</span><span><i class="l2"></i>All four countries</span>';
-  lineChart($('c-o'),'o',lines,10,'','Line chart of plants in operation by year, '+nm,function(i){return SEL==='ALL'?all[i]+' plants':esc(CN[SEL])+' '+sel[i]+', all four countries '+all[i];});
+  lineChart($('c-o'),'o',lines,10,'','Line chart of plants in operation by year, '+nm,function(i){return SEL==='ALL'?all[i]+(all[i]===1?' plant':' plants'):esc(CN[SEL])+' '+sel[i]+', all four countries '+all[i];});
   var to='<table class="tl-t"><thead><tr><th>Year</th>'+(SEL==='ALL'?'':'<th class="n">'+esc(CN[SEL])+'</th>')+'<th class="n">All four countries</th></tr></thead><tbody>';
   years.forEach(function(y,i){if(i===0||all[i]!==all[i-1]||sel[i]!==sel[i-1])to+='<tr><td>'+y+'</td>'+(SEL==='ALL'?'':'<td class="n">'+sel[i]+'</td>')+'<td class="n">'+all[i]+'</td></tr>';});
   $('t-o').innerHTML=to+'</tbody></table>';
